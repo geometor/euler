@@ -1,0 +1,1126 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "euler",
+    "repo_name": "euler",
+    "title": "Leonhard Euler",
+    "base_url": "https://geometor.github.io/euler",
+    "github_url": "https://github.com/geometor/euler",
+    "emblem": "https://geometor.github.io/euler/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/euler/about/",
+      "description": "the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/euler/bibliography.html",
+      "description": "Every inline :cite: reference across the Euler (1765/1767) and Feuerbach (1822) codices links directly to its entry below.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-euler-1765",
+        "cite-feuerbach-1822",
+        "cite-ceva-1678",
+        "cite-menelaus-sphaerica",
+        "cite-euclid-elements",
+        "cite-euclid-data",
+        "cite-lhuilier-1810",
+        "cite-fagnano-1775",
+        "cite-fuss-1797",
+        "cite-brianchon-poncelet-1821",
+        "cite-terquem-1842",
+        "cite-altshiller-court-1952",
+        "cite-kimberling-etc",
+        "cite-wildberger-2005"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/euler/changelog.html",
+      "description": "Initialize geometor.euler (codex archetype): the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/euler/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/euler/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/euler/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Technical Glossary",
+      "url": "https://geometor.github.io/euler/glossary.html",
+      "description": "Every inline :term: role links directly to its entry below.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Technical Glossary",
+      "labels": [
+        "glossary",
+        "term-euler-line",
+        "term-nine-point-circle",
+        "term-feuerbach-point",
+        "term-tritangent-circles",
+        "term-orthic-triangle",
+        "term-feuerbach-triangle",
+        "term-quadrance",
+        "term-harmonic-range",
+        "term-casus-irreducibilis",
+        "term-symmetric-polynomials"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Leonhard Euler",
+      "url": "https://geometor.github.io/euler/",
+      "description": "Leonhard Euler (1707–1783) set out in 1765 to solve a deceptively hard inverse problem: given only the four classical centers of a triangle—orthocenter, centroid, incenter, and circumcenter—can you reconstruct the triangle itself? Along…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Leonhard Euler Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize euler (codex)",
+      "url": "https://geometor.github.io/euler/log/26.319-000000/",
+      "description": "Initialized geometor.euler (codex archetype) via clerk init: the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Initialize euler (codex)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "codex"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/euler/log/",
+      "description": "Chronological development and research log for geometor.euler.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/euler/__main__/index": {
+      "id": "modules/api/src/geometor/euler/__main__/index",
+      "docname": "modules/api/src/geometor/euler/__main__/index",
+      "type": "article",
+      "title": "src.geometor.euler.__main__",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/__main__/",
+      "description": "Package entry point for python -m geometor.euler.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler.__main__"
+    },
+    "modules/api/src/geometor/euler/app/index": {
+      "id": "modules/api/src/geometor/euler/app/index",
+      "docname": "modules/api/src/geometor/euler/app/index",
+      "type": "article",
+      "title": "src.geometor.euler.app",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/app/",
+      "description": "Command-line interface for geometor.euler.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler.app"
+    },
+    "modules/api/src/geometor/euler/euler/index": {
+      "id": "modules/api/src/geometor/euler/euler/index",
+      "docname": "modules/api/src/geometor/euler/euler/index",
+      "type": "article",
+      "title": "src.geometor.euler.euler",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/euler/",
+      "description": "Symbolic proofs and Euclidean construction for Euler’s 1765 memoir (E325) and Feuerbach (1822).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler.euler"
+    },
+    "modules/api/src/geometor/euler/index": {
+      "id": "modules/api/src/geometor/euler/index",
+      "docname": "modules/api/src/geometor/euler/index",
+      "type": "article",
+      "title": "src.geometor.euler",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/",
+      "description": "Exact symbolic constructions, polynomial proofs, and codex concordance for Leonhard Euler (1765).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler"
+    },
+    "modules/api/src/geometor/euler/primitives/index": {
+      "id": "modules/api/src/geometor/euler/primitives/index",
+      "docname": "modules/api/src/geometor/euler/primitives/index",
+      "type": "article",
+      "title": "src.geometor.euler.primitives",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/primitives/",
+      "description": "Euclidean compass-and-straightedge sub-constructions for triangle geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler.primitives"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/euler/modules/",
+      "description": "API summary for geometor.euler:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/altshiller-court": {
+      "id": "people/altshiller-court",
+      "docname": "people/altshiller-court",
+      "type": "person",
+      "title": "Nathan Altshiller-Court",
+      "url": "https://geometor.github.io/euler/people/altshiller-court.html",
+      "description": "Polish-American Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nathan Altshiller-Court",
+      "facets": {
+        "death_year": "1968",
+        "death_year_sort": 1968,
+        "death_label": "1968",
+        "lifespan": "1881 – 1968",
+        "site_url": "https://geometor.github.io/altshiller-court/",
+        "github_url": "https://github.com/geometor/altshiller-court"
+      },
+      "labels": [
+        "person-altshiller-court"
+      ]
+    },
+    "people/apollonius": {
+      "id": "people/apollonius",
+      "docname": "people/apollonius",
+      "type": "person",
+      "title": "Apollonius of Perga",
+      "url": "https://geometor.github.io/euler/people/apollonius.html",
+      "description": "Greek Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga",
+      "facets": {
+        "death_year": "-190",
+        "death_year_sort": -190,
+        "death_label": "190 BC",
+        "lifespan": "c. 240 – c. 190 BCE",
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius"
+      ]
+    },
+    "people/brianchon": {
+      "id": "people/brianchon",
+      "docname": "people/brianchon",
+      "type": "person",
+      "title": "Charles Julien Brianchon",
+      "url": "https://geometor.github.io/euler/people/brianchon.html",
+      "description": "French Projective Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon",
+      "facets": {
+        "death_year": "1864",
+        "death_year_sort": 1864,
+        "death_label": "1864",
+        "lifespan": "1783 – 1864"
+      },
+      "labels": [
+        "person-brianchon"
+      ]
+    },
+    "people/buzengeiger": {
+      "id": "people/buzengeiger",
+      "docname": "people/buzengeiger",
+      "type": "person",
+      "title": "Karl Heribert Ignaz Buzengeiger",
+      "url": "https://geometor.github.io/euler/people/buzengeiger.html",
+      "description": "Professor of Mathematics at the University of Freiburg",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Karl Heribert Ignaz Buzengeiger",
+      "facets": {
+        "death_year": "1835",
+        "death_year_sort": 1835,
+        "death_label": "1835",
+        "lifespan": "1771 – 1835"
+      },
+      "labels": [
+        "person-buzengeiger"
+      ]
+    },
+    "people/ceva": {
+      "id": "people/ceva",
+      "docname": "people/ceva",
+      "type": "person",
+      "title": "Giovanni Ceva",
+      "url": "https://geometor.github.io/euler/people/ceva.html",
+      "description": "Italian Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Ceva",
+      "facets": {
+        "death_year": "1734",
+        "death_year_sort": 1734,
+        "death_label": "1734",
+        "lifespan": "1647 – 1734",
+        "site_url": "https://geometor.github.io/ceva/",
+        "github_url": "https://github.com/geometor/ceva"
+      },
+      "labels": [
+        "person-ceva"
+      ]
+    },
+    "people/euclid": {
+      "id": "people/euclid",
+      "docname": "people/euclid",
+      "type": "person",
+      "title": "Euclid of Alexandria",
+      "url": "https://geometor.github.io/euler/people/euclid.html",
+      "description": "Greek Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BCE",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "people/euler": {
+      "id": "people/euler",
+      "docname": "people/euler",
+      "type": "person",
+      "title": "Leonhard Euler",
+      "url": "https://geometor.github.io/euler/people/euler.html",
+      "description": "Swiss Mathematician & Natural Philosopher",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Leonhard Euler",
+      "facets": {
+        "death_year": "1783",
+        "death_year_sort": 1783,
+        "death_label": "1783",
+        "lifespan": "1707 – 1783",
+        "site_url": "https://geometor.github.io/euler/",
+        "github_url": "https://github.com/geometor/euler"
+      },
+      "labels": [
+        "person-euler"
+      ]
+    },
+    "people/fagnano": {
+      "id": "people/fagnano",
+      "docname": "people/fagnano",
+      "type": "person",
+      "title": "Giovanni Francesco Fagnano dei Toschi",
+      "url": "https://geometor.github.io/euler/people/fagnano.html",
+      "description": "Italian Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano dei Toschi",
+      "facets": {
+        "death_year": "1797",
+        "death_year_sort": 1797,
+        "death_label": "1797",
+        "lifespan": "1715 – 1797"
+      },
+      "labels": [
+        "person-fagnano"
+      ]
+    },
+    "people/feuerbach": {
+      "id": "people/feuerbach",
+      "docname": "people/feuerbach",
+      "type": "person",
+      "title": "Karl Wilhelm Feuerbach",
+      "url": "https://geometor.github.io/euler/people/feuerbach.html",
+      "description": "German Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Karl Wilhelm Feuerbach",
+      "facets": {
+        "death_year": "1834",
+        "death_year_sort": 1834,
+        "death_label": "1834",
+        "lifespan": "1800 – 1834",
+        "site_url": "https://geometor.github.io/feuerbach/",
+        "github_url": "https://github.com/geometor/feuerbach"
+      },
+      "labels": [
+        "person-feuerbach"
+      ]
+    },
+    "people/fuss": {
+      "id": "people/fuss",
+      "docname": "people/fuss",
+      "type": "person",
+      "title": "Nicolaus Fuß",
+      "url": "https://geometor.github.io/euler/people/fuss.html",
+      "description": "Swiss-Russian Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß",
+      "facets": {
+        "death_year": "1826",
+        "death_year_sort": 1826,
+        "death_label": "1826",
+        "lifespan": "1755 – 1826"
+      },
+      "labels": [
+        "person-fuss"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/euler/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kimberling": {
+      "id": "people/kimberling",
+      "docname": "people/kimberling",
+      "type": "person",
+      "title": "Clark Kimberling",
+      "url": "https://geometor.github.io/euler/people/kimberling.html",
+      "description": "American Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Clark Kimberling",
+      "facets": {
+        "death_year": "1942",
+        "death_year_sort": 1942,
+        "death_label": "1942",
+        "lifespan": "b. 1942"
+      },
+      "labels": [
+        "person-kimberling"
+      ]
+    },
+    "people/lhuilier": {
+      "id": "people/lhuilier",
+      "docname": "people/lhuilier",
+      "type": "person",
+      "title": "Simon Antoine Jean L’Huilier",
+      "url": "https://geometor.github.io/euler/people/lhuilier.html",
+      "description": "Swiss Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Simon Antoine Jean L’Huilier",
+      "facets": {
+        "death_year": "1840",
+        "death_year_sort": 1840,
+        "death_label": "1840",
+        "lifespan": "1750 – 1840"
+      },
+      "labels": [
+        "person-lhuilier"
+      ]
+    },
+    "people/menelaus": {
+      "id": "people/menelaus",
+      "docname": "people/menelaus",
+      "type": "person",
+      "title": "Menelaus of Alexandria",
+      "url": "https://geometor.github.io/euler/people/menelaus.html",
+      "description": "Greco-Roman Mathematician & Astronomer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria",
+      "facets": {
+        "death_year": "140",
+        "death_year_sort": 140,
+        "death_label": "140",
+        "lifespan": "c. 70 – 140 CE",
+        "site_url": "https://geometor.github.io/menelaus/",
+        "github_url": "https://github.com/geometor/menelaus"
+      },
+      "labels": [
+        "person-menelaus"
+      ]
+    },
+    "people/pappus": {
+      "id": "people/pappus",
+      "docname": "people/pappus",
+      "type": "person",
+      "title": "Pappus of Alexandria",
+      "url": "https://geometor.github.io/euler/people/pappus.html",
+      "description": "Greek Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria",
+      "facets": {
+        "death_year": "350",
+        "death_year_sort": 350,
+        "death_label": "350",
+        "lifespan": "c. 290 – c. 350 CE",
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "people/poncelet": {
+      "id": "people/poncelet",
+      "docname": "people/poncelet",
+      "type": "person",
+      "title": "Jean-Victor Poncelet",
+      "url": "https://geometor.github.io/euler/people/poncelet.html",
+      "description": "French Geometer & Engineer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Jean-Victor Poncelet",
+      "facets": {
+        "death_year": "1867",
+        "death_year_sort": 1867,
+        "death_label": "1867",
+        "lifespan": "1788 – 1867"
+      },
+      "labels": [
+        "person-poncelet"
+      ]
+    },
+    "people/stewart": {
+      "id": "people/stewart",
+      "docname": "people/stewart",
+      "type": "person",
+      "title": "Matthew Stewart",
+      "url": "https://geometor.github.io/euler/people/stewart.html",
+      "description": "Scottish Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Matthew Stewart",
+      "facets": {
+        "death_year": "1785",
+        "death_year_sort": 1785,
+        "death_label": "1785",
+        "lifespan": "1717 – 1785"
+      },
+      "labels": [
+        "person-stewart"
+      ]
+    },
+    "people/terquem": {
+      "id": "people/terquem",
+      "docname": "people/terquem",
+      "type": "person",
+      "title": "Olry Terquem",
+      "url": "https://geometor.github.io/euler/people/terquem.html",
+      "description": "French Mathematician & Historian of Mathematics",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Olry Terquem",
+      "facets": {
+        "death_year": "1862",
+        "death_year_sort": 1862,
+        "death_label": "1862",
+        "lifespan": "1782 – 1862"
+      },
+      "labels": [
+        "person-terquem"
+      ]
+    },
+    "people/wildberger": {
+      "id": "people/wildberger",
+      "docname": "people/wildberger",
+      "type": "person",
+      "title": "Norman J. Wildberger",
+      "url": "https://geometor.github.io/euler/people/wildberger.html",
+      "description": "Canadian-Australian Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger",
+      "facets": {
+        "death_year": "1956",
+        "death_year_sort": 1956,
+        "death_label": "1956",
+        "lifespan": "b. 1956",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger"
+      },
+      "labels": [
+        "person-wildberger"
+      ]
+    },
+    "solutio_facilis_1765/01-four-centers/index": {
+      "id": "solutio_facilis_1765/01-four-centers/index",
+      "docname": "solutio_facilis_1765/01-four-centers/index",
+      "type": "section",
+      "title": "Euler (1765) §§ 1–9 — The Four Classical Centers & Orthogonal Coordinates",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/",
+      "description": "§ 1. Enumeration of the Four Notable Points of Any Triangle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 1–9 — The Four Classical Centers & Orthogonal Coordinates",
+      "labels": [
+        "euler-01-en",
+        "euler-en-s2",
+        "euler-en-s3",
+        "euler-en-s4",
+        "euler-en-s5",
+        "euler-en-s6",
+        "euler-en-s7",
+        "euler-en-s8",
+        "euler-en-s9",
+        "euler-en-s1"
+      ]
+    },
+    "solutio_facilis_1765/01-four-centers/la": {
+      "id": "solutio_facilis_1765/01-four-centers/la",
+      "docname": "solutio_facilis_1765/01-four-centers/la",
+      "type": "la",
+      "title": "Euler (1765) §§ 1–9 — Latina (1767)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/la.html",
+      "description": "§ 1. Enumeratio quatuor punctorum trianguli",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 1–9 — Latina (1767)",
+      "labels": [
+        "euler-01-la",
+        "euler-la-s2",
+        "euler-la-s3",
+        "euler-la-s4",
+        "euler-la-s5",
+        "euler-la-s6",
+        "euler-la-s7",
+        "euler-la-s8",
+        "euler-la-s9",
+        "euler-la-s1"
+      ]
+    },
+    "solutio_facilis_1765/01-four-centers/notes": {
+      "id": "solutio_facilis_1765/01-four-centers/notes",
+      "docname": "solutio_facilis_1765/01-four-centers/notes",
+      "type": "notes",
+      "title": "Euler (1765) §§ 1–9 — Critical & Symbolic Notes",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/notes.html",
+      "description": "In § 1 (p. 103), Euler takes for granted the concurrency of all four cevian and perpendicular families. Historically:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 1–9 — Critical & Symbolic Notes",
+      "labels": [
+        "euler-01-notes"
+      ]
+    },
+    "solutio_facilis_1765/01-four-centers/summary": {
+      "id": "solutio_facilis_1765/01-four-centers/summary",
+      "docname": "solutio_facilis_1765/01-four-centers/summary",
+      "type": "summary",
+      "title": "Euler (1765) §§ 1–9 — Summary",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/summary.html",
+      "description": "Problem Statement (§§ 1–3): Euler isolates the four classical concurrency centers of a non-equilateral plane triangle \\triangle ABC with side lengths BC = a, AC = b, AB = c, and area \\mathcal{A}:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 1–9 — Summary",
+      "labels": [
+        "euler-01-summary"
+      ]
+    },
+    "solutio_facilis_1765/02-six-distances-euler-line/index": {
+      "id": "solutio_facilis_1765/02-six-distances-euler-line/index",
+      "docname": "solutio_facilis_1765/02-six-distances-euler-line/index",
+      "type": "section",
+      "title": "Euler (1765) §§ 10–18 — Symmetric Polynomials, Six Quadrances & The Euler Line",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/",
+      "description": "§ 10. Expression of the Six Squared Inter-Center Distances",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "labels": [
+        "euler-02-en",
+        "euler-en-s11",
+        "euler-en-s14",
+        "euler-en-s16",
+        "euler-en-s17",
+        "euler-en-s10",
+        "euler-en-s12",
+        "euler-en-s13",
+        "euler-en-s15",
+        "euler-en-s18"
+      ]
+    },
+    "solutio_facilis_1765/02-six-distances-euler-line/la": {
+      "id": "solutio_facilis_1765/02-six-distances-euler-line/la",
+      "docname": "solutio_facilis_1765/02-six-distances-euler-line/la",
+      "type": "la",
+      "title": "Euler (1765) §§ 10–18 — Latina (1767)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/la.html",
+      "description": "§ 10. Expressiones sex distantiarum inter quaterna puncta",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "labels": [
+        "euler-02-la",
+        "euler-la-s11",
+        "euler-la-s14",
+        "euler-la-s16",
+        "euler-la-s17",
+        "euler-la-s10",
+        "euler-la-s12",
+        "euler-la-s13",
+        "euler-la-s15",
+        "euler-la-s18"
+      ]
+    },
+    "solutio_facilis_1765/02-six-distances-euler-line/notes": {
+      "id": "solutio_facilis_1765/02-six-distances-euler-line/notes",
+      "docname": "solutio_facilis_1765/02-six-distances-euler-line/notes",
+      "type": "notes",
+      "title": "Euler (1765) §§ 10–18 — Critical & Symbolic Notes",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/notes.html",
+      "description": "Visual inspection of the 1767 Novi Commentarii pages reveals four minor printing slips in the intermediate derivations, all of which Euler silently corrects in his summary table § 18 on p. 114:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "labels": [
+        "euler-02-notes"
+      ]
+    },
+    "solutio_facilis_1765/02-six-distances-euler-line/summary": {
+      "id": "solutio_facilis_1765/02-six-distances-euler-line/summary",
+      "docname": "solutio_facilis_1765/02-six-distances-euler-line/summary",
+      "type": "summary",
+      "title": "Euler (1765) §§ 10–18 — Summary",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/summary.html",
+      "description": "Symmetric Basis (§ 11): Because the mutual distances among E, F, G, H cannot privilege any side of \\triangle ABC, Euler introduces p = a+b+c, q = ab+ac+bc, r = abc, rewriting Heron’s formula as 16\\mathcal{A}^2 = -p^4 + 4p^2q - 8pr. Since…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "labels": [
+        "euler-02-summary"
+      ]
+    },
+    "solutio_facilis_1765/03-reconstruction-cubic/index": {
+      "id": "solutio_facilis_1765/03-reconstruction-cubic/index",
+      "docname": "solutio_facilis_1765/03-reconstruction-cubic/index",
+      "type": "section",
+      "title": "Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/",
+      "description": "§ 19. Dimension-2 Auxiliary Invariants P, Q, R",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic",
+      "labels": [
+        "euler-03-en",
+        "euler-en-s20",
+        "euler-en-s21",
+        "euler-en-s22",
+        "euler-en-s23",
+        "euler-en-s24",
+        "euler-en-s19"
+      ]
+    },
+    "solutio_facilis_1765/03-reconstruction-cubic/la": {
+      "id": "solutio_facilis_1765/03-reconstruction-cubic/la",
+      "docname": "solutio_facilis_1765/03-reconstruction-cubic/la",
+      "type": "la",
+      "title": "Euler (1765) §§ 19–24 — Latina (1767)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/la.html",
+      "description": "§ 19. Quantitates auxiliares duarum dimensionum P, Q, R",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 19–24 — Latina (1767)",
+      "labels": [
+        "euler-03-la",
+        "euler-la-s20",
+        "euler-la-s21",
+        "euler-la-s22",
+        "euler-la-s23",
+        "euler-la-s24",
+        "euler-la-s19"
+      ]
+    },
+    "solutio_facilis_1765/03-reconstruction-cubic/notes": {
+      "id": "solutio_facilis_1765/03-reconstruction-cubic/notes",
+      "docname": "solutio_facilis_1765/03-reconstruction-cubic/notes",
+      "type": "notes",
+      "title": "Euler (1765) §§ 19–24 — Critical & Symbolic Notes",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/notes.html",
+      "description": "p. 114, § 19, penult. line: The folio prints Quoniam igitur hinc est -s/p = QQ/R; since R = \\frac{r^2}{ps} and Q = \\frac{r}{p}, we have \\frac{Q^2}{R} = \\frac{r^2/p^2}{r^2/(ps)} = +\\frac{s}{p} (as Euler immediately uses in q = \\frac{1}{4}P…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 19–24 — Critical & Symbolic Notes",
+      "labels": [
+        "euler-03-notes"
+      ]
+    },
+    "solutio_facilis_1765/03-reconstruction-cubic/summary": {
+      "id": "solutio_facilis_1765/03-reconstruction-cubic/summary",
+      "docname": "solutio_facilis_1765/03-reconstruction-cubic/summary",
+      "type": "summary",
+      "title": "Euler (1765) §§ 19–24 — Summary",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/summary.html",
+      "description": "Why the System Collapses to Rational Linear Equations (§§ 19–21): Introducing homogeneous dimension-2 invariants P = p^2, Q = \\frac{r}{p} = 2R_{\\text{circ}}r_{\\text{in}}, and R = \\frac{r^2}{4\\mathcal{A}^2} = 4R_{\\text{circ}}^2 turns…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 19–24 — Summary",
+      "labels": [
+        "euler-03-summary"
+      ]
+    },
+    "solutio_facilis_1765/04-collinear-isosceles-casus/index": {
+      "id": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+      "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+      "type": "section",
+      "title": "Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/",
+      "description": "§ 25. Case Where All Four Points Lie in a Straight Line",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis",
+      "labels": [
+        "euler-04-en",
+        "euler-en-s26",
+        "euler-en-s27",
+        "euler-en-s28",
+        "euler-en-s29",
+        "euler-en-s30",
+        "euler-en-s31",
+        "euler-en-s32",
+        "euler-en-s33",
+        "euler-en-s25",
+        "euler-en-s34"
+      ]
+    },
+    "solutio_facilis_1765/04-collinear-isosceles-casus/la": {
+      "id": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+      "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+      "type": "la",
+      "title": "Euler (1765) §§ 25–34 — Latina (1767)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/la.html",
+      "description": "§ 25. Casus quo quatuor puncta in directum sunt sita",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 25–34 — Latina (1767)",
+      "labels": [
+        "euler-04-la",
+        "euler-la-s26",
+        "euler-la-s27",
+        "euler-la-s28",
+        "euler-la-s29",
+        "euler-la-s30",
+        "euler-la-s31",
+        "euler-la-s32",
+        "euler-la-s33",
+        "euler-la-s25",
+        "euler-la-s34"
+      ]
+    },
+    "solutio_facilis_1765/04-collinear-isosceles-casus/notes": {
+      "id": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
+      "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
+      "type": "notes",
+      "title": "Euler (1765) §§ 25–34 — Critical & Symbolic Notes",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/notes.html",
+      "description": "In §§ 28–29 (pp. 119–120), Euler bisects the segment EH (= 2d) and classifies every isosceles triangle according as EG < d (Fig. 8, a > c) or EG > d (Fig. 9, a < c). Geometrically, the midpoint of EH is precisely Feuerbach’s nine-point…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 25–34 — Critical & Symbolic Notes",
+      "labels": [
+        "euler-04-notes"
+      ]
+    },
+    "solutio_facilis_1765/04-collinear-isosceles-casus/summary": {
+      "id": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
+      "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
+      "type": "summary",
+      "title": "Euler (1765) §§ 25–34 — Summary",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/summary.html",
+      "description": "Isosceles Characterization of Euler-Line Collinearity (§§ 25–29): The incenter G = X(1) lies on the Euler Line EH if and only if \\triangle ABC is isosceles (a = b). Setting EH = 2d around the midpoint of EH (namely the nine-point center L…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euler (1765) §§ 25–34 — Summary",
+      "labels": [
+        "euler-04-summary"
+      ]
+    },
+    "solutio_facilis_1765/index": {
+      "id": "solutio_facilis_1765/index",
+      "docname": "solutio_facilis_1765/index",
+      "type": "book",
+      "title": "An Easy Solution of Certain Very Difficult Geometric Problems",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/",
+      "subtitle": "Solutio facilis problematum quorumdam geometricorum difficillimorum (1765)",
+      "description": "Euler’s 1765 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical triangle centers, and solving the inverse…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "facets": {
+        "author": "Leonhard Euler",
+        "year": "1765",
+        "year_sort": 1765,
+        "year_display": "1765"
+      },
+      "labels": [
+        "solutio_facilis_1765-index",
+        "euler-1765-index",
+        "table-of-contents"
+      ]
+    },
+    "solutio_facilis_1765/title-la": {
+      "id": "solutio_facilis_1765/title-la",
+      "docname": "solutio_facilis_1765/title-la",
+      "type": "book_title",
+      "title": "Solutio facilis problematum quorumdam geometricorum difficillimorum",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/title-la.html",
+      "subtitle": "Leonhardus Euler (Petropoli, MDCCLXVII)",
+      "description": "Latin · English · Summary · Notes",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "facets": {
+        "author": "Leonhardus Euler"
+      },
+      "labels": [
+        "solutio_facilis_1765-title-la"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/euler/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/euler/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-euler-1765": "bibliography",
+    "cite-feuerbach-1822": "bibliography",
+    "cite-ceva-1678": "bibliography",
+    "cite-menelaus-sphaerica": "bibliography",
+    "cite-euclid-elements": "bibliography",
+    "cite-euclid-data": "bibliography",
+    "cite-lhuilier-1810": "bibliography",
+    "cite-fagnano-1775": "bibliography",
+    "cite-fuss-1797": "bibliography",
+    "cite-brianchon-poncelet-1821": "bibliography",
+    "cite-terquem-1842": "bibliography",
+    "cite-altshiller-court-1952": "bibliography",
+    "cite-kimberling-etc": "bibliography",
+    "cite-wildberger-2005": "bibliography",
+    "connect": "connect",
+    "glossary": "glossary",
+    "term-euler-line": "glossary",
+    "term-nine-point-circle": "glossary",
+    "term-feuerbach-point": "glossary",
+    "term-tritangent-circles": "glossary",
+    "term-orthic-triangle": "glossary",
+    "term-feuerbach-triangle": "glossary",
+    "term-quadrance": "glossary",
+    "term-harmonic-range": "glossary",
+    "term-casus-irreducibilis": "glossary",
+    "term-symmetric-polynomials": "glossary",
+    "person-altshiller-court": "people/altshiller-court",
+    "person-apollonius": "people/apollonius",
+    "person-brianchon": "people/brianchon",
+    "person-buzengeiger": "people/buzengeiger",
+    "person-ceva": "people/ceva",
+    "person-euclid": "people/euclid",
+    "person-euler": "people/euler",
+    "person-fagnano": "people/fagnano",
+    "person-feuerbach": "people/feuerbach",
+    "person-fuss": "people/fuss",
+    "persons": "people/index",
+    "person-kimberling": "people/kimberling",
+    "person-lhuilier": "people/lhuilier",
+    "person-menelaus": "people/menelaus",
+    "person-pappus": "people/pappus",
+    "person-poncelet": "people/poncelet",
+    "person-stewart": "people/stewart",
+    "person-terquem": "people/terquem",
+    "person-wildberger": "people/wildberger",
+    "euler-01-en": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s2": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s3": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s4": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s5": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s6": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s7": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s8": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s9": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s1": "solutio_facilis_1765/01-four-centers/index",
+    "euler-01-la": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s2": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s3": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s4": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s5": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s6": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s7": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s8": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s9": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s1": "solutio_facilis_1765/01-four-centers/la",
+    "euler-01-notes": "solutio_facilis_1765/01-four-centers/notes",
+    "euler-01-summary": "solutio_facilis_1765/01-four-centers/summary",
+    "euler-02-en": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s11": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s14": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s16": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s17": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s10": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s12": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s13": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s15": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s18": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-02-la": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s11": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s14": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s16": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s17": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s10": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s12": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s13": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s15": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s18": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-02-notes": "solutio_facilis_1765/02-six-distances-euler-line/notes",
+    "euler-02-summary": "solutio_facilis_1765/02-six-distances-euler-line/summary",
+    "euler-03-en": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s20": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s21": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s22": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s23": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s24": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s19": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-03-la": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s20": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s21": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s22": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s23": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s24": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s19": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-03-notes": "solutio_facilis_1765/03-reconstruction-cubic/notes",
+    "euler-03-summary": "solutio_facilis_1765/03-reconstruction-cubic/summary",
+    "euler-04-en": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s26": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s27": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s28": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s29": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s30": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s31": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s32": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-04-la": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s26": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s27": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s28": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s29": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s30": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s31": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s32": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-04-notes": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
+    "euler-04-summary": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
+    "solutio_facilis_1765-index": "solutio_facilis_1765/index",
+    "euler-1765-index": "solutio_facilis_1765/index",
+    "table-of-contents": "solutio_facilis_1765/index",
+    "solutio_facilis_1765-title-la": "solutio_facilis_1765/title-la",
+    "usage": "usage/index"
+  }
+}
