@@ -103,7 +103,7 @@
       "title": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
       "url": "https://geometor.github.io/euler/bibliography/euler-1765.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. ……",
+      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. …",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
@@ -212,23 +212,149 @@
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/brianchon-poncelet-1821": {
+      "id": "concordance/brianchon-poncelet-1821",
+      "docname": "concordance/brianchon-poncelet-1821",
+      "type": "reference",
+      "title": "Brianchon Poncelet 1821",
+      "url": "https://geometor.github.io/euler/concordance/brianchon-poncelet-1821.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Charles Julien Brianchon & Jean-Victor Poncelet — Recherches sur la détermination d’une hyperbole équilatère (1821) (1820) Citation Key: brianchon_poncelet_1821 Publication / Locus: Annales de mathématiques…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Brianchon Poncelet 1821",
+      "facets": {
+        "year": "1820",
+        "year_sort": 1820,
+        "year_display": "1820",
+        "edition_year": "1821",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "brianchon_poncelet_1821"
+      },
+      "labels": [
+        "cite-brianchon-poncelet-1821"
+      ]
+    },
+    "concordance/feuerbach-1822": {
+      "id": "concordance/feuerbach-1822",
+      "docname": "concordance/feuerbach-1822",
+      "type": "reference",
+      "title": "Feuerbach 1822",
+      "url": "https://geometor.github.io/euler/concordance/feuerbach-1822.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Karl Wilhelm Feuerbach — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks (1822) (1822) Citation Key: feuerbach_1822 Publication / Locus: Mit einer Vorrede von Karl Buzengeiger. Nürnberg…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Feuerbach 1822",
+      "facets": {
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "feuerbach_1822"
+      },
+      "labels": [
+        "cite-feuerbach-1822"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/euler/concordance.html",
+      "url": "https://geometor.github.io/euler/concordance/",
       "kicker": "GEOMETOR • euler",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following euler.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "euler-concordance",
-        "cite-feuerbach-1822",
-        "cite-lhuilier-1810",
-        "cite-brianchon-poncelet-1821",
-        "cite-terquem-1842",
+        "euler-concordance"
+      ]
+    },
+    "concordance/lhuilier-1810": {
+      "id": "concordance/lhuilier-1810",
+      "docname": "concordance/lhuilier-1810",
+      "type": "reference",
+      "title": "Lhuilier 1810",
+      "url": "https://geometor.github.io/euler/concordance/lhuilier-1810.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Simon Antoine Jean L’Huilier — Analogies entre les triangles plans et sphériques (1810) (1810) Citation Key: lhuilier_1810 Publication / Locus: Annales de mathématiques pures et appliquées (ed. J. D. Gergonne)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Lhuilier 1810",
+      "facets": {
+        "year": "1810",
+        "year_sort": 1810,
+        "year_display": "1810",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "lhuilier_1810"
+      },
+      "labels": [
+        "cite-lhuilier-1810"
+      ]
+    },
+    "concordance/terquem-1842": {
+      "id": "concordance/terquem-1842",
+      "docname": "concordance/terquem-1842",
+      "type": "reference",
+      "title": "Terquem 1842",
+      "url": "https://geometor.github.io/euler/concordance/terquem-1842.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Olry Terquem — Considérations sur le triangle rectiligne (1842) (1842) Citation Key: terquem_1842 Publication / Locus: Nouvelles annales de mathématiques, Tom. I (1842), pp. 79–84, 196–200. Context: Introduced…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Terquem 1842",
+      "facets": {
+        "year": "1842",
+        "year_sort": 1842,
+        "year_display": "1842",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "terquem_1842"
+      },
+      "labels": [
+        "cite-terquem-1842"
+      ]
+    },
+    "concordance/wildberger-2005": {
+      "id": "concordance/wildberger-2005",
+      "docname": "concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Wildberger 2005",
+      "url": "https://geometor.github.io/euler/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005) (2005) Citation Key: wildberger_2005 Publication / Locus: Sydney: Wild Egg Books, 2005. Sister repository…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Wildberger 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
         "cite-wildberger-2005"
       ]
     },
@@ -1431,12 +1557,12 @@
     "bibliography": "bibliography/index",
     "cite-kimberling-etc": "bibliography/kimberling-etc",
     "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
-    "euler-concordance": "concordance",
-    "cite-feuerbach-1822": "concordance",
-    "cite-lhuilier-1810": "concordance",
-    "cite-brianchon-poncelet-1821": "concordance",
-    "cite-terquem-1842": "concordance",
-    "cite-wildberger-2005": "concordance",
+    "cite-brianchon-poncelet-1821": "concordance/brianchon-poncelet-1821",
+    "cite-feuerbach-1822": "concordance/feuerbach-1822",
+    "euler-concordance": "concordance/index",
+    "cite-lhuilier-1810": "concordance/lhuilier-1810",
+    "cite-terquem-1842": "concordance/terquem-1842",
+    "cite-wildberger-2005": "concordance/wildberger-2005",
     "connect": "connect",
     "glossary": "glossary",
     "term-euler-line": "glossary",
