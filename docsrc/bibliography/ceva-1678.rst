@@ -1,0 +1,18 @@
+:type: reference
+:year: 1678
+:card_ref: ceva:de_lineis_rectis/index
+:citation_key: ceva_1678
+:description: Citation Key: ceva_1678 Publication / Locus: Mediolani: Ex Typographia Ludovici Montiae, 1678. * Context: Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the…
+
+.. _cite-ceva-1678:
+
+Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)
+=================================================================================
+
+**Citation Key:** ``ceva_1678``
+* **Publication / Locus:** Mediolani: Ex Typographia Ludovici Montiae, 1678.
+* **Context:** Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the existence of the centroid, incenter, excenters, and orthocenter. Edited in sister repository ``geometor/ceva``.
+
+.. citation-formats::
+
+.. backlinks::

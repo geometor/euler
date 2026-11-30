@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Biographical profiles of Leonhard Euler and historical interlocutors
-      * :doc:`Bibliography <bibliography>` — *Novi Commentarii* (1767), *Opera Omnia* Vol. 26, and Eneström E325 sources
+      * :doc:`Bibliography </bibliography/index>` — *Novi Commentarii* (1767), *Opera Omnia* Vol. 26, and Eneström E325 sources
       * :doc:`Glossary <glossary>` — Key definitions of symmetric polynomials, Euler line, and *casus irreducibilis*
 
    .. container:: home-col
@@ -69,7 +69,7 @@ Reference & Project
 
    solutio_facilis_1765/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
@@ -77,3 +77,5 @@ Reference & Project
    log/index
    modules/index
    todos/index
+   sources/index
+   concordance
