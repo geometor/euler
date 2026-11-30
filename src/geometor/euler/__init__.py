@@ -11,7 +11,6 @@ Provides:
 
 from __future__ import annotations
 
-from .app import main, run
 from geometor.euler.euler import (
     EulerCentersResult,
     EulerCubicExample,
@@ -29,7 +28,9 @@ from geometor.euler.primitives import (
     construct_perp_bisector,
 )
 
-__version__ = "0.1.0"
+from .app import main, run
+
+__version__ = "0.1.1"
 
 __all__ = [
     "EulerCentersResult",

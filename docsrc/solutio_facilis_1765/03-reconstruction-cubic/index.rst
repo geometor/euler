@@ -1,6 +1,8 @@
 :order: 3
 :title: Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic
 :layout: book
+:folio: § 19
+:folios: § 19, § 19 (cont.), § 21 (cont.), § 23 (cont.)
 
 .. _euler-03-en:
 
@@ -17,9 +19,6 @@ The Inverse Reconstruction Problem & Side-Length Cubic (§§ 19–24)
 
 .. _euler-en-s19:
 
-.. folio:: § 19
-   :page: 114
-
 § 19. Dimension-2 Auxiliary Invariants P, Q, R
 ----------------------------------------------
 
@@ -34,9 +33,6 @@ so that :math:`P, Q, R` are quantities involving two dimensions [of length]. Sin
 .. math::
 
    p = \sqrt{P}, \qquad q = \frac{1}{4}P + 2Q + \frac{Q^2}{R}, \qquad \text{and} \qquad r = Q\sqrt{P},
-
-.. folio:: § 19 (cont.)
-   :page: 115
 
 and :math:`4\mathcal{A}^2 = \frac{PQ^2}{R}`, and our six intervals will be so expressed:
 
@@ -66,9 +62,6 @@ Which problem we shall be able to resolve concisely enough from the properties o
 -----------------------------------------
 
 **Solution.** Since the position of these four points is given through their mutual distances, let us call:
-
-.. folio:: § 21 (cont.)
-   :page: 116
 
 .. math::
 
@@ -121,9 +114,6 @@ whose three roots will give the three sides of the sought triangle, whereby its 
 ------------------------------------------------------
 
 **Example.** Taking the sides of the triangle :math:`a = 5`, :math:`b = 6`, and :math:`c = 7`, so that the area is :math:`\mathcal{A} = 6\sqrt{6}`, therefrom are collected the squared distances of the four points:
-
-.. folio:: § 23 (cont.)
-   :page: 117
 
 .. math::
 

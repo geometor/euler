@@ -1,6 +1,8 @@
 :order: 2
 :title: Euler (1765) §§ 10–18 — Symmetric Polynomials, Six Quadrances & The Euler Line
 :layout: book
+:folio: § 10
+:folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
 
 .. _euler-02-en:
 
@@ -20,9 +22,6 @@ Symmetric Polynomials, Six Mutual Quadrances & The Euler Line (§§ 10–18)
 
 .. _euler-en-s10:
 
-.. folio:: § 10
-   :page: 107
-
 § 10. Expression of the Six Squared Inter-Center Distances
 ----------------------------------------------------------
 
@@ -33,9 +32,6 @@ Hence we shall now be able to define the distances among these four points, if i
    EF^2 &= (AP - AQ)^2 + (PE - QF)^2 \\
    EG^2 &= (AP - AR)^2 + (PE - RG)^2 \\
    EH^2 &= (AP - AS)^2 + (PE - SH)^2
-
-.. folio:: § 10 (cont.)
-   :page: 108
 
 .. math::
 
@@ -73,9 +69,6 @@ the area :math:`\mathcal{A}` is so expressed that:
 Having noted this, I am going to reduce each of the six distances above separately to these new quantities.
 
 .. _euler-en-s12:
-
-.. folio:: § 12
-   :page: 109
 
 § 12. I. Investigation of the Distance of Points E and F
 --------------------------------------------------------
@@ -122,9 +115,6 @@ which expression may be reduced [using :math:`16\mathcal{A}^2 = -p^4 + 4p^2q - 8
 
 .. _euler-en-s13:
 
-.. folio:: § 13
-   :page: 110
-
 § 13. II. Investigation of the Distance of Points E and G
 ---------------------------------------------------------
 
@@ -156,9 +146,6 @@ Before reducing this expression to the letters :math:`p, q`, and :math:`r`, I ob
    EG^2 + a^2 + b^2 + c^2 - ab - ac - bc
    &= \frac{abc}{4\mathcal{A}^2}\left(a^3 + b^3 + c^3 - a^2b - ab^2 - a^2c - ac^2 - b^2c - bc^2 + 3abc\right) \\
    &= \frac{abc(a^2 + b^2 + c^2 - 2ab - 2ac - 2bc)(a + b + c)}{4\mathcal{A}^2} + \frac{9a^2b^2c^2}{4\mathcal{A}^2}.
-
-.. folio:: § 13 (cont.)
-   :page: 111
 
 Now since :math:`a^2 + b^2 + c^2 = p^2 - 2q`, the reduction is easy, inasmuch as there comes forth:
 
@@ -205,9 +192,6 @@ wherein substitution is easily accomplished, for there results:
 
 .. _euler-en-s15:
 
-.. folio:: § 15
-   :page: 112
-
 § 15. IV. Investigation of the Distance of Points F and G
 ---------------------------------------------------------
 
@@ -241,9 +225,6 @@ For this case [between :g:`F <0114.g1:X2>` and :g:`H <0114.g1:X3>`] we have:
 
    AQ - AS &= \frac{3c^2 + b^2 - a^2}{6c} - \frac{1}{2}c = \frac{b^2 - a^2}{6c}, \\
    QF - SH &= \frac{2\mathcal{A}}{3c} - \frac{c(a^2 + b^2 - c^2)}{8\mathcal{A}} = \frac{2c^4 - (a^2 + b^2)c^2 - (a^2 - b^2)^2}{24c\mathcal{A}}.
-
-.. folio:: § 16 (cont.)
-   :page: 113
 
 Now if we compare these formulas with the first case (§ 12), we discover that:
 
@@ -283,9 +264,6 @@ whence upon performing the substitution we collect:
    GH^2 = \frac{r}{16p\mathcal{A}^2}\left(p^4 - 4p^2q + 9pr\right) = \frac{r(p^3 - 4pq + 9r)}{16\mathcal{A}^2}, \qquad \text{or} \qquad GH^2 = \frac{r^2}{16\mathcal{A}^2} - \frac{r}{p}.
 
 .. _euler-en-s18:
-
-.. folio:: § 18
-   :page: 114
 
 § 18. Synopsis of the Six Quadrances, Discovery of the Euler Line & Stewart's Law
 ---------------------------------------------------------------------------------

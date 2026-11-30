@@ -2,6 +2,8 @@
 :title: Euler (1765) §§ 19–24 — Latina (1767)
 :track_label: Latin
 :layout: book
+:folio: § 19
+:folios: § 19, § 19 (cont.), § 21 (cont.), § 23 (cont.)
 
 .. _euler-03-la:
 
@@ -18,9 +20,6 @@ Caput III: Problema Inuersum et Aequatio Cubica Laterum (§§ 19–24)
 
 .. _euler-la-s19:
 
-.. folio:: § 19
-   :page: 114
-
 § 19. Quantitates auxiliares duarum dimensionum P, Q, R
 -------------------------------------------------------
 
@@ -30,12 +29,7 @@ Quo nunc has formulas ad maiorem simplicitatem reuocemus, ponamus :math:`4pq - p
 
    \frac{rr}{ps} = R, \qquad \frac{r}{p} = Q \qquad \text{et} \qquad pp = P
 
-ita vt :math:`P, Q, R` sint quantitates duas dimensiones inuoluentes. Quoniam igitur hinc est :math:`\frac{-s}{p} = \frac{QQ}{R}` [*sic*; lege :math:`\frac{s}{p} = \frac{QQ}{R}`] erit :math:`p = \sqrt{P}`; :math:`q = \frac{1}{4}P + 2Q + \frac{QQ}{R}`, et :math:`r = Q\sqrt{P}`, at-
-
-.. folio:: § 19 (cont.)
-   :page: 115
-
-que :math:`4\mathcal{A}\mathcal{A} = \frac{PQQ}{R}` et interualla nostra ita exprimentur:
+ita vt :math:`P, Q, R` sint quantitates duas dimensiones inuoluentes. Quoniam igitur hinc est :math:`\frac{-s}{p} = \frac{QQ}{R}` [*sic*; lege :math:`\frac{s}{p} = \frac{QQ}{R}`] erit :math:`p = \sqrt{P}`; :math:`q = \frac{1}{4}P + 2Q + \frac{QQ}{R}`, et :math:`r = Q\sqrt{P}`, atque :math:`4\mathcal{A}\mathcal{A} = \frac{PQQ}{R}` et interualla nostra ita exprimentur:
 
 .. math::
 
@@ -63,9 +57,6 @@ Quod problema ex hactenus erutis horum punctorum affectionibus satis concinne re
 -------------
 
 **Solutio.** Cum positio horum quatuor punctorum per eorum distantias detur, vocemus:
-
-.. folio:: § 21 (cont.)
-   :page: 116
 
 .. math::
 
@@ -115,9 +106,6 @@ cuius tres radices dabunt tria latera trianguli quaesiti, quo pacto eius constru
 ------------------------------------
 
 **Exemplum.** Sumtis lateribus trianguli :math:`a = 5`, :math:`b = 6` et :math:`c = 7`, vt sit area :math:`\mathcal{A} = 6\sqrt{6}`, inde colliguntur distantiae quaternorum punctorum:
-
-.. folio:: § 23 (cont.)
-   :page: 117
 
 .. math::
 

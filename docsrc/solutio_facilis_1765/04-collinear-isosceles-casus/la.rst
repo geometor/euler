@@ -2,6 +2,8 @@
 :title: Euler (1765) §§ 25–34 — Latina (1767)
 :track_label: Latin
 :layout: book
+:folio: § 25
+:folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
 
 .. _euler-04-la:
 
@@ -18,9 +20,6 @@ Caput IV: Casus Punctorum in Directum Sitorum et Trisectio Anguli (§§ 25–34)
 
 .. _euler-la-s25:
 
-.. folio:: § 25
-   :page: 117
-
 § 25. Casus quo quatuor puncta in directum sunt sita
 ----------------------------------------------------
 
@@ -29,9 +28,6 @@ Hoc ergo casu (`Fig. 7.`) cum sit:
 .. math::
 
    FH = g; \quad FG = h; \quad GH = f; \quad EF = 2g; \quad EH = 3g \quad \text{et} \quad EG = 2g - h
-
-.. folio:: § 25 (cont.)
-   :page: 118
 
 erit :math:`g = f - h`, vnde facta hac substitutione colligimus:
 
@@ -81,12 +77,7 @@ cuius radices manifesto sunt :math:`f, f`, et :math:`2f - 3h`. Quocirca triangul
 § 27. Solutio directa trianguli isoscelis
 -----------------------------------------
 
-Hic autem casus per se solutu est facilis, cum recta illa, in qua sunt puncta data triangu-
-
-.. folio:: § 27 (cont.)
-   :page: 119
-
-lum in duas partes similes necessario secet, ideoque triangulum sit isosceles. Posito autem statim a principio :math:`b = a`, fit :math:`\mathcal{A} = \tfrac{1}{4}c\sqrt{4aa - cc}` et :math:`AP = AQ = AR = AS = \tfrac{1}{2}c`, tum vero
+Hic autem casus per se solutu est facilis, cum recta illa, in qua sunt puncta data triangulum in duas partes similes necessario secet, ideoque triangulum sit isosceles. Posito autem statim a principio :math:`b = a`, fit :math:`\mathcal{A} = \tfrac{1}{4}c\sqrt{4aa - cc}` et :math:`AP = AQ = AR = AS = \tfrac{1}{2}c`, tum vero
 
 .. math::
 
@@ -112,12 +103,7 @@ Hic duos casus contemplari conuenit prout fuerit vel :math:`a > c` vel :math:`a 
 
 **I.** Si :math:`a > c` puncta erunt disposita vti `Tab. II. fig. 8.` refert, vbi est :math:`HF = \tfrac{1}{3}EH` seu :math:`EF = \tfrac{2}{3}EH` et :math:`EG < \tfrac{1}{2}EH` hocque casu punctum basis medium :math:`O` in recta :math:`HE` producta vltra :math:`E` cadit: vt sit :math:`OE = \frac{cc}{2\sqrt{4aa - cc}}`.
 
-**II.** Si :math:`a < c`, puncta erunt disposita vti `fig. 9.` refert, vbi est iterum :math:`HF = \tfrac{1}{3}EH` seu :math:`EF = \tfrac{2}{3}EH` at :math:`EG > \tfrac{1}{2}EH`. Hoc autem casu punctum basis medium :math:`O` in recta :math:`EH` producta vltra :math:`H` cadit; vt sit
-
-.. folio:: § 28 (cont.)
-   :page: 120
-
-:math:`HO = \frac{2aa - cc}{2\sqrt{4aa - cc}}`, vnde si :math:`2aa < cc` punctum :math:`O` adeo intra :math:`H` et :math:`E` cadit.
+**II.** Si :math:`a < c`, puncta erunt disposita vti `fig. 9.` refert, vbi est iterum :math:`HF = \tfrac{1}{3}EH` seu :math:`EF = \tfrac{2}{3}EH` at :math:`EG > \tfrac{1}{2}EH`. Hoc autem casu punctum basis medium :math:`O` in recta :math:`EH` producta vltra :math:`H` cadit; vt sit :math:`HO = \frac{2aa - cc}{2\sqrt{4aa - cc}}`, vnde si :math:`2aa < cc` punctum :math:`O` adeo intra :math:`H` et :math:`E` cadit.
 
 .. _euler-la-s29:
 
@@ -161,9 +147,6 @@ eritque :math:`FH = g = \tfrac{1}{3}k`, :math:`EF = \tfrac{2}{3}k` et :math:`FG 
 
    R = \frac{4f^4}{2ff + 2ee - kk}, \qquad Q = \frac{ff(kk - ff - 2ee)}{2ee + 2ff - kk}
 
-.. folio:: § 30 (cont.)
-   :page: 121
-
 .. math::
 
    \text{et } P = \frac{27f^4}{2ee + 2ff - kk} + 2ee - 8ff - 3kk = \frac{4e^4 + 11f^4 + 3k^4 - 12eeff + 2ffkk - 8eekk}{2ee + 2ff - kk}
@@ -204,12 +187,7 @@ alioquin problema nullam admitteret solutionem.
 § 32. Exemplum casus ee = ff
 ----------------------------
 
-*Exempl.* Sit :math:`ee = ff` erit :math:`R = \frac{4f^4}{4ff - kk}`; :math:`Q = \frac{ff(kk - 3ff)}{4ff - kk}` et :math:`P = \frac{27f^4}{4ff - kk} - 6ff - 3kk = \frac{3(kk - ff)^2}{4ff - kk}`; atque :math:`\frac{QQ}{R} = \frac{(kk - 3ff)^2}{4(4ff - kk)}` ideoque :math:`p = \frac{(kk - ff)\sqrt{3}}{\sqrt{4ff - kk}}`; :math:`q = \frac{k^4 - ffkk - 3f^4}{4ff - kk}`; et :math:`r = \frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{4(4ff - kk)\sqrt{4ff - kk}}`
-
-.. folio:: § 32 (cont.)
-   :page: 122
-
-sit iam :math:`ee = ff = 2` et :math:`kk = 7`; fietque :math:`p = 5\sqrt{3}`; :math:`q = 23`, et :math:`r = 10\sqrt{3}` et latera trianguli quaesiti erunt radices huius aequationis cubicae :math:`z^3 - 5zz\sqrt{3} + 23z - 10\sqrt{3} = 0`, quae posito :math:`z = \frac{y}{\sqrt{3}}` abit in :math:`y^3 - 15yy + 69y - 90 = 0` cuius vna radix est :math:`y = 6`, vnde binae reliquae sunt :math:`y = \frac{9 + \sqrt{21}}{2}` et :math:`y = \frac{9 - \sqrt{21}}{2}` sicque trianguli quaesiti latera sunt:
+*Exempl.* Sit :math:`ee = ff` erit :math:`R = \frac{4f^4}{4ff - kk}`; :math:`Q = \frac{ff(kk - 3ff)}{4ff - kk}` et :math:`P = \frac{27f^4}{4ff - kk} - 6ff - 3kk = \frac{3(kk - ff)^2}{4ff - kk}`; atque :math:`\frac{QQ}{R} = \frac{(kk - 3ff)^2}{4(4ff - kk)}` ideoque :math:`p = \frac{(kk - ff)\sqrt{3}}{\sqrt{4ff - kk}}`; :math:`q = \frac{k^4 - ffkk - 3f^4}{4ff - kk}`; et :math:`r = \frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{4(4ff - kk)\sqrt{4ff - kk}}` sit iam :math:`ee = ff = 2` et :math:`kk = 7`; fietque :math:`p = 5\sqrt{3}`; :math:`q = 23`, et :math:`r = 10\sqrt{3}` et latera trianguli quaesiti erunt radices huius aequationis cubicae :math:`z^3 - 5zz\sqrt{3} + 23z - 10\sqrt{3} = 0`, quae posito :math:`z = \frac{y}{\sqrt{3}}` abit in :math:`y^3 - 15yy + 69y - 90 = 0` cuius vna radix est :math:`y = 6`, vnde binae reliquae sunt :math:`y = \frac{9 + \sqrt{21}}{2}` et :math:`y = \frac{9 - \sqrt{21}}{2}` sicque trianguli quaesiti latera sunt:
 
 .. math::
 
@@ -241,9 +219,6 @@ quae sunt :math:`y = \frac{3(kk - 2ff) \pm k\sqrt{3(4ff - kk)}}{2}` sicque tria 
    c = \frac{ff\sqrt{3}}{\sqrt{4ff - kk}}.
 
 .. _euler-la-s34:
-
-.. folio:: § 34
-   :page: 123
 
 § 34. Casus irreducibilis et anguli trisectio
 ---------------------------------------------
