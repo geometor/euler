@@ -23,33 +23,181 @@
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/ceva-1678": {
+      "id": "bibliography/ceva-1678",
+      "docname": "bibliography/ceva-1678",
+      "type": "reference",
+      "title": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "url": "https://geometor.github.io/euler/bibliography/ceva-1678.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: ceva_1678 Publication / Locus: Mediolani: Ex Typographia Ludovici Montiae, 1678. Context: Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "facets": {
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678"
+      },
+      "bib": {
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "cite-ceva-1678"
+      ]
+    },
+    "bibliography/euclid-data": {
+      "id": "bibliography/euclid-data",
+      "docname": "bibliography/euclid-data",
+      "type": "reference",
+      "title": "Euclid of Alexandria — Data",
+      "url": "https://geometor.github.io/euler/bibliography/euclid-data.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: euclid_data Publication / Locus: Euclidis Data, Greek text of ancient geometric analysis. Context: Praised by Karl Buzengeiger in the 1822 Vorrede (p. IV) as the classical model for analytical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria — Data",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1822"
+      },
+      "bib": {
+        "citation_key": "euclid_data"
+      },
+      "labels": [
+        "cite-euclid-data"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Euclid of Alexandria — Elements (Stoicheia)",
+      "url": "https://geometor.github.io/euler/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: euclid_elements Publication / Locus: Books I–IV & VI, ed. T. L. Heath, Cambridge University Press, 1908. Context: Axiomatic foundation for the circumcircle (IV.5), incircle (IV.4), and every…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria — Elements (Stoicheia)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/euler-1765": {
+      "id": "bibliography/euler-1765",
+      "docname": "bibliography/euler-1765",
+      "type": "reference",
+      "title": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "url": "https://geometor.github.io/euler/bibliography/euler-1765.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. ……",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "facets": {
+        "year": "1765",
+        "year_sort": 1765,
+        "year_display": "1765",
+        "edition_year": "1767"
+      },
+      "bib": {
+        "citation_key": "euler_1765"
+      },
+      "labels": [
+        "cite-euler-1765"
+      ]
+    },
+    "bibliography/fagnano-1775": {
+      "id": "bibliography/fagnano-1775",
+      "docname": "bibliography/fagnano-1775",
+      "type": "reference",
+      "title": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
+      "url": "https://geometor.github.io/euler/bibliography/fagnano-1775.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: fagnano_1775 Publication / Locus: Nova Acta Eruditorum, Leipzig, 1775. Context: Cited by Feuerbach in § 19 (p. 15) for the minimal-perimeter property of the orthic triangle triangle MNP.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
+      "facets": {
+        "year": "1775",
+        "year_sort": 1775,
+        "year_display": "1775"
+      },
+      "bib": {
+        "citation_key": "fagnano_1775"
+      },
+      "labels": [
+        "cite-fagnano-1775"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/euler/bibliography.html",
+      "url": "https://geometor.github.io/euler/bibliography/",
       "kicker": "GEOMETOR • euler",
-      "description": "Every inline :cite: reference across the Euler (1765/1767) and Feuerbach (1822) codices links directly to its entry below.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1783).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-euler-1765",
-        "cite-feuerbach-1822",
-        "cite-ceva-1678",
-        "cite-menelaus-sphaerica",
-        "cite-euclid-elements",
-        "cite-euclid-data",
-        "cite-lhuilier-1810",
-        "cite-fagnano-1775",
-        "cite-fuss-1797",
-        "cite-brianchon-poncelet-1821",
-        "cite-terquem-1842",
-        "cite-altshiller-court-1952",
-        "cite-kimberling-etc",
-        "cite-wildberger-2005"
+        "bibliography"
+      ]
+    },
+    "bibliography/kimberling-etc": {
+      "id": "bibliography/kimberling-etc",
+      "docname": "bibliography/kimberling-etc",
+      "type": "reference",
+      "title": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/euler/bibliography/kimberling-etc.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: kimberling_etc Publication / Locus: Online & Book Codex in sister repository geometor/etc. Context: Canonical indexing of X(1)–X(5) and the Feuerbach point X(11).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "bibliography/menelaus-sphaerica": {
+      "id": "bibliography/menelaus-sphaerica",
+      "docname": "bibliography/menelaus-sphaerica",
+      "type": "reference",
+      "title": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "url": "https://geometor.github.io/euler/bibliography/menelaus-sphaerica.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: menelaus_sphaerica Publication / Locus: Sphaerica, Book III, Lemma 1. Context: Dual transversal collinearity theorem governing projective collinearity and harmonic cross-ratios along the Euler…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "facets": {
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "menelaus_sphaerica"
+      },
+      "labels": [
+        "cite-menelaus-sphaerica"
       ]
     },
     "changelog": {
@@ -63,6 +211,26 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/euler/concordance.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following euler.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "euler-concordance",
+        "cite-feuerbach-1822",
+        "cite-lhuilier-1810",
+        "cite-brianchon-poncelet-1821",
+        "cite-terquem-1842",
+        "cite-wildberger-2005"
+      ]
     },
     "connect": {
       "id": "connect",
@@ -1166,6 +1334,67 @@
         "solutio_facilis_1765-title-la"
       ]
     },
+    "sources/altshiller-court-1952": {
+      "id": "sources/altshiller-court-1952",
+      "docname": "sources/altshiller-court-1952",
+      "type": "source_record",
+      "title": "Nathan Altshiller-Court — College Geometry (1952)",
+      "url": "https://geometor.github.io/euler/sources/altshiller-court-1952.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: altshiller_court_1952 Publication / Locus: 2nd ed., New York: Barnes & Noble, 1952, Chapters IV–V. Context: Modern synthetic exposition of the Euler line, nine-point circle, orthic triangle, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nathan Altshiller-Court — College Geometry (1952)",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952"
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "sources/fuss-1797": {
+      "id": "sources/fuss-1797",
+      "docname": "sources/fuss-1797",
+      "type": "source_record",
+      "title": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
+      "url": "https://geometor.github.io/euler/sources/fuss-1797.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Citation Key: fuss_1797 Publication / Locus: Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125. Context: Cited alongside Euler’s E325 by Feuerbach in § 49 (p. 34) on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
+      "facets": {
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797"
+      },
+      "bib": {
+        "citation_key": "fuss_1797"
+      },
+      "labels": [
+        "cite-fuss-1797"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/euler/sources/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
     "todos/index": {
       "id": "todos/index",
       "docname": "todos/index",
@@ -1194,21 +1423,20 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-euler-1765": "bibliography",
-    "cite-feuerbach-1822": "bibliography",
-    "cite-ceva-1678": "bibliography",
-    "cite-menelaus-sphaerica": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-euclid-data": "bibliography",
-    "cite-lhuilier-1810": "bibliography",
-    "cite-fagnano-1775": "bibliography",
-    "cite-fuss-1797": "bibliography",
-    "cite-brianchon-poncelet-1821": "bibliography",
-    "cite-terquem-1842": "bibliography",
-    "cite-altshiller-court-1952": "bibliography",
-    "cite-kimberling-etc": "bibliography",
-    "cite-wildberger-2005": "bibliography",
+    "cite-ceva-1678": "bibliography/ceva-1678",
+    "cite-euclid-data": "bibliography/euclid-data",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-euler-1765": "bibliography/euler-1765",
+    "cite-fagnano-1775": "bibliography/fagnano-1775",
+    "bibliography": "bibliography/index",
+    "cite-kimberling-etc": "bibliography/kimberling-etc",
+    "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
+    "euler-concordance": "concordance",
+    "cite-feuerbach-1822": "concordance",
+    "cite-lhuilier-1810": "concordance",
+    "cite-brianchon-poncelet-1821": "concordance",
+    "cite-terquem-1842": "concordance",
+    "cite-wildberger-2005": "concordance",
     "connect": "connect",
     "glossary": "glossary",
     "term-euler-line": "glossary",
@@ -1329,6 +1557,9 @@
     "table-of-contents": "solutio_facilis_1765/index",
     "solutio_facilis_1765-summary": "solutio_facilis_1765/summary",
     "solutio_facilis_1765-title-la": "solutio_facilis_1765/title-la",
+    "cite-altshiller-court-1952": "sources/altshiller-court-1952",
+    "cite-fuss-1797": "sources/fuss-1797",
+    "sources": "sources/index",
     "usage": "usage/index"
   }
 }
