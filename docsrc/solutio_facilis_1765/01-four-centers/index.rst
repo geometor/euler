@@ -1,6 +1,8 @@
 :order: 1
 :title: Euler (1765) §§ 1–9 — The Four Classical Centers & Orthogonal Coordinates
 :layout: book
+:folio: § 1
+:folios: § 1, § 2 (cont.), § 4 (cont.), § 6 (cont.), § 8 (cont.)
 
 .. _euler-01-en:
 
@@ -16,9 +18,6 @@ The Four Classical Triangle Centers & Orthogonal Coordinates (§§ 1–9)
    :backlinks: none
 
 .. _euler-en-s1:
-
-.. folio:: § 1
-   :page: 103
 
 § 1. Enumeration of the Four Notable Points of Any Triangle
 -----------------------------------------------------------
@@ -36,9 +35,6 @@ In every triangle there are chiefly four points that are accustomed to be consid
 -----------------------------------------------------
 
 From these four points, if any three whatever are given in position, it is evident that the triangle is determined therefrom, unless perchance those points coalesce into one—which happens in the equilateral triangle, in which case all equilateral triangles equally satisfy the problem.
-
-.. folio:: § 2 (cont.)
-   :page: 104
 
 Hence therefore four problems arise, according as each one of those four points is omitted for the determination of the triangle; and how these may be most conveniently resolved, I have undertaken to show here.
 
@@ -58,9 +54,6 @@ Lest the figures be burdened by an excessive multitude of lines to be drawn in t
 
 * In the first (`Fig. 1`), the straight lines :math:`AM`, :math:`BN`, and :math:`CP` [printed :math:`CN` in the 1767 folio] are normal to the opposite sides, and I denote their intersection by the letter :g:`E <0114.g1:X4>`, where the first point of those four which I have mentioned is situated.
 * In the second figure (`Fig. 2`), the straight lines :math:`Aa`, :math:`Bb`, and :math:`Cc` bisect the opposite sides, whose intersection indicates the second point :g:`F <0114.g1:X2>` of those four mentioned points, and the center of gravity of the triangle.
-
-.. folio:: § 4 (cont.)
-   :page: 105
 
 * In the third figure (`Fig. 3`), the straight lines :math:`A\alpha`, :math:`B\beta`, :math:`C\gamma` bisect the angles :math:`A, B, C`, and their intersection :g:`G <0114.g1:X1>` furnishes the third point mentioned above, namely the center of the inscribed circle.
 * Finally, in the fourth figure (`Fig. 4`), from the midpoints :math:`S, T, V` of the several sides there are erected perpendiculars :math:`SH, TH`, and :math:`VH`, exhibiting by their intersection :g:`H <0114.g1:X3>` the center of the circumscribed circle.
@@ -101,12 +94,7 @@ First, from the *Elements* :just:`[II. 12, 13] <II.12, II.13>` it is established
 
    AP = \frac{c^2 + b^2 - a^2}{2c}, \qquad \text{and in like manner} \qquad BM = \frac{a^2 + c^2 - b^2}{2a}.
 
-Next, since :math:`\tfrac{1}{2} AM \cdot BC = \mathcal{A}`, we shall have :math:`AM = \frac{2\mathcal{A}}{a}`,
-
-.. folio:: § 6 (cont.)
-   :page: 106
-
-whence the similarity of triangles :math:`ABM` and :math:`AEP` :just:`[VI. 4] <VI.4>` furnishes
+Next, since :math:`\tfrac{1}{2} AM \cdot BC = \mathcal{A}`, we shall have :math:`AM = \frac{2\mathcal{A}}{a}`, whence the similarity of triangles :math:`ABM` and :math:`AEP` :just:`[VI. 4] <VI.4>` furnishes
 
 .. math::
 
@@ -140,12 +128,7 @@ Having dropped from angle :math:`C` upon the base :math:`AB` the perpendicular :
 § 8. III. For the Center of the Inscribed Circle G
 --------------------------------------------------
 
-Since :math:`GR` (`Fig. 3`) is the radius of the inscribed circle, :math:`\tfrac{1}{2}GR(a + b + c)` will be the area of the triangle :math:`= \mathcal{A}`, whence :math:`GR = \frac{2\mathcal{A}}{a + b + c}`. Next, setting the segment :math:`AR = x`, if an equal portion is cut off from :math:`AC` starting from :math:`A`, one will obtain there the point of tangency :just:`[III. 17] <III.17>`, from which accordingly the point :math:`C` stands at the interval :math:`= b - x`. Furthermore, since :math:`BR = c - x`, if from side :math:`BC` starting from :math:`B` [printed :math:`A` in the 1767 folio] an equal interval :math:`c - x` is cut off,
-
-.. folio:: § 8 (cont.)
-   :page: 107
-
-that side will there be touched by the circle, whence point :math:`C` will stand from that point at the interval :math:`= a - c + x`; since by the nature of the circle this is equal to the former :math:`b - x`, we shall have :math:`x = \frac{c + b - a}{2}`. Wherefore this point :math:`G` with respect to the base :math:`AB` is so defined that:
+Since :math:`GR` (`Fig. 3`) is the radius of the inscribed circle, :math:`\tfrac{1}{2}GR(a + b + c)` will be the area of the triangle :math:`= \mathcal{A}`, whence :math:`GR = \frac{2\mathcal{A}}{a + b + c}`. Next, setting the segment :math:`AR = x`, if an equal portion is cut off from :math:`AC` starting from :math:`A`, one will obtain there the point of tangency :just:`[III. 17] <III.17>`, from which accordingly the point :math:`C` stands at the interval :math:`= b - x`. Furthermore, since :math:`BR = c - x`, if from side :math:`BC` starting from :math:`B` [printed :math:`A` in the 1767 folio] an equal interval :math:`c - x` is cut off, that side will there be touched by the circle, whence point :math:`C` will stand from that point at the interval :math:`= a - c + x`; since by the nature of the circle this is equal to the former :math:`b - x`, we shall have :math:`x = \frac{c + b - a}{2}`. Wherefore this point :math:`G` with respect to the base :math:`AB` is so defined that:
 
 .. math::
 

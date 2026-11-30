@@ -2,6 +2,8 @@
 :title: Euler (1765) §§ 10–18 — Latina (1767)
 :track_label: Latin
 :layout: book
+:folio: § 10
+:folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
 
 .. _euler-02-la:
 
@@ -18,9 +20,6 @@ Caput II: Sex Interualla Mutua et Linea Recta Per Puncta E, F, H (§§ 10–18)
 
 .. _euler-la-s10:
 
-.. folio:: § 10
-   :page: 107
-
 § 10. Expressiones sex distantiarum inter quaterna puncta
 ---------------------------------------------------------
 
@@ -31,9 +30,6 @@ Hinc iam definire poterimus distantias inter haec quaterna puncta, si quidem in 
    EF^2 &= (AP - AQ)^2 + (PE - QF)^2 \\
    EG^2 &= (AP - AR)^2 + (PE - RG)^2 \\
    EH^2 &= (AP - AS)^2 + (PE - SH)^2
-
-.. folio:: § 10 (cont.)
-   :page: 108
 
 .. math::
 
@@ -70,9 +66,6 @@ area :math:`\mathcal{A}` ita exprimitur vt sit:
 Hoc notato superiores sex distantias ad has nouas quantitates seorsim sum reuocaturus.
 
 .. _euler-la-s12:
-
-.. folio:: § 12
-   :page: 109
 
 § 12. I. Inuestigatio distantiae punctorum E et F
 -------------------------------------------------
@@ -120,9 +113,6 @@ quae expressionem ad hanc formam reducere licet:
 
 .. _euler-la-s13:
 
-.. folio:: § 13
-   :page: 110
-
 § 13. II. Inuestigatio distantiae punctorum E et G
 --------------------------------------------------
 
@@ -160,9 +150,6 @@ Antequam hanc expressionem ad litteras :math:`p, q` et :math:`r` reduco, obseruo
    EG^2 + aa + bb + cc - ab - ac - bc
    &= \frac{abc}{4\mathcal{A}\mathcal{A}}\left(a^3 + b^3 + c^3 - aab - abb - aac - acc - bbc - bcc + 3abc\right) \\
    &= \frac{abc(aa + bb + cc - 2ab - 2ac - 2bc)(a + b + c)}{4\mathcal{A}\mathcal{A}} + \frac{9aabbcc}{4\mathcal{A}\mathcal{A}}.
-
-.. folio:: § 13 (cont.)
-   :page: 111
 
 Iam cum sit :math:`aa + bb + cc = pp - 2q` reductio est facilis, quippe prodit:
 
@@ -209,9 +196,6 @@ vbi substitutio facile conficitur, resultat enim:
 
 .. _euler-la-s15:
 
-.. folio:: § 15
-   :page: 112
-
 § 15. IV. Inuestigatio distantiae punctorum F et G
 --------------------------------------------------
 
@@ -256,9 +240,6 @@ Pro hoc casu habemus:
    AQ - AS &= \frac{3cc + bb - aa}{6c} - \frac{1}{2}c = \frac{bb - aa}{6c} \\
    QF - SH &= \frac{2\mathcal{A}}{3c} - \frac{c(aa + bb - cc)}{8\mathcal{A}} = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{24c\mathcal{A}}.
 
-.. folio:: § 16 (cont.)
-   :page: 113
-
 Quodsi has formulas cum casu primo comparemus, deprehendimus esse:
 
 .. math::
@@ -297,9 +278,6 @@ vnde facta substitutione colligitur
    GH^2 = \frac{r}{16p\mathcal{A}\mathcal{A}}(p^4 - 4ppq + 9pr) = \frac{r(p^3 - 4pq + 9r)}{16\mathcal{A}\mathcal{A}} \qquad \text{seu} \qquad GH^2 = \frac{rr}{16\mathcal{A}\mathcal{A}} - \frac{r}{p}.
 
 .. _euler-la-s18:
-
-.. folio:: § 18
-   :page: 114
 
 § 18. Sex quadrata sub vno conspectu et linea Euleri
 ----------------------------------------------------

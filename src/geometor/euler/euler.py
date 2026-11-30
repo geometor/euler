@@ -6,7 +6,8 @@ Implements:
    over free side symbols :math:`(a, b, c)` for:
 
    - Euler's six squared mutual center distances (§ 18, Formulas I–VI, p. 114),
-   - Euler's collinearity ratio :math:`EH = \frac{3}{2}EF`, :math:`FH = \frac{1}{2}EF` (§ 16 & § 18),
+   - Euler's collinearity ratio :math:`EH = \frac{3}{2}EF`, :math:`FH = \frac{1}{2}EF`
+     (§ 16 & § 18),
    - Euler's Stewart relation :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2` (§ 18, p. 114),
    - Feuerbach's tritangent & orthic identities (§§ 5, 28, 49–60, pp. 4–41), including
      the four nine-point tangency quadrances :math:`\overline{LS}^2 = (\frac{1}{2}R - r)^2`
@@ -19,9 +20,9 @@ Implements:
 2. :func:`solve_euler_reconstruction_cubic`: Exact symbolic solver for Euler's inverse
    problem (§§ 19–24, pp. 114–118), recovering :math:`z^3 - pz^2 + qz - r = 0` from the
    mutual quadrances of ``(E, F, G, H)`` and verifying Euler's ``(5, 6, 7)`` test case.
-3. :func:`construct_euler_1765_centers`: Pure compass-and-straightedge :class:`~geometor.model.Model`
-   proposition constructing ``E = X(4)``, ``F = X(2)``, ``G = X(1)``, ``H = X(3)``, the
-   circumcircle, the incircle, and the Euler line ``[H E]``.
+3. :func:`construct_euler_1765_centers`: Pure compass-and-straightedge
+   :class:`~geometor.model.Model` proposition constructing ``E = X(4)``, ``F = X(2)``,
+   ``G = X(1)``, ``H = X(3)``, the circumcircle, the incircle, and the Euler line ``[H E]``.
 """
 
 from __future__ import annotations
@@ -217,7 +218,9 @@ def prove_euler_1765_identities() -> EulerIdentitiesReport:
     r_eul = a * b * c
 
     # Verify Euler § 10: 16*A^2 = -p^4 + 4*p^2*q - 8*p*r
-    res_heron_sym = sp.expand(sixteen_area_sq - (-p_eul**4 + 4 * p_eul**2 * q_eul - 8 * p_eul * r_eul))
+    res_heron_sym = sp.expand(
+        sixteen_area_sq - (-p_eul**4 + 4 * p_eul**2 * q_eul - 8 * p_eul * r_eul)
+    )
 
     # Auxiliary area placeholder A_sym whose odd powers vanish in all squared distances;
     # we replace A_sym**2 -> area_sq before rational-function cancellation.
@@ -509,9 +512,15 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
     pt_b = model.given_point(sp.Integer(14), sp.Integer(0), ID="B")
     pt_c = model.given_point(sp.Integer(5), sp.Integer(12), ID="C")
 
-    line_bc = model.construct_line(pt_b, pt_c, ID="a", classes=["side"], intersect=False, by="Post.1")
-    line_ca = model.construct_line(pt_c, pt_a, ID="b", classes=["side"], intersect=False, by="Post.1")
-    line_ab = model.construct_line(pt_a, pt_b, ID="c", classes=["side"], intersect=False, by="Post.1")
+    line_bc = model.construct_line(
+        pt_b, pt_c, ID="a", classes=["side"], intersect=False, by="Post.1"
+    )
+    line_ca = model.construct_line(
+        pt_c, pt_a, ID="b", classes=["side"], intersect=False, by="Post.1"
+    )
+    line_ab = model.construct_line(
+        pt_a, pt_b, ID="c", classes=["side"], intersect=False, by="Post.1"
+    )
     triangle = model.set_polygon([pt_a, pt_b, pt_c], classes=["given", "triangle"], ID="ABC")
 
     # Act II: Construct the four classical centers by Euclidean compass-and-straightedge
@@ -527,9 +536,15 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
     ma = construct_midpoint(model, pt_b, pt_c, ID="Ma", classes=["midpoint"])
     mb = construct_midpoint(model, pt_c, pt_a, ID="Mb", classes=["midpoint"])
     mc = construct_midpoint(model, pt_a, pt_b, ID="Mc", classes=["midpoint"])
-    med_a = model.construct_line(pt_a, ma, ID="med_A", classes=["median"], intersect=False, by="Post.1")
-    med_b = model.construct_line(pt_b, mb, ID="med_B", classes=["median"], intersect=False, by="Post.1")
-    med_c = model.construct_line(pt_c, mc, ID="med_C", classes=["median"], intersect=False, by="Post.1")
+    med_a = model.construct_line(
+        pt_a, ma, ID="med_A", classes=["median"], intersect=False, by="Post.1"
+    )
+    med_b = model.construct_line(
+        pt_b, mb, ID="med_B", classes=["median"], intersect=False, by="Post.1"
+    )
+    med_c = model.construct_line(
+        pt_c, mc, ID="med_C", classes=["median"], intersect=False, by="Post.1"
+    )
     x2_f = model.intersect(
         med_a, med_b, ID="X2", classes=["center", "centroid", "result"], by="E325.3"
     )
@@ -560,7 +575,12 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         pbis_ab, pbis_bc, ID="X3", classes=["center", "circumcenter", "result"], by="IV.5"
     )
     circumcircle = model.construct_circle(
-        x3_h, pt_a, ID="circumcircle", classes=["circumcircle", "result"], intersect=False, by="IV.5"
+        x3_h,
+        pt_a,
+        ID="circumcircle",
+        classes=["circumcircle", "result"],
+        intersect=False,
+        by="IV.5",
     )
 
     # 5. The Euler line [H E] (Euler §§ 16–18, Tab. II Fig. 5)
@@ -572,12 +592,21 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
     model.assert_incident(x4_e, alt_c, by="E325.2", label="Three altitudes concur at E = X(4)")
     model.assert_incident(x2_f, med_c, by="E325.3", label="Three medians concur at F = X(2)")
     model.assert_incident(x1_g, bis_c, by="IV.4", label="Three angle bisectors concur at G = X(1)")
-    model.assert_incident(x3_h, pbis_ca, by="IV.5", label="Three perpendicular bisectors concur at H = X(3)")
+    model.assert_incident(
+        x3_h,
+        pbis_ca,
+        by="IV.5",
+        label="Three perpendicular bisectors concur at H = X(3)",
+    )
     model.assert_incident(pt_b, circumcircle, by="IV.5")
     model.assert_incident(pt_c, circumcircle, by="IV.5")
 
     model.assert_collinear(
-        x4_e, x2_f, x3_h, by="E325.16", label="Orthocenter E, centroid F, circumcenter H are collinear"
+        x4_e,
+        x2_f,
+        x3_h,
+        by="E325.16",
+        label="Orthocenter E, centroid F, circumcenter H are collinear",
     )
     model.assert_incident(x2_f, euler_line, by="E325.16")
 
@@ -596,7 +625,9 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
     if not zero_test(4 * q_eh - 9 * q_ef):
         raise ProofAssertionError(f"Euler ratio 4*EH^2 = 9*EF^2 failed: {4 * q_eh} != {9 * q_ef}")
     if not zero_test(4 * q_gh + 2 * q_eg - (3 * q_ef + 6 * q_fg)):
-        raise ProofAssertionError("Euler-Stewart relation 4*GH^2 + 2*EG^2 = 3*EF^2 + 6*FG^2 failed.")
+        raise ProofAssertionError(
+            "Euler-Stewart relation 4*GH^2 + 2*EG^2 = 3*EF^2 + 6*FG^2 failed."
+        )
 
     # Euler's Theorem (§ 18 VI): GH^2 = R^2 - 2*R*r  <=>  (R^2 - GH^2)^2 == 4 * R^2 * r^2
     if not zero_test((q_r_circ - q_gh) ** 2 - 4 * q_r_circ * q_r_inc):
