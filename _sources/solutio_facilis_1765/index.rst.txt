@@ -11,6 +11,9 @@
 :year: 1765
 :tracks: English: index | Latin: title-la
 :excerpt: Euler's 1765 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical triangle centers, and solving the inverse reconstruction problem via symmetric polynomials.
+:kicker: St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 4 Parts · 4 Synchronized Tracks
+:description: An Easy Solution of Certain Very Difficult Geometric Problems (Solutio facilis problematum quorumdam geometricorum difficillimorum) — Euler's complete 34-section St.
+:card_image: _static/constructions/euler_1765_centers.svg
 
 .. _solutio_facilis_1765-index:
 .. _euler-1765-index:
