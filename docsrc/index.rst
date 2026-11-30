@@ -78,4 +78,4 @@ Reference & Project
    modules/index
    todos/index
    sources/index
-   concordance
+   concordance/index
