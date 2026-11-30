@@ -15,26 +15,9 @@ Leonhard Euler
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/constructions/euler_1765_centers.svg
-         :alt: Leonhard Euler 1765 four classical triangle centers and the Euler Line
-         :target: solutio_facilis_1765/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 4 Parts · 4 Synchronized Tracks
-
-      **An Easy Solution of Certain Very Difficult Geometric Problems** (*Solutio facilis problematum quorumdam geometricorum difficillimorum*) — Euler's complete 34-section St. Petersburg memoir across **English · Latin · Summary · Notes**, tracing orthogonal center coordinates, all six mutual inter-center quadrances, the discovery of the Euler line, and Viète's inverse cubic.
-
-      .. container:: home-actions
-
-         * :doc:`Open Solutio Facilis → <solutio_facilis_1765/index>`
-         * :doc:`§§ 1–9: Four Triangle Centers → <solutio_facilis_1765/01-four-centers/index>`
-         * :doc:`§§ 10–18: The Euler Line → <solutio_facilis_1765/02-six-distances-euler-line/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
+.. card:: solutio_facilis_1765/index
+   :layout: hero
+   :highlights: §§ 1–9: Four Triangle Centers <solutio_facilis_1765/01-four-centers/index>, §§ 10–18: The Euler Line <solutio_facilis_1765/02-six-distances-euler-line/index>, Symbolic Demos <demos/index>
 
 Key Features
 ------------
