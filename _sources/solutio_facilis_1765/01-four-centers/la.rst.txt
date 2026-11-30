@@ -2,6 +2,8 @@
 :title: Euler (1765) §§ 1–9 — Latina (1767)
 :track_label: Latin
 :layout: book
+:folio: § 1
+:folios: § 1, § 2 (cont.), § 4 (cont.), § 6 (cont.), § 8 (cont.)
 
 .. _euler-01-la:
 
@@ -18,9 +20,6 @@ Caput I: Quatuor Puncta Notabilia et Coordinatae Orthogonales (§§ 1–9)
 
 .. _euler-la-s1:
 
-.. folio:: § 1
-   :page: 103
-
 § 1. Enumeratio quatuor punctorum trianguli
 -------------------------------------------
 
@@ -36,12 +35,7 @@ In omni triangulo quatuor potissimum dantur puncta, quae in Geometria considerar
 § 2. Quatuor problemata inuersa
 -------------------------------
 
-Ex his quatuor punctis, si dentur positione terna quaecunque, euidens est, triangulum inde determinari, nisi forte illa puncta in vno coalescant, quod cum eueniat in triangulo aequilatero, hoc casu omnia triangula aequilatera problemati aeque
-
-.. folio:: § 2 (cont.)
-   :page: 104
-
-satisfacient. Hinc igitur quatuor nascentur problemata, prout quodque eorum quatuor punctorum, pro trianguli determinatione praetermittitur, quae quemadmodum commodissime resolui queant, hic ostendere constitui.
+Ex his quatuor punctis, si dentur positione terna quaecunque, euidens est, triangulum inde determinari, nisi forte illa puncta in vno coalescant, quod cum eueniat in triangulo aequilatero, hoc casu omnia triangula aequilatera problemati aeque satisfacient. Hinc igitur quatuor nascentur problemata, prout quodque eorum quatuor punctorum, pro trianguli determinatione praetermittitur, quae quemadmodum commodissime resolui queant, hic ostendere constitui.
 
 .. _euler-la-s3:
 
@@ -56,9 +50,6 @@ Problemata autem haec solutu esse difficillima, mox experietur, quicunque ea fue
 -----------------------------------------------------
 
 Ne figurae nimia linearum in iis ducendarum multitudine onerentur, idem triangulum :math:`ABC` quater exhibeo, in primo scilicet (`fig. 1.`) rectae :math:`AM`, :math:`BN` et :math:`CN` [*sic*; lege :math:`CP`] in latera opposita sunt normales, earumque intersectionem littera :math:`E` designo, vbi primum situm est punctum eorum quatuor, quae commemoraui. In secunda figura rectae :math:`Aa`, :math:`Bb` et :math:`Cc` latera opposita bisecant, quarum intersectionem indicat punctum :math:`F` secundum, de quatuor illis punctis memoratis et centrum grauitatis trianguli.
-
-.. folio:: § 4 (cont.)
-   :page: 105
 
 In tertia figura rectae :math:`A\alpha`, :math:`B\beta`, :math:`C\gamma` angulos :math:`A, B, C` bisecant, earumque intersectio :math:`G` praebet tertium punctum ante memoratum, nempe centrum circuli inscripti. Tandem in quarta figura ex singulorum laterum punctis mediis :math:`S, T, V` erectae sunt perpendiculares :math:`SH`, :math:`TH` et :math:`VH` sua intersectione :math:`H` centrum circuli circumscripti exhibentes.
 
@@ -98,12 +89,7 @@ Primo ex elementis constat fore:
 
    AP = \frac{cc + bb - aa}{2c}, \qquad \text{similique modo} \qquad BM = \frac{aa + cc - bb}{2a}.
 
-Deinde vero ob :math:`\tfrac{1}{2}AM \cdot BC = \mathcal{A}` erit :math:`AM = \frac{2\mathcal{A}}{a}`,
-
-.. folio:: § 6 (cont.)
-   :page: 106
-
-vnde similitudo triangulorum :math:`ABM` et :math:`AEP` praebet
+Deinde vero ob :math:`\tfrac{1}{2}AM \cdot BC = \mathcal{A}` erit :math:`AM = \frac{2\mathcal{A}}{a}`, vnde similitudo triangulorum :math:`ABM` et :math:`AEP` praebet
 
 .. math::
 
@@ -137,12 +123,7 @@ Demisso ex angulo :math:`C` in basin :math:`AB` perpendiculo :math:`CP` (`Tab. I
 § 8. III. Pro centro circuli inscripti G
 ----------------------------------------
 
-Cum :math:`GR` (`Fig. 3.`) sit radius circuli inscripti, erit :math:`\tfrac{1}{2}GR(a + b + c)` area trianguli :math:`= \mathcal{A}` vnde fit :math:`GR = \frac{2\mathcal{A}}{a + b + c}`. Tum vero posito segmento :math:`AR = x`, si ab :math:`AC` ex :math:`A` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :math:`C` distat interuallo :math:`= b - x`. Deinde ob :math:`BR = c - x` si a latere :math:`BC` ex :math:`A` [*sic*; lege :math:`B`] aequale interuallum :math:`c - x` rescindatur,
-
-.. folio:: § 8 (cont.)
-   :page: 107
-
-ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :math:`G` respectu basis :math:`AB` ita definitur vt sit:
+Cum :math:`GR` (`Fig. 3.`) sit radius circuli inscripti, erit :math:`\tfrac{1}{2}GR(a + b + c)` area trianguli :math:`= \mathcal{A}` vnde fit :math:`GR = \frac{2\mathcal{A}}{a + b + c}`. Tum vero posito segmento :math:`AR = x`, si ab :math:`AC` ex :math:`A` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :math:`C` distat interuallo :math:`= b - x`. Deinde ob :math:`BR = c - x` si a latere :math:`BC` ex :math:`A` [*sic*; lege :math:`B`] aequale interuallum :math:`c - x` rescindatur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :math:`G` respectu basis :math:`AB` ita definitur vt sit:
 
 .. math::
 

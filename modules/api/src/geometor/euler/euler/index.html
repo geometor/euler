@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=ed04ea08" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=f413b139" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -99,7 +99,8 @@
         over free side symbols <span class="math notranslate nohighlight">\((a, b, c)\)</span> for:</p>
         <ul class="simple">
         <li><p>Euler’s six squared mutual center distances (§ 18, Formulas I–VI, p. 114),</p></li>
-        <li><p>Euler’s collinearity ratio <span class="math notranslate nohighlight">\(EH = \frac{3}{2}EF\)</span>, <span class="math notranslate nohighlight">\(FH = \frac{1}{2}EF\)</span> (§ 16 &amp; § 18),</p></li>
+        <li><p>Euler’s collinearity ratio <span class="math notranslate nohighlight">\(EH = \frac{3}{2}EF\)</span>, <span class="math notranslate nohighlight">\(FH = \frac{1}{2}EF\)</span>
+        (§ 16 &amp; § 18),</p></li>
         <li><p>Euler’s Stewart relation <span class="math notranslate nohighlight">\(4GH^2 + 2EG^2 = 3EF^2 + 6FG^2\)</span> (§ 18, p. 114),</p></li>
         <li><p>Feuerbach’s tritangent &amp; orthic identities (§§ 5, 28, 49–60, pp. 4–41), including
         the four nine-point tangency quadrances <span class="math notranslate nohighlight">\(\overline{LS}^2 = (\frac{1}{2}R - r)^2\)</span>
@@ -113,9 +114,9 @@
         <li><p><a class="reference internal" href="#src.geometor.euler.euler.solve_euler_reconstruction_cubic" title="src.geometor.euler.euler.solve_euler_reconstruction_cubic"><code class="xref py py-func docutils literal notranslate"><span class="pre">solve_euler_reconstruction_cubic()</span></code></a>: Exact symbolic solver for Euler’s inverse
         problem (§§ 19–24, pp. 114–118), recovering <span class="math notranslate nohighlight">\(z^3 - pz^2 + qz - r = 0\)</span> from the
         mutual quadrances of <code class="docutils literal notranslate"><span class="pre">(E,</span> <span class="pre">F,</span> <span class="pre">G,</span> <span class="pre">H)</span></code> and verifying Euler’s <code class="docutils literal notranslate"><span class="pre">(5,</span> <span class="pre">6,</span> <span class="pre">7)</span></code> test case.</p></li>
-        <li><p><a class="reference internal" href="#src.geometor.euler.euler.construct_euler_1765_centers" title="src.geometor.euler.euler.construct_euler_1765_centers"><code class="xref py py-func docutils literal notranslate"><span class="pre">construct_euler_1765_centers()</span></code></a>: Pure compass-and-straightedge <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>
-        proposition constructing <code class="docutils literal notranslate"><span class="pre">E</span> <span class="pre">=</span> <span class="pre">X(4)</span></code>, <code class="docutils literal notranslate"><span class="pre">F</span> <span class="pre">=</span> <span class="pre">X(2)</span></code>, <code class="docutils literal notranslate"><span class="pre">G</span> <span class="pre">=</span> <span class="pre">X(1)</span></code>, <code class="docutils literal notranslate"><span class="pre">H</span> <span class="pre">=</span> <span class="pre">X(3)</span></code>, the
-        circumcircle, the incircle, and the Euler line <code class="docutils literal notranslate"><span class="pre">[H</span> <span class="pre">E]</span></code>.</p></li>
+        <li><p><a class="reference internal" href="#src.geometor.euler.euler.construct_euler_1765_centers" title="src.geometor.euler.euler.construct_euler_1765_centers"><code class="xref py py-func docutils literal notranslate"><span class="pre">construct_euler_1765_centers()</span></code></a>: Pure compass-and-straightedge
+        <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code> proposition constructing <code class="docutils literal notranslate"><span class="pre">E</span> <span class="pre">=</span> <span class="pre">X(4)</span></code>, <code class="docutils literal notranslate"><span class="pre">F</span> <span class="pre">=</span> <span class="pre">X(2)</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">G</span> <span class="pre">=</span> <span class="pre">X(1)</span></code>, <code class="docutils literal notranslate"><span class="pre">H</span> <span class="pre">=</span> <span class="pre">X(3)</span></code>, the circumcircle, the incircle, and the Euler line <code class="docutils literal notranslate"><span class="pre">[H</span> <span class="pre">E]</span></code>.</p></li>
         </ol>
         <section class="level-2" id="classes">
         <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
@@ -490,20 +491,26 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../../../../../../log/26.334-095000/index.html">Wave 2 Codex Purity & Footer-Bar Folio Provenance (v0.1.1)</a></li>
         <li><a href="../../../../../../log/26.319-000000/index.html">Initialize euler (codex)</a></li>
       </ul>
     </aside>
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="../../../../../../tags/audit.html">audit</a></li>
         <li><a href="../../../../../../tags/codex.html">codex</a></li>
+        <li><a href="../../../../../../tags/folios.html">folios</a></li>
         <li><a href="../../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../../tags/summary.html">summary</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
       <h3>Categories</h3>
       <ul>
+        <li><a href="../../../../../../categories/codex.html">codex</a></li>
         <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../../../../../categories/polish.html">polish</a></li>
       </ul>
     </aside>
     <aside class="aside-types">
@@ -540,7 +547,7 @@
 
   <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=a58bc63e"></script>
   <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>

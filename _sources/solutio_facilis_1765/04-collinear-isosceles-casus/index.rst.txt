@@ -1,6 +1,8 @@
 :order: 4
 :title: Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis
 :layout: book
+:folio: § 25
+:folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
 
 .. _euler-04-en:
 
@@ -17,9 +19,6 @@ Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)
 
 .. _euler-en-s25:
 
-.. folio:: § 25
-   :page: 117
-
 § 25. Case Where All Four Points Lie in a Straight Line
 -------------------------------------------------------
 
@@ -28,9 +27,6 @@ Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)
 .. math::
 
    FH = g; \quad FG = h; \quad GH = f; \quad EF = 2g; \quad EH = 3g \quad \text{and} \quad EG = 2g - h,
-
-.. folio:: § 25 (cont.)
-   :page: 118
 
 we shall have :math:`g = f - h`, whence upon making this substitution we collect:
 
@@ -74,12 +70,7 @@ whose roots are manifestly :math:`f, f`, and :math:`2f - 3h`. Wherefore the side
 § 27. Direct Verification on an Isosceles Triangle
 --------------------------------------------------
 
-Now this case is also easy to solve in itself, since that straight line on which the given points lie necessarily cuts the triangle
-
-.. folio:: § 27 (cont.)
-   :page: 119
-
-into two similar halves, and therefore the triangle becomes isosceles. Indeed, setting :math:`b = a` right from the start, we obtain :math:`\mathcal{A} = \tfrac{1}{4}c\sqrt{4a^2 - c^2}` and :math:`AP = AQ = AR = AS = \tfrac{1}{2}c`, and further:
+Now this case is also easy to solve in itself, since that straight line on which the given points lie necessarily cuts the triangle into two similar halves, and therefore the triangle becomes isosceles. Indeed, setting :math:`b = a` right from the start, we obtain :math:`\mathcal{A} = \tfrac{1}{4}c\sqrt{4a^2 - c^2}` and :math:`AP = AQ = AR = AS = \tfrac{1}{2}c`, and further:
 
 .. math::
 
@@ -105,9 +96,6 @@ Here it is fitting to contemplate two cases according as :math:`a > c` or :math:
 
 * **I. If** :math:`a > c`: the points will be arranged as `Tab. II, Fig. 8` shows, where :math:`HF = \tfrac{1}{3}EH` or :math:`EF = \tfrac{2}{3}EH` and :math:`EG < \tfrac{1}{2}EH`; and in this case the midpoint :math:`O` of the base falls on the straight line :math:`HE` produced beyond :math:`E`, so that :math:`OE = \frac{c^2}{2\sqrt{4a^2 - c^2}}`.
 * **II. If** :math:`a < c`: the points will be arranged as `Fig. 9` shows, where again :math:`HF = \tfrac{1}{3}EH` or :math:`EF = \tfrac{2}{3}EH`, whereas :math:`EG > \tfrac{1}{2}EH`. In this case, however, the midpoint :math:`O` of the base falls on the straight line :math:`EH` produced beyond :math:`H`, so that
-
-.. folio:: § 28 (cont.)
-   :page: 120
 
 .. math::
 
@@ -156,9 +144,6 @@ then we shall have :math:`FH = g = \tfrac{1}{3}k`, :math:`EF = \tfrac{2}{3}k`, a
 .. math::
 
    R = \frac{4f^4}{2f^2 + 2e^2 - k^2}, \qquad Q = \frac{f^2(k^2 - f^2 - 2e^2)}{2e^2 + 2f^2 - k^2},
-
-.. folio:: § 30 (cont.)
-   :page: 121
 
 .. math::
 
@@ -216,9 +201,6 @@ and therefore:
    q = \frac{k^4 - f^2k^2 - 3f^4}{4f^2 - k^2}; \qquad
    r = \frac{f^2(k^2 - 3f^2)(k^2 - f^2)\sqrt{3}}{4(4f^2 - k^2)\sqrt{4f^2 - k^2}}.
 
-.. folio:: § 32 (cont.)
-   :page: 122
-
 Now let :math:`e^2 = f^2 = 2` and :math:`k^2 = 7`; there will come forth :math:`p = 5\sqrt{3}`, :math:`q = 23`, and :math:`r = 10\sqrt{3}`, and the sides of the sought triangle will be the roots of this cubic equation:
 
 .. math::
@@ -251,9 +233,6 @@ which is satisfied first by :math:`y = 3f^2`, and the remaining two roots come f
    c = \frac{f^2\sqrt{3}}{\sqrt{4f^2 - k^2}}.
 
 .. _euler-en-s34:
-
-.. folio:: § 34
-   :page: 123
 
 § 34. The Irreducible General Case & Solution by Angle Trisection
 -----------------------------------------------------------------

@@ -13,7 +13,8 @@ src.geometor.euler.euler
       over free side symbols :math:`(a, b, c)` for:
 
       - Euler's six squared mutual center distances (§ 18, Formulas I–VI, p. 114),
-      - Euler's collinearity ratio :math:`EH = \frac{3}{2}EF`, :math:`FH = \frac{1}{2}EF` (§ 16 & § 18),
+      - Euler's collinearity ratio :math:`EH = \frac{3}{2}EF`, :math:`FH = \frac{1}{2}EF`
+        (§ 16 & § 18),
       - Euler's Stewart relation :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2` (§ 18, p. 114),
       - Feuerbach's tritangent & orthic identities (§§ 5, 28, 49–60, pp. 4–41), including
         the four nine-point tangency quadrances :math:`\overline{LS}^2 = (\frac{1}{2}R - r)^2`
@@ -26,9 +27,9 @@ src.geometor.euler.euler
    2. :func:`solve_euler_reconstruction_cubic`: Exact symbolic solver for Euler's inverse
       problem (§§ 19–24, pp. 114–118), recovering :math:`z^3 - pz^2 + qz - r = 0` from the
       mutual quadrances of ``(E, F, G, H)`` and verifying Euler's ``(5, 6, 7)`` test case.
-   3. :func:`construct_euler_1765_centers`: Pure compass-and-straightedge :class:`~geometor.model.Model`
-      proposition constructing ``E = X(4)``, ``F = X(2)``, ``G = X(1)``, ``H = X(3)``, the
-      circumcircle, the incircle, and the Euler line ``[H E]``.
+   3. :func:`construct_euler_1765_centers`: Pure compass-and-straightedge
+      :class:`~geometor.model.Model` proposition constructing ``E = X(4)``, ``F = X(2)``,
+      ``G = X(1)``, ``H = X(3)``, the circumcircle, the incircle, and the Euler line ``[H E]``.
 
 
 

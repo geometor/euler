@@ -59,7 +59,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/euler/changelog.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Initialize geometor.euler (codex archetype): the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle.",
+      "description": "Migrated all 48 inline .. folio:: directives across docsrc/solutio_facilis_1765/ into frontmatter :folio: / :folios: provenance metadata for the Book Codex bottom folio bar, healing cross-folio hyphenated Latin words (atque in § 19 and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
@@ -160,6 +160,31 @@
         ],
         "categories": [
           "initialization"
+        ]
+      }
+    },
+    "log/26.334-095000/index": {
+      "id": "log/26.334-095000/index",
+      "docname": "log/26.334-095000/index",
+      "type": "log",
+      "title": "Wave 2 Codex Purity & Footer-Bar Folio Provenance (v0.1.1)",
+      "url": "https://geometor.github.io/euler/log/26.334-095000/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Migrated all 48 inline .. folio:: directives across the four chapters (English and Latin tracks) of Solutio facilis (1765) into :folio: / :folios: frontmatter metadata for the Book Codex bottom provenance bar:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Wave 2 Codex Purity & Footer-Bar Folio Provenance (v0.1.1)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.334-095000",
+        "tags": [
+          "folios",
+          "summary",
+          "audit"
+        ],
+        "categories": [
+          "codex",
+          "polish"
         ]
       }
     },
@@ -676,6 +701,7 @@
       },
       "labels": [
         "euler-01-en",
+        "euler-en-s1",
         "euler-en-s2",
         "euler-en-s3",
         "euler-en-s4",
@@ -683,8 +709,7 @@
         "euler-en-s6",
         "euler-en-s7",
         "euler-en-s8",
-        "euler-en-s9",
-        "euler-en-s1"
+        "euler-en-s9"
       ]
     },
     "solutio_facilis_1765/01-four-centers/la": {
@@ -706,6 +731,7 @@
       },
       "labels": [
         "euler-01-la",
+        "euler-la-s1",
         "euler-la-s2",
         "euler-la-s3",
         "euler-la-s4",
@@ -713,8 +739,7 @@
         "euler-la-s6",
         "euler-la-s7",
         "euler-la-s8",
-        "euler-la-s9",
-        "euler-la-s1"
+        "euler-la-s9"
       ]
     },
     "solutio_facilis_1765/01-four-centers/notes": {
@@ -779,14 +804,14 @@
       },
       "labels": [
         "euler-02-en",
-        "euler-en-s11",
-        "euler-en-s14",
-        "euler-en-s16",
-        "euler-en-s17",
         "euler-en-s10",
+        "euler-en-s11",
         "euler-en-s12",
         "euler-en-s13",
+        "euler-en-s14",
         "euler-en-s15",
+        "euler-en-s16",
+        "euler-en-s17",
         "euler-en-s18"
       ]
     },
@@ -810,14 +835,14 @@
       },
       "labels": [
         "euler-02-la",
-        "euler-la-s11",
-        "euler-la-s14",
-        "euler-la-s16",
-        "euler-la-s17",
         "euler-la-s10",
+        "euler-la-s11",
         "euler-la-s12",
         "euler-la-s13",
+        "euler-la-s14",
         "euler-la-s15",
+        "euler-la-s16",
+        "euler-la-s17",
         "euler-la-s18"
       ]
     },
@@ -884,12 +909,12 @@
       },
       "labels": [
         "euler-03-en",
+        "euler-en-s19",
         "euler-en-s20",
         "euler-en-s21",
         "euler-en-s22",
         "euler-en-s23",
-        "euler-en-s24",
-        "euler-en-s19"
+        "euler-en-s24"
       ]
     },
     "solutio_facilis_1765/03-reconstruction-cubic/la": {
@@ -911,12 +936,12 @@
       },
       "labels": [
         "euler-03-la",
+        "euler-la-s19",
         "euler-la-s20",
         "euler-la-s21",
         "euler-la-s22",
         "euler-la-s23",
-        "euler-la-s24",
-        "euler-la-s19"
+        "euler-la-s24"
       ]
     },
     "solutio_facilis_1765/03-reconstruction-cubic/notes": {
@@ -980,6 +1005,7 @@
       },
       "labels": [
         "euler-04-en",
+        "euler-en-s25",
         "euler-en-s26",
         "euler-en-s27",
         "euler-en-s28",
@@ -988,7 +1014,6 @@
         "euler-en-s31",
         "euler-en-s32",
         "euler-en-s33",
-        "euler-en-s25",
         "euler-en-s34"
       ]
     },
@@ -1011,6 +1036,7 @@
       },
       "labels": [
         "euler-04-la",
+        "euler-la-s25",
         "euler-la-s26",
         "euler-la-s27",
         "euler-la-s28",
@@ -1019,7 +1045,6 @@
         "euler-la-s31",
         "euler-la-s32",
         "euler-la-s33",
-        "euler-la-s25",
         "euler-la-s34"
       ]
     },
@@ -1093,6 +1118,28 @@
         "solutio_facilis_1765-index",
         "euler-1765-index",
         "table-of-contents"
+      ]
+    },
+    "solutio_facilis_1765/summary": {
+      "id": "solutio_facilis_1765/summary",
+      "docname": "solutio_facilis_1765/summary",
+      "type": "summary",
+      "title": "Solutio facilis (1765) — Treatise Summary",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/summary.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Solutio facilis problematum quorumdam geometricorum difficillimorum resolves the inverse problem of reconstructing a plane triangle \\triangle ABC from the positions of its four classical concurrency centers—orthocenter E = X(4), centroid…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
+      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "solutio_facilis_1765-summary"
       ]
     },
     "solutio_facilis_1765/title-la": {
@@ -1194,6 +1241,7 @@
     "person-terquem": "people/terquem",
     "person-wildberger": "people/wildberger",
     "euler-01-en": "solutio_facilis_1765/01-four-centers/index",
+    "euler-en-s1": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s2": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s3": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s4": "solutio_facilis_1765/01-four-centers/index",
@@ -1202,8 +1250,8 @@
     "euler-en-s7": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s8": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s9": "solutio_facilis_1765/01-four-centers/index",
-    "euler-en-s1": "solutio_facilis_1765/01-four-centers/index",
     "euler-01-la": "solutio_facilis_1765/01-four-centers/la",
+    "euler-la-s1": "solutio_facilis_1765/01-four-centers/la",
     "euler-la-s2": "solutio_facilis_1765/01-four-centers/la",
     "euler-la-s3": "solutio_facilis_1765/01-four-centers/la",
     "euler-la-s4": "solutio_facilis_1765/01-four-centers/la",
@@ -1212,48 +1260,48 @@
     "euler-la-s7": "solutio_facilis_1765/01-four-centers/la",
     "euler-la-s8": "solutio_facilis_1765/01-four-centers/la",
     "euler-la-s9": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s1": "solutio_facilis_1765/01-four-centers/la",
     "euler-01-notes": "solutio_facilis_1765/01-four-centers/notes",
     "euler-01-summary": "solutio_facilis_1765/01-four-centers/summary",
     "euler-02-en": "solutio_facilis_1765/02-six-distances-euler-line/index",
-    "euler-en-s11": "solutio_facilis_1765/02-six-distances-euler-line/index",
-    "euler-en-s14": "solutio_facilis_1765/02-six-distances-euler-line/index",
-    "euler-en-s16": "solutio_facilis_1765/02-six-distances-euler-line/index",
-    "euler-en-s17": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s10": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s11": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s12": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s13": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s14": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s15": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s16": "solutio_facilis_1765/02-six-distances-euler-line/index",
+    "euler-en-s17": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s18": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-02-la": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s11": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s14": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s16": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s17": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-la-s10": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s11": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-la-s12": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-la-s13": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s14": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-la-s15": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s16": "solutio_facilis_1765/02-six-distances-euler-line/la",
+    "euler-la-s17": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-la-s18": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-02-notes": "solutio_facilis_1765/02-six-distances-euler-line/notes",
     "euler-02-summary": "solutio_facilis_1765/02-six-distances-euler-line/summary",
     "euler-03-en": "solutio_facilis_1765/03-reconstruction-cubic/index",
+    "euler-en-s19": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s20": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s21": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s22": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s23": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s24": "solutio_facilis_1765/03-reconstruction-cubic/index",
-    "euler-en-s19": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-03-la": "solutio_facilis_1765/03-reconstruction-cubic/la",
+    "euler-la-s19": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-la-s20": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-la-s21": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-la-s22": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-la-s23": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-la-s24": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s19": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-03-notes": "solutio_facilis_1765/03-reconstruction-cubic/notes",
     "euler-03-summary": "solutio_facilis_1765/03-reconstruction-cubic/summary",
     "euler-04-en": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
+    "euler-en-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s26": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s27": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s28": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
@@ -1262,9 +1310,9 @@
     "euler-en-s31": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s32": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
-    "euler-en-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-04-la": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
+    "euler-la-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s26": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s27": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s28": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
@@ -1273,13 +1321,13 @@
     "euler-la-s31": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s32": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-la-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-04-notes": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
     "euler-04-summary": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
     "solutio_facilis_1765-index": "solutio_facilis_1765/index",
     "euler-1765-index": "solutio_facilis_1765/index",
     "table-of-contents": "solutio_facilis_1765/index",
+    "solutio_facilis_1765-summary": "solutio_facilis_1765/summary",
     "solutio_facilis_1765-title-la": "solutio_facilis_1765/title-la",
     "usage": "usage/index"
   }
