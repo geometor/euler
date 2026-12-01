@@ -3,6 +3,7 @@
 :layout: book
 :folio: § 25
 :folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
+:excerpt: Degenerate collinearity of all four centers along the Euler line forcing an isosceles triangle, classification of the four positional regimes, symmetric parameterization by (EG, GH, EH), reality diorismos inequalities, and angle trisection in the casus irreducibilis (pp. 117–123).
 
 .. _euler-04-en:
 

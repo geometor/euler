@@ -3,6 +3,7 @@
 :layout: book
 :folio: § 19
 :folios: § 19, § 19 (cont.), § 21 (cont.), § 23 (cont.)
+:excerpt: Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and the integer benchmark triangle (5, 6, 7) (pp. 114–118).
 
 .. _euler-03-en:
 

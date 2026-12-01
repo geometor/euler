@@ -3,6 +3,7 @@
 :layout: book
 :folio: § 10
 :folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
+:excerpt: Elementary symmetric polynomial transformation, symmetric Heron area expansion, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center compatibility law (pp. 107–114).
 
 .. _euler-02-en:
 
