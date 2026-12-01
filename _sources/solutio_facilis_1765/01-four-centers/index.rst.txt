@@ -3,6 +3,7 @@
 :layout: book
 :folio: § 1
 :folios: § 1, § 2 (cont.), § 4 (cont.), § 6 (cont.), § 8 (cont.)
+:excerpt: Enumeration of the four classical triangle concurrency centers — orthocenter E, centroid F, incenter G, and circumcenter H — formulation of the inverse determination problem, and derivation of their rational orthogonal coordinates on base AB = c (pp. 103–107).
 
 .. _euler-01-en:
 

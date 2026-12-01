@@ -13,7 +13,7 @@ Euclid of Alexandria
 
 *Greek Geometer*
 
-Author of the *Elements* and the *Data*, furnishing both the axiomatic constructions of the incircle (IV.4) and circumcircle (IV.5) and the Book I, III, and VI propositions cited throughout Feuerbach's synthetic *Anhang*.
+Author of the :ref:`Elements <euclid:heath-edition>` and the :ref:`Data <euclid:euclid-data-codex>`, furnishing both the axiomatic constructions of the incircle (:ref:`IV.4 <euclid:iv.4>`) and circumcircle (:ref:`IV.5 <euclid:iv.5>`) and the :ref:`Book I <euclid:book-i>`, :ref:`III <euclid:book-iii>`, and :ref:`VI <euclid:book-vi>` propositions cited throughout triangle geometry.
 
 * **GEOMETOR Website**: `Euclid of Alexandria <https://geometor.github.io/euclid/>`_
 * **GitHub Repository**: `https://github.com/geometor/euclid <https://github.com/geometor/euclid>`_
