@@ -1,0 +1,10 @@
+:folio: 0003
+:page: 104
+:language: la
+:unit: solutio_facilis_1765/01-four-centers
+
+tisfacient. Hinc igitur quatuor nascentur problemata, prout quodque eorum quatuor punctorum, pro trianguli determinatione praetermittitur, quae quemadmodum commodissime resolui queant, hic ostendere constitui.
+
+**3.** Problemata autem haec solutu esse difficillima, mox experietur, quicunque ea fuerit aggressus, cum vix perspiciatur, cuiusmodi quantitates incognitas in calculum introduci oporteat, vt saltem ad aequationes solutionem continentes perueniatur. Totum ergo negotium ad idoneam quantitatum incognitarum electionem reducitur, in quo id imprimis est cauendum, ne in calculos taediosissimos et omnino inextricabiles delabamur. Tum vero omnibus difficultatibus feliciter superatis insignes quaedam affectiones inter illa quatuor puncta se prodent, quarum cognitio in Geometria haud leuis momenti est censenda.
+
+**4.** Ne figurae nimia linearum in iis ducendarum multitudine onerentur, idem triangulum :math:`ABC` quater exhibeo, in primo scilicet (fig. 1.) rectae :math:`AM`, :math:`BN` et :math:`CN` [*sic*; lege :math:`CP`] in latera opposita sunt normales, earumque intersectionem littera :math:`E` designo, vbi primum situm est punctum eorum quatuor, quae commemoraui. In secunda figura rectae :math:`Aa`, :math:`Bb` et :math:`Cc` latera opposita bisecant, quarum intersectionem indicat punctum :math:`F` secundum, de quatuor illis punctis memoratis et centrum grauitatis trian-

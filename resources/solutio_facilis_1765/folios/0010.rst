@@ -1,0 +1,54 @@
+:folio: 0010
+:page: 111
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+Iam cum sit :math:`aa + bb + cc = pp - 2q` reductio est facilis, quippe prodit:
+
+.. math::
+
+   EG^2 + pp - 3q = \frac{pr(pp - 4q) + 9rr}{4AA}
+
+sicque haec distantia ita definitur vt sit:
+
+.. math::
+
+   EG^2 = \frac{r(p^3 - 4pq + 9r)}{4AA} - pp + 3q = \frac{rr}{4AA} - \frac{4r}{p} - pp + 3q.
+
+.. rubric:: III. *Inuestigatio distantiae punctorum* E *et* H.
+
+**14.** Cum hic sit:
+
+.. math::
+
+   AP - AS &= \frac{cc + bb - aa}{2c} - \frac{1}{2}c \\
+   PE - SH &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{c(aa + bb - ce \text{ [}\textit{sic}\text{; lege } cc\text{]})}{8A}
+
+habebimus:
+
+.. math::
+
+   AP - AS = \frac{bb - aa}{2c} \quad \text{et} \quad PE - SH = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{8cA}
+
+et quadratis addendis diuisione facta per :math:`4cc` obtinetur:
+
+.. math::
+
+   EH^2 = \frac{1}{16AA}
+   \left\{\begin{aligned}
+   &+ a^6 - a^4bb - aac^4 + 3aabbcc \\
+   &+ b^6 - a^4cc - b^4cc \\
+   &+ c^6 - aab^4 - bbc^4
+   \end{aligned}\right\}
+
+quae ob :math:`16AA = -a^4 - b^4 - c^4 + 2aabb + 2aac6 \text{ [}\textit{sic}\text{; lege } 2aacc\text{]} + bbcc` reducitur ad hanc formam:
+
+.. math::
+
+   EH^2 = \frac{9aabbcc}{16AA} - aa - bb - cc
+
+vbi substitutio facile conficitur, resultat enim:
+
+.. math::
+
+   EH^2 = \frac{9rr}{16AA} - pp + 2q.

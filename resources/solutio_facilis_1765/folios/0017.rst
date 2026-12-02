@@ -1,0 +1,52 @@
+:folio: 0017
+:page: 118
+:language: la
+:unit: solutio_facilis_1765/04-collinear-isosceles-casus
+
+erit :math:`g = f - h`, vnde facta hac substitutione colligimus :
+
+.. math::
+
+   R = \frac{4f^4}{(3h - f)^2}; \quad Q = \frac{3ffh(2f - 3h)}{(f - 3h)^2}; \quad P = \frac{3h(4f - 3h)^3}{(f - 3h)^2}
+
+ideoque :math:`\frac{QQ}{R} = \frac{9hh(2f - 3h)^2}{4(f - 3h)^2}`. Ex his vero porro elicimus :
+
+.. math::
+
+   \begin{aligned}
+   p &= \frac{(4f - 3h)\sqrt{3h(4f - 3h)}}{f - 3h} \\
+   q &= \frac{3fh(4f - 3h)(5f - 6h)}{(f - 3h)^2} \\
+   r &= \frac{3ffh(2f - 3h)(4f - 3h)\sqrt{3h(4f - 3h)}}{(f - 3h)^3}.
+   \end{aligned}
+
+26\. Cum iam radices huius aequationis cubicae :
+
+.. math::
+
+   z^3 - pzz + qz - r = 0
+
+praebeant tria latera :math:`a, b, c` trianguli quaesiti , ponamus ad eam concinniorem reddendam
+
+.. math::
+
+   z = \frac{y\sqrt{3h(4f - 3h)}}{f - 3h}
+
+et prodibit haec aequatio :
+
+.. math::
+
+   y^3 - (4f - 3h)yy + f(5f - 6h)y - ff(2f - 3h) = 0
+
+cuius radices manifesto sunt
+
+.. math::
+
+   f, \quad f, \quad \text{et} \quad 2f - 3h.
+
+Quocirca trianguli quaesiti , quod fit isosceles , latera erunt :
+
+.. math::
+
+   a = b = \frac{f\sqrt{3h(4f - 3h)}}{f - 3h}; \quad \text{et} \quad c = \frac{(2f - 3h)\sqrt{3h(4f - 3h)}}{f - 3h}.
+
+27 Hic autem casus per se solutu et [*sic*; lege est] facilis , cum recta illa , in qua sunt puncta data triangu-

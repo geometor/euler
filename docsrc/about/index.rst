@@ -11,9 +11,7 @@ About
 About This Edition
 ------------------
 
-the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle
-
-Primary Digital Scriptorium codex for *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Leonhard Euler), structured under :ref:`solutio_facilis_1765-index` with prosopographical and bibliographic apparatus in :ref:`persons` and :ref:`bibliography`.
+Primary Digital Scriptorium codex for Leonhard Euler's *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Eneström **E325**, 1765/1767), assembled deterministically from 24 high-resolution scans of the St. Petersburg Academy *editio princeps* (*Novi Commentarii* Tom. XI, pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9**) with all 9 original copperplate diagrams calibrated as interactive ``.euclid-graphic`` vector SVGs, paired with exact symbolic verification in :mod:`geometor.euler` and prosopographical/bibliographic apparatus in :ref:`persons` and :ref:`bibliography`.
 
 
 The GEOMETOR Mission

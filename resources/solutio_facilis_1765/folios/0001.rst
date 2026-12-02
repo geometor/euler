@@ -1,0 +1,23 @@
+:folio: 0001
+:page: [title]
+:language: la
+:unit: title-la
+:kind: frontmatter
+
+NOVI COMMENTARII ACADEMIAE SCIENTIARVM IMPERIALIS PETROPOLITANAE
+================================================================
+
+**TOM. XI.**
+
+pro Anno MDCCLXV.
+
+.. picture:: 0001.g1.png
+   :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS ÆTATE RECENTES
+   :caption: Copperplate title vignette of *Novi Commentarii* Tom. XI (1767), with motto *EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*
+   :class: archival-plate
+
+*PETROPOLI*
+
+TYPIS ACADEMIAE SCIENTIARVM
+
+MDCCLXVII\.

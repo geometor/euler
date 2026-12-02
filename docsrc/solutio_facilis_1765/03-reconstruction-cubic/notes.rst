@@ -1,6 +1,11 @@
-:type: notes
-:title: Euler (1765) §§ 19–24 — Critical & Symbolic Notes
 :layout: book
+:type: notes
+:canonical_id: §§ 19–24 (Notes)
+:breadcrumb_title: Notes
+:order: 3
+:folios: 0013, 0014, 0015, 0016
+:page: 114–117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-03-notes:
 
@@ -37,3 +42,33 @@ Thus :math:`\mathcal{D}` vanishes only at the equilateral coalescence :math:`f =
 ------------------------------------------------------------------------------------
 
 In **§ 22**, Euler remarks that once :math:`z^3 - pz^2 + qz - r = 0` is formed, its three roots give the sides :math:`(a, b, c)`. Over a general rational configuration of centers :math:`(E, F, G, H)`, this cubic is **irreducible over** :math:`\mathbb{Q}(f, g, h)` with three distinct positive real roots (:term:`casus irreducibilis <casus-irreducibilis>`). By Wantzel's theorem (1837), reconstructing :math:`\triangle ABC` from :math:`(E, F, G, H)` in general requires **angle trisection** (or conic intersections) and is impossible by Euclidean ruler and compass alone—a fact already recognized empirically by :person:`Euler <euler>` in **§ 34** (p. 123)!
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Leonhard Euler, *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Eneström **E325**), *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli: Typis Academiae Scientiarum, 1767), pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (Internet Archive ``novicommentariac11impe``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1767 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0013 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.png>`__
+     - 114
+     - —
+     - § 18 Euler Line & Stewart law + mid-page unit-break to § 19 (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.notes.rst>`__)
+   * - `0014 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0014.png>`__
+     - 115
+     - —
+     - §§ 19–21 Problem statement & invariants P, Q, R (sig. P 2) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0014.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0014.notes.rst>`__)
+   * - `0015 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0015.png>`__
+     - 116
+     - —
+     - §§ 21–23 Rational resolution, cubic & (5,6,7) benchmark (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0015.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0015.notes.rst>`__)
+   * - `0016 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.png>`__
+     - 117
+     - —
+     - §§ 23–24 (Fig. 6) + mid-page unit-break to § 25 (Fig. 7, sig. P 3) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.notes.rst>`__)

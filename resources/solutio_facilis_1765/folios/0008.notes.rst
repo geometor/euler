@@ -1,0 +1,23 @@
+:folio: 0008
+:page: 109
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+:signature: O 3
+
+Folio 0008 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``109`` (top right, oldstyle numerals).
+- **Running header**: ``P R O B L E M A T V M`` (centered, letterspaced Roman capitals — note **absence of trailing period** on p. 109, unlike pp. 105, 107, 111, 113).
+- **Signature mark**: ``O 3`` (centered at foot).
+- **Catchword**: ``II.`` (bottom right, Roman capitals; trailing period sits close to the bottom serif of the second ``I``).
+- **Marginal cues**: None.
+- **Section starts**: Subheading ``I. Inuestigatio distantiae punctorum E et F.``, ``§ 12`` (``12.``).
+- **Visual & compositorial observations**:
+  - **Verified 1767 printing slip #1 (``§ 12``, line 1)**: Prints ``- (3cc - bb + aa)/(6c)`` with reversed inner signs (flagged ``[*sic*; lege 3cc + bb - aa]``), though the simplified RHS ``(bb - aa)/(3c)`` is exact.
+  - Euler's radical notation omits any horizontal vinculum bar, grouping the radicand in parentheses: ``\sqrt{(2aabb + ... - c^4)}``.
+  - **Verified 1767 printing slip #2 (``§ 12``, first ``EF^2``)**: Denominator prints ``16AA`` (4x zoom shows a defective/over-inked first digit resembling a battered ``1`` or inverted ``3`` before ``6``, contrasted with the crisp ``36AA`` five lines below; flagged ``[*sic*; lege 36AA]``). The tall 3-row left brace ``{`` is closed by a standard parenthesis ``)`` at the end of line 2 (``- bbc^4)``).
+  - **Newly observed 1767 printing slip #3 (``§ 12``, confirmed at 2x zoom)**: Prose prints ``vbi vtque litterae`` (missing ``i``; flagged ``[*sic*; lege vtique]``; ``la/02-six-distances-euler-line.rst`` silently read ``vtique``).
+  - **Verified 1767 printing slip #4 (``§ 12``, ``a^6 + b^6 + c^6``)**: Final term prints ``- 3rr`` instead of ``+ 3rr`` (flagged ``[*sic*; lege + 3rr]``).
+  - **Verified 1767 grammatical slip #5 (``§ 12``)**: Prints ``quae expressionem`` instead of accusative ``quam expressionem`` (flagged ``[*sic*; lege quam]``).
+  - **Verified 1767 printing slip #6 (``§ 12``, final ``EF^2``)**: Prints ``=`` instead of ``-`` between ``rr/(4AA)`` and ``(4/9)(pp - 2q)`` (flagged ``[*sic*; lege -]``).
+  - Original 1767 orthography preserved: ``Inuestigatio``, ``vbi``.

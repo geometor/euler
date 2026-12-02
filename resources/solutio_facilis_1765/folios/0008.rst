@@ -1,0 +1,53 @@
+:folio: 0008
+:page: 109
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+:signature: O 3
+
+.. rubric:: I. *Inuestigatio distantiae punctorum* E *et* F.
+
+**12.** Hic primo habemus:
+
+.. math::
+
+   AP - AQ &= \frac{cc + bb - aa}{2c} - \frac{3cc - bb + aa}{6c} \text{ [}\textit{sic}\text{; lege } 3cc + bb - aa\text{]} = \frac{bb - aa}{3c} \\
+   PE - QF &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{2A}{3c} \\
+           &= \frac{3(cc + bb - aa)(aa + cc - bb) - 16AA}{24cA}
+
+quae expressiones ad communem denominatorem reductae, fiunt:
+
+.. math::
+
+   AP - AQ &= \frac{(bb - aa)\sqrt{(2aabb + 2aacc + 2bbcc - a^4 - b^4 - c^4)}}{12cA} \\
+   PE - QF &= \frac{2c^4 - a^4 - b^4 + 2aabb - bbcc - aacc}{12cA}
+
+quarum quadrata addita praebent:
+
+.. math::
+
+   EF^2 = \frac{1}{16AA} \text{ [}\textit{sic}\text{; lege } 36AA\text{]}
+   \left\{\begin{aligned}
+   &+ a^6 + b^6 + c^6 \\
+   &- a^4bb - aab^4 - a^4cc - aac^4 - b^4cc - bbc^4 \\
+   &+ 3aabbcc
+   \end{aligned}\right)
+
+vbi vtque [*sic*; lege vtique] litterae :math:`a, b, c` aequaliter insunt. Est vero:
+
+.. math::
+
+   a^4bb + aab^4 + \text{etc.} &= ppqq - 2q^3 - 2p^3r + 4pqr - 3rr \\
+   a^6 + b^6 + c^6 &= p^6 - 6p^4q + 9ppqq - 2q^3 + 6p^3r \\
+                   &\quad - 12pqr - 3rr \text{ [}\textit{sic}\text{; lege } + 3rr\text{]}
+
+ex quo obtinemus:
+
+.. math::
+
+   EF^2 = \frac{1}{36AA}(p^6 - 6p^4q + 8ppqq + 8p^3r - 16pqr + 9rr)
+
+quae [*sic*; lege quam] expressionem ad hanc formam reducere licet:
+
+.. math::
+
+   EF^2 = \frac{rr}{4AA} = \text{ [}\textit{sic}\text{; lege } -\text{] } \frac{4}{9}(pp - 2q).

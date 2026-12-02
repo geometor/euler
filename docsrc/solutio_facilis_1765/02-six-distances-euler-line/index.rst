@@ -1,9 +1,13 @@
-:order: 2
-:title: Euler (1765) §§ 10–18 — Symmetric Polynomials, Six Quadrances & The Euler Line
 :layout: book
-:folio: § 10
-:folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
-:excerpt: Elementary symmetric polynomial transformation, symmetric Heron area expansion, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center compatibility law (pp. 107–114).
+:canonical_id: §§ 10–18
+:breadcrumb_title: §§ 10–18
+:order: 2
+:folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
+:page: 107–114
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Elementary symmetric polynomial transformation, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center Stewart compatibility law (pp. 107–114, Tab. II Fig. 5).
+:card_image: 0024.g5.svg
+:media_style: vector
 
 .. _euler-02-en:
 
@@ -18,15 +22,12 @@ Symmetric Polynomials, Six Mutual Quadrances & The Euler Line (§§ 10–18)
    :depth: 2
    :backlinks: none
 
-.. picture:: /_static/constructions/euler_1765_centers.svg
-   :alt: Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle
-
 .. _euler-en-s10:
 
 § 10. Expression of the Six Squared Inter-Center Distances
 ----------------------------------------------------------
 
-Hence we shall now be able to define the distances among these four points, if indeed they are represented in the same figure; for by the Pythagorean theorem :just:`[I. 47] <I.47>` we shall have:
+Hence we shall now be able to define the distances among these four points, if indeed they are represented in the same figure; for by the Pythagorean theorem :just:`[I. 47] <euclid:i.47>` we shall have:
 
 .. math::
 
@@ -74,7 +75,7 @@ Having noted this, I am going to reduce each of the six distances above separate
 § 12. I. Investigation of the Distance of Points E and F
 --------------------------------------------------------
 
-Here first we have [between :g:`E <0114.g1:X4>` and :g:`F <0114.g1:X2>`]:
+Here first we have [between :g:`E <0024.g5:E>` and :g:`F <0024.g5:F>`]:
 
 .. math::
 
@@ -119,7 +120,7 @@ which expression may be reduced [using :math:`16\mathcal{A}^2 = -p^4 + 4p^2q - 8
 § 13. II. Investigation of the Distance of Points E and G
 ---------------------------------------------------------
 
-Here we have [ along segment :g:`EG <0114.g1:/ X4 X1 />` ]:
+Here we have [ along segment :g:`EG <0024.g5:/ E G />` ]:
 
 .. math::
 
@@ -165,7 +166,7 @@ and thus this distance is so defined that:
 § 14. III. Investigation of the Distance of Points E and H
 ----------------------------------------------------------
 
-Since here [between :g:`E <0114.g1:X4>` and :g:`H <0114.g1:X3>`] we have:
+Since here [between :g:`E <0024.g5:E>` and :g:`H <0024.g5:H>`] we have:
 
 .. math::
 
@@ -196,7 +197,7 @@ wherein substitution is easily accomplished, for there results:
 § 15. IV. Investigation of the Distance of Points F and G
 ---------------------------------------------------------
 
-From the formulas found above we have here [along segment :g:`FG <0114.g1:/ X2 X1 />`]:
+From the formulas found above we have here [along segment :g:`FG <0024.g5:/ F G />`]:
 
 .. math::
 
@@ -220,7 +221,7 @@ Since now we have :math:`\sum_{\text{sym}} a^3b = p^2q - 2q^2 - pr` and :math:`a
 § 16. V. Investigation of the Distance of Points F and H (Vectorial Euler Line Proof)
 -------------------------------------------------------------------------------------
 
-For this case [between :g:`F <0114.g1:X2>` and :g:`H <0114.g1:X3>`] we have:
+For this case [between :g:`F <0024.g5:F>` and :g:`H <0024.g5:H>`] we have:
 
 .. math::
 
@@ -244,7 +245,7 @@ whence it is manifest that :math:`FH = \tfrac{1}{2}EF`, and therefore:
 § 17. VI. Investigation of the Distance of Points G and H (Euler's Incenter–Circumcenter Theorem)
 -------------------------------------------------------------------------------------------------
 
-For this last case [along segment :g:`GH <0114.g1:/ X3 X1 />`] we have:
+For this last case [along segment :g:`GH <0024.g5:/ G H />`] we have:
 
 .. math::
 
@@ -280,10 +281,21 @@ Behold therefore under a single view the squares of these six intervals:
    \text{V.} \quad FH^2 &= \frac{r^2}{16\mathcal{A}^2} - \frac{1}{9}(p^2 - 2q) \\
    \text{VI.} \quad GH^2 &= \frac{r^2}{16\mathcal{A}^2} - \frac{r}{p},
 
-wherein (`Tab. II, Fig. 5`) it is evident that :math:`EH = \tfrac{3}{2}EF` and :math:`FH = \tfrac{1}{2}EF`, and thus the point :g:`H <0114.g1:X3>` is determined of its own accord by the points :g:`E <0114.g1:X4>` and :g:`F <0114.g1:X2>`: namely, if the three points :math:`E, F, G` form a triangle :math:`EFG`, then the fourth point :math:`H` will be so situated on the straight line :g:`EF <0114.g1:[ X3 X4 ]>` produced that :math:`FH = \tfrac{1}{2}EF`, and therefore :math:`EH = \tfrac{3}{2}EF` [:term:`Euler Line <euler-line>`]. Moreover, from this there is deduced:
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH
+   :caption: **Tab. II, Fig. 5 (§ 18):** The historic first published figure of the **Euler Line** — collinear centers :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :g:`EF <0024.g5:/ E F />` :math:`= 2` :g:`FH <0024.g5:/ F H />` alongside incenter :g:`G <0024.g5:G>`.
+
+wherein (`Tab. II, Fig. 5`) it is evident that :math:`EH = \tfrac{3}{2}EF` and :math:`FH = \tfrac{1}{2}EF`, and thus the point :g:`H <0024.g5:H>` is determined of its own accord by the points :g:`E <0024.g5:E>` and :g:`F <0024.g5:F>`: namely, if the three points :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>` form a triangle :g:`EFG <0024.g5:< E F G >>`, then the fourth point :g:`H <0024.g5:H>` will be so situated on the straight line :g:`EF <0024.g5:/ E F />` produced that :g:`FH <0024.g5:/ F H />` :math:`= \tfrac{1}{2}` :g:`EF <0024.g5:/ E F />`, and therefore :g:`EH <0024.g5:/ E H />` :math:`= \tfrac{3}{2}` :g:`EF <0024.g5:/ E F />` [:term:`Euler Line <euler-line>`]. Moreover, from this there is deduced:
 
 .. math::
 
    4GH^2 + 2EG^2 = 3EF^2 + 6FG^2,
 
 which agrees most admirably with the values found above.
+
+.. toctree::
+   :hidden:
+
+   la
+   summary
+   notes

@@ -1,6 +1,11 @@
-:type: summary
-:title: Euler (1765) §§ 25–34 — Summary
 :layout: book
+:type: summary
+:canonical_id: §§ 25–34 (Summary)
+:breadcrumb_title: Summary
+:order: 4
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:page: 117–123
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-04-summary:
 

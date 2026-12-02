@@ -1,0 +1,27 @@
+:folio: 0002
+:page: 103
+:language: la
+:unit: solutio_facilis_1765/01-four-centers
+
+.. picture:: 0002.g1.png
+   :alt: Decorative typographic floral headpiece ornament on p. 103
+   :caption: Typographic floral headpiece ornament opening Euler's *Solutio facilis* (p. 103, 1767).
+   :class: archival-plate
+
+SOLVTIO FACILIS PROBLEMATVM QVORVMDAM GEOMETRICORVM DIFFICILLIMORVM.
+====================================================================
+
+Auctore
+
+L\. *EVLERO.*
+
+**1.**
+
+In omni triangulo quatuor potissimum dantur puncta, quae in Geometria considerari solent.
+
+1. Intersectio ternorum perpendiculorum, quae ex singulis angulis in latera opposita demittuntur.
+2. Intersectio ternarum rectarum, quae ex singulis angulis ductae latera opposita bisecant; quod punctum simul est centrum grauitatis trianguli.
+3. Intersectio ternarum rectarum, quae singulos angulos bifariam secant, in quod punctum incidit centrum circuli triangulo inscripti.
+4. Intersectio ternarum rectarum ad singula latera normalium eaque bisecantium, in quo puncto reperitur centrum circuli triangulo circumscripti.
+
+**2.** Ex his quatuor punctis, si dentur positione terna quaecunque, euidens est, triangulum inde determinari, nisi forte illa puncta in vno coalescant, quod cum eueniat in triangulo aequilatero, hoc casu omnia triangula aequilatera problemati aeque sa-

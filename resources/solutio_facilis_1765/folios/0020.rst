@@ -1,0 +1,27 @@
+:folio: 0020
+:page: 121
+:language: la
+:unit: solutio_facilis_1765/04-collinear-isosceles-casus
+:signature: Q
+
+et :math:`P = \frac{27f^4}{2ee - 2ff - kk}` [*sic*; lege :math:`2ee + 2ff - kk`] :math:`+ 2ee - 8ff - 3kk = \frac{4e^4 + 11f^4 + 3k^4 - 12eeff + 2ffkk - 8eekk}{2ee + 2ff - kk}` tum vero :math:`\frac{QQ}{R} = \frac{(kk - ff - 2ee)^2}{4(2ee + 2ff - kk)}`, vnde fit
+
+.. math::
+
+   p = \sqrt{P}, \quad q = \frac{2e^4 + f^4 + k^4 - 6eeff - 3eekk + 2ffkk}{2ee + 2ff - kk} \quad \text{et} \quad r = Q\sqrt{P}
+
+et aequationis :math:`z^3 - pzz + qz - r = 0` radices dant latera trianguli quaesiti : quae aequatio posito :math:`z = y\sqrt{P}` abit in hanc :
+
+.. math::
+
+   y^3 - yy + \frac{(2e^4 + f^4 + k^4 - 6eeff + 3eekk + 2ffkk)y - ff(kk - 2ee - ff)}{4e^4 + 11f^4 + 3k^4 - 12eeff - 8eekk + 2ffkk} = 0. \quad [\text{*sic*; lege } - 3eekk]
+
+31\. Hic autem obseruo quantitates has datas :math:`e, f, k` non solum ita assumi oportere , vt triangulum constituant , sed quoniam latera trianguli quaesiti :math:`a, b, c` tanquam positiua spectari possunt , etiam tam :math:`P` quam :math:`Q` et :math:`R` valores positiuos recipere debent. Non solum ergo esse debet :math:`kk < 2ee + 2ff` sed etiam :math:`kk > 2ee + ff`, tum vero vt :math:`P` fiat positiuum , necesse est sit :math:`3kk > 4ee + ff + 2\sqrt{(e^4 + 11eeff - 8f^4)}` [*sic*; lege :math:`4ee - ff + 2\sqrt{(e^4 + 7eeff - 8f^4)}`] qua conditione cum illis collata sequitur esse debere
+
+.. math::
+
+   ff > \frac{8}{19}ee \quad \text{et} \quad ff < \frac{11 + \sqrt{153}}{16}ee \quad \text{seu} \quad ff < \frac{19}{13}ee \quad [\text{*sic*; vide notas}]
+
+alioquin problema nullam admitteret solutionem.
+
+32\. *Exempl.* Sit :math:`ee = ff` erit :math:`R = \frac{4f^4}{4ff - kk}`; :math:`Q = \frac{ff(kk - 3ff)}{4ff - kk}` et :math:`P = \frac{27f^4}{4ff - kk} - 6ff - 3kk = \frac{3(kk - ff)^2}{4ff - kk}`; atque :math:`\frac{QQ}{R} = \frac{(kk - 3ff)^2}{4(4ff - kk)}` ideoque :math:`p = \frac{(kk - ff)\sqrt{3}}{\sqrt{(4ff - kk)}}`; :math:`q = \frac{k^4 - ffkk - 3f^4}{4ff - kk}`; et :math:`r = \frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{4(ff - kk)\sqrt{(4ff - kk)}}` [*sic*; lege :math:`\frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{(4ff - kk)\sqrt{(4ff - kk)}}`]

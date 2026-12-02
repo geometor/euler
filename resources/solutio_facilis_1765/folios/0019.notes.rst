@@ -1,0 +1,29 @@
+:folio: 0019
+:page: 120
+:language: la
+
+Philological Audit — Folio 0019 (p. 120)
+========================================
+
+- **Printed page**: ``120`` (verso, upper left).
+- **Running header**: ``S O L V T I O`` (centered, spaced capitals).
+- **Quire signature**: None (verso leaf).
+- **Catchword**: ``et`` (bottom right; matches ``et P = ...`` on p. 121 / folio ``0020``).
+- **Marginalia**:
+
+  - ``Tab. II. / Fig. 8.`` in left margin beside ``Priori casu quo EG < 1/2 EH ...``.
+  - ``Fig. 9.`` in left margin beside ``Posteriori casu EG > 1/2 EH ...``.
+  - ``Fig. 5.`` in left margin beside ``30. Ex hoc casu ...``.
+
+- **Sections**:
+
+  - ``§ 28`` (conclusion): Expression for :math:`HO = \frac{2aa - cc}{2\sqrt{(4aa - cc)}}` and remark that :math:`O` falls between :math:`H` and :math:`E` when :math:`2aa < cc` (obtuse apex angle).
+  - ``§ 29`` (complete): Explicit closed-form isosceles side lengths in parameters :math:`d, e` for both cases (:math:`EG = d - e` and :math:`EG = d + e`) and the triangle-inequality feasibility bound :math:`d > 3e`.
+  - ``§ 30`` (beginning; continues onto folio ``0020``): Reformulation of the general reconstruction in terms of :math:`EG = e`, :math:`GH = f`, :math:`EH = k`, omitting :math:`F`.
+
+- **Visual errata & orthographic notes**:
+
+  - **§ 29, Case II (1767 printing slip)**: Printed literally as :math:`OE = \frac{(d + e)^2}{2e}`. Substituting :math:`a = \frac{d-e}{2e}\sqrt{(d-3e)(3d-e)}` and :math:`c = \frac{d+e}{2e}\sqrt{(d-3e)(3d-e)}` into :math:`OE = \frac{cc}{2\sqrt{4aa - cc}}` gives :math:`\sqrt{4aa - cc} = \frac{(d-3e)(3d-e)}{2e}`, hence :math:`OE = \frac{(d + e)^2}{4e}` (mirroring Case I's :math:`\frac{(d - e)^2}{4e}`). Annotated inline as ``[*sic*; lege (d+e)²/4e]``.
+  - **§ 29, Case I**: Note parentheses around the numerator in :math:`a = b = \frac{(d + e)}{2e}\sqrt{(d + 3e)(3d + e)}`, omitted in :math:`c = \frac{d - e}{2e}\dots`; preserved diplomatically.
+  - **§ 30**: Note that the denominator order switches between adjacent formulas on the bottom line: ``2ff + 2ee - kk`` in :math:`R` versus ``2ee + 2ff - kk`` in :math:`Q`; preserved verbatim.
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vnde``, ``vt``, ``vtrum``).

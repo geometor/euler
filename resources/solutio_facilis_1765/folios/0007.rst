@@ -1,0 +1,33 @@
+:folio: 0007
+:page: 108
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+.. math::
+
+   FG^2 &= (AQ - AR)^2 + (QF - RG)^2 \\
+   FH^2 &= (AQ - AS)^2 + (QF - SH)^2 \\
+   GH^2 &= (AR - AS)^2 + RG - SH)^2 \text{ [}\textit{sic}\text{; lege } (RG - SH)^2\text{]}.
+
+Haec autem interualla ideo colligi oportet, quod si proponantur terna horum quatuor punctorum quaeque tanquam data, nihil aliud praeter eorum mutuas distantias pro cognito assumatur, vnde deinceps latera trianguli sint inuestiganda.
+
+**11.** Hic autem imprimis est obseruandum distantias illas inter quatuor nostra puncta necessario ita exprimi debere, vt tria trianguli latera in expressiones aequaliter ingrediantur, cum nulli lateri prae reliquis respectu harum distantiarum vlla praerogatiua tribui queat. Quam ob causam latera trianguli sine vllo discrimine contemplaturus ponam:
+
+.. math::
+
+   a + b + c = p; \quad ab + ac + bc = q \quad \text{et} \quad abc = r
+
+ita vt loco laterum iam istas ternas quantitates :math:`p`, :math:`q` et :math:`r` ad singula aeque relatas in calculum sim introducturus. Hinc cum sit:
+
+.. math::
+
+   aa + bb + cc &= pp - 2q; \quad aabb + aacc + bbcc = qq - 2pr \\
+   a^4 + b^4 + c^4 &= p^4 - 4ppq + 2qq + 4pr
+
+area :math:`A` ita exprimitur vt sit:
+
+.. math::
+
+   AA = \frac{1}{16}p(-p^3 + 4pq - 8r) = \frac{-p^4 + 4ppq - 3pr \text{ [}\textit{sic}\text{; lege } - 8pr\text{]}}{16}.
+
+Hoc notato superiores sex distantias ad has nouas quantitates seorsim sum reuocaturus.

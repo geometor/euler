@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.0 (2026-12-01)
+------------------
+
+- **Archival 1767 Primary-Source Folio Edition & Tabula II Vector Calibration**: Ingested all 24 canonical high-resolution scans (``0001``–``0024``) from the St. Petersburg Academy *editio princeps* (*Novi Commentarii* Tom. XI pro Anno MDCCLXV, Petropoli 1767, pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9**), audited page-by-page via multimodal scan vision into diplomatic Latin ``<NNNN>.rst`` + philological ``<NNNN>.notes.rst`` (recovering omitted formulas in §§ 14 & 17 and documenting 1767 compositorial slips).
+- **Calibrated Original Copperplate Graphics & Inverted Archival Plates**: Calibrated all 9 original 1767 *Tabula II* diagrams as interactive 5-layer ``.euclid-graphic`` vector SVGs (``0024.g1.svg``–``0024.g9.svg``, 99.2%–100.0% stroke-to-ink overlap) wired to live ``:g:`` tags across the English track, plus 3 inverted archival raster plates (``0001.g1.png`` Academy vignette, ``0002.g1.png`` p. 103 floral headpiece, and ``0024.g0.png`` full *Tabula II* folding copperplate).
+- **Deterministic Source-First Codex & Collection Assembly**: Added ``src/geometor/euler/assemble.py``, ``resources/solutio_facilis_1765/structure_map.json`` (including declarative Book Root ``.. collection::`` container and new ``tabula_ii`` unit with authentic 1767 *Index Commentariorum*), GitHub folio provenance tables on every ``notes.rst``, live ``docsrc/sources/_stats.rst.inc`` emission, and ``tests/test_assemble.py``.
+
 0.1.2 (2026-12-01)
 ------------------
 

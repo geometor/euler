@@ -1,0 +1,37 @@
+:folio: 0006
+:page: 107
+:language: la
+:unit: solutio_facilis_1765/01-four-centers
+:signature: O 2
+
+datur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :math:`G` respectu basis :math:`AB` ita definitur vt sit:
+
+.. math::
+
+   AR = \frac{c + b - a}{2} \quad \text{et} \quad RG = \frac{2A}{a + b + c}.
+
+.. rubric:: IV. *Pro centro circuli circumscripti* H.
+
+**9.** Hic quidem statim est ex constructione :math:`AS = \frac{1}{2}c`. Tum vero ex :math:`A` in :math:`BC` ducto perpendiculo :math:`AM`, erit :math:`AM = \frac{2A}{a}` et :math:`CM = \frac{aa + bb - cc}{2a}`. Iuncta autem recta :math:`AH` ex natura circuli liquet fore angulum :math:`AHS` aequalem angulo :math:`ACB`, ideoque triangulum :math:`AHS` simile erit triangulo :math:`ACM` vnde fit;
+
+.. math::
+
+   AM : CM = AS : HS
+
+sicque colligitur :math:`HS = \frac{c(aa + bb - cc)}{8A}`.
+
+Quare situs puncti :math:`H` respectu basis :math:`AB` ita definitur vt sit:
+
+.. math::
+
+   AS = \frac{1}{2}c \quad \text{et} \quad SH = \frac{c(aa + bb - cc)}{8A}.
+
+.. unit-break:: solutio_facilis_1765/02-six-distances-euler-line
+
+**10.** Hinc iam definire poterimus distantias inter haec quaterna puncta, si quidem in eadem figura exprimerentur, erit enim;
+
+.. math::
+
+   EF^2 &= (AP - AQ)^2 + (PE - QF)^2 \\
+   EG^2 &= (AP - AR)^2 + (PE - RG)^2 \\
+   EH^2 &= (AP - AS)^2 + (PE - SH)^3 \text{ [}\textit{sic}\text{; lege } (PE - SH)^2\text{]}

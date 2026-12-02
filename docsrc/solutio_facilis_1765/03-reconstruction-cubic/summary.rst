@@ -1,6 +1,11 @@
-:type: summary
-:title: Euler (1765) §§ 19–24 — Summary
 :layout: book
+:type: summary
+:canonical_id: §§ 19–24 (Summary)
+:breadcrumb_title: Summary
+:order: 3
+:folios: 0013, 0014, 0015, 0016
+:page: 114–117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-03-summary:
 

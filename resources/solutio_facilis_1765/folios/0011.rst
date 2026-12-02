@@ -1,0 +1,51 @@
+:folio: 0011
+:page: 112
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+.. rubric:: IV. *Inuestigatio distantiae punctorum* F *et* G.
+
+**15.** Ex formulis supra inuentis habemus hic:
+
+.. math::
+
+   AQ - AR &= \frac{3cc + bb - aa}{6c} - \frac{c - b + a}{2} \text{ [}\textit{sic}\text{; lege } c + b - a\text{]} = \frac{3(a - b)c - aa + bb}{6c} \\
+   GF - RG \text{ [}\textit{sic}\text{; lege } QF - RG\text{]} &= \frac{2A}{3c} - \frac{2A}{a + b + c} = \frac{2A(a + b - 2c)}{3c(a + b + c)}
+
+quorum quadratorum summa reducitur ad hanc formam:
+
+.. math::
+
+   FG^2 = \frac{1}{9(a + b + c)^2}
+   \left\{\begin{aligned}
+   &- a^4 + a^3b + 4aabb - 5abcc \\
+   &- b^4 + ab^3 + 4aacc - 5abbc \\
+   &- c^4 + a^3c + 4bbcc - 5aabc \\
+   &\phantom{- c^4} + ac^3 \\
+   &\phantom{- c^4} + b^3c \\
+   &\phantom{- c^4} + bc^3.
+   \end{aligned}\right\}
+
+Cum nunc sit:
+
+.. math::
+
+   a^4 + b^4 + c^4 &= p^4 - 4ppq + 2qq + 4pr \\
+   aabb + aacc + bbcc &= qq - 2pr \\
+   a^3b + ab^3 + a^3c + ac^3 + b^3c + bc^3 &= ppq - 2qq - pr \\
+   abcc + abbc + aabc &= pr
+
+expressio inuenta hanc induit formam:
+
+.. math::
+
+   FG^2 = \frac{1}{9pp}(-p^4 + 5ppq - 18pr) = \frac{-p^3 + 5pq - 18r}{9p}
+
+.. rubric:: V. *Inuestigatio distantiae punctorum* F *et* H.
+
+**16.** Pro hoc casu habemus:
+
+.. math::
+
+   AQ - AS &= \frac{3cc + bb - aa}{6c} - \frac{1}{2}c = \frac{bb - aa}{6c} \\
+   QF - SH &= \frac{2A}{3c} - \frac{c(aa + bb - cc)}{8A} = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{24cA}

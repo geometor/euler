@@ -1,6 +1,7 @@
 :type: summary
 :title: Solutio facilis (1765) — Treatise Summary
 :layout: book
+:folios: 0001, 0002, 0023, 0024
 :tracks: English: index | Latin: title-la | Summary: summary
 
 .. _solutio_facilis_1765-summary:

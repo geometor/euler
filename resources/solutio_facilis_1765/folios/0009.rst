@@ -1,0 +1,52 @@
+:folio: 0009
+:page: 110
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+.. rubric:: II. *Inuestigatio distantiae punctorum* E *et* G.
+
+**13.** Hic habemus:
+
+.. math::
+
+   AP - AR &= \frac{cc + bb - aa}{2c} - \frac{c - b + a}{2} \text{ [}\textit{sic}\text{; lege } c + b - a\text{]} = \frac{bb - bc - aa + ac}{2c} \\
+   PE - RG &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{2A}{a + b + c} \quad \text{seu} \\
+   PE - RG &= \frac{c^4 - a^4 - b^4 + 2aabb}{8cA} + \frac{p^3 - 4pq + 8r}{8A}
+
+atque ad communem denominatorem reducendo:
+
+.. math::
+
+   AP - AR &= \frac{bb - bc - aa + ac) \text{ [}\textit{sic}\text{; lege } (bb - bc - aa + ac)\text{]}\sqrt{(2aabb + aacc \text{ [}\textit{sic}\text{; lege } + 2aacc\text{]} + 2bbcc - a^4 - b^4 - c^4)}}{8cA} \\
+   PE - RG &= \frac{2c^4 - (a + b)c^3 - (a - b)^2 cc + (a + b)(a - b)^2 c - (aa - bb)^2}{8cA}
+
+quorum quadratorum summa per :math:`4cc` diuisa ad hanc formam redit:
+
+.. math::
+
+   EG^2 = \frac{1}{16AA}
+   \left\{\begin{aligned}
+   &+ a^6 - a^6 b \text{ [}\textit{sic}\text{; lege } - a^5 b\text{]} - a^4bb + 3a^4bc - 2a^3bbc + 2a^3b^3 \\
+   &+ b^6 - ab^5 - aab^4 + 3ab^4c - 2a^3bcc + 2a^3c^3 \\
+   &+ c^6 - a^5c - a^4cc + 3abc^4 - 2aab^3c + 2b^3c^3 + 6aabbcc \\
+   &\phantom{+ c^6} - ac^5 - aac^4 \phantom{+ 3abc^4} - 2ab^3cc \\
+   &\phantom{+ c^6} - b^5c - b^4cc \phantom{+ 3abc^4} - 2aabc^3 \\
+   &\phantom{+ c^6} - bc^5 - bbc^4 \phantom{+ 3abc^4} - 2abbc^3
+   \end{aligned}\right)
+
+Antequam hanc expressionem ad litteras :math:`p`, :math:`q` et :math:`r` reduco, obseruo esse:
+
+.. math::
+
+   EG^2 \begin{aligned} &+ aa - ab \\ &+ bb - ac \\ &+ cc - bc \end{aligned}
+   &= \frac{abc}{4AA}
+   \left\{\begin{aligned}
+   &+ a^3 - aab + 3abc \\
+   &+ b^3 - abb \\
+   &+ c^3 - aac \\
+   &\phantom{+ c^3} - acc \\
+   &\phantom{+ c^3} - bbc \\
+   &\phantom{+ c^3} - bcc
+   \end{aligned}\right\} \\
+   &= \frac{abc(aa + bb + cc - 2ab - 2ac - 2bc)(a + b + c)}{4AA} \\
+   &\quad + \frac{9aabbcc}{4AA}.

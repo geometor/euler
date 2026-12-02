@@ -1,0 +1,27 @@
+:folio: 0018
+:page: 119
+:language: la
+
+Philological Audit — Folio 0018 (p. 119)
+========================================
+
+- **Printed page**: ``119`` (recto, upper right).
+- **Running header**: ``P R O B L E M A T V M.`` (centered, spaced capitals).
+- **Quire signature**: None (fourth leaf of quarto gathering ``P``, unsigned following ``P 3`` on p. 117).
+- **Catchword**: ``HO`` (bottom right; matches first symbol on p. 120 / folio ``0019``).
+- **Marginalia**:
+
+  - ``Tab. II. / Fig. 8.`` in right margin beside ``I. Si a > c ... fig. 8.``.
+  - ``Fig. 9.`` in right margin beside ``II. Si a < c, ... fig. 9.``.
+
+- **Sections**:
+
+  - ``§ 27`` (conclusion, continuing ``triangu-`` / ``lum`` from folio ``0017``): Direct computation of the heights :math:`PE, QF, RG, SH` and all six signed intervals from the base midpoint :math:`O` in an isosceles triangle (:math:`b = a`).
+  - ``§ 28`` (beginning; Case II continues onto folio ``0019``): Dichotomy between tall isosceles (:math:`a > c`, ``Fig. 8``) and broad isosceles (:math:`a < c`, ``Fig. 9``), with equilateral degeneracy (:math:`a = c`).
+
+- **Visual errata & orthographic notes**:
+
+  - **Area vs. vertex symbol**: In ``fit A = 1/4 c √(4aa - cc) et AP = AQ = AR = AS = 1/2 c`` and the four fractions below, the 1767 edition prints the exact same upright Roman capital ``A`` for both triangle area and vertex ``A``, distinguished strictly by context.
+  - **§ 27 line 2**: ``triangulum sit isosceles`` uses subjunctive ``ſit`` (no right crossbar), contrasting with ``fit`` in ``fit A = ...`` on line 3.
+  - **§ 28, Case II**: No period is printed between :math:`EG > \frac{1}{2}EH` and ``Hoc autem casu``, only wide horizontal spacing.
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vnde``, ``interualla``, ``conuenit``, ``vnum``, ``vti``, ``vbi``, ``vltra``, ``vt``).

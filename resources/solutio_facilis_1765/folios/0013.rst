@@ -1,0 +1,29 @@
+:folio: 0013
+:page: 114
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+18\. En ergo sub vno conspectu quadrata sex horum interuallorum :
+
+.. math::
+
+   \begin{aligned}
+   \text{I.} \quad & EF^2 = \frac{rr}{4AA} - \frac{4}{9}(pp - 2q) \\
+   \text{II.} \quad & EG^2 = \frac{rr}{4AA} - pp + 3q - \frac{4r}{p} \\
+   \text{III.} \quad & EH^2 = \frac{9rr}{16AA} - pp + - 2q \quad [\text{*sic*; lege } + 2q] \\
+   \text{IV.} \quad & FG^2 = -\frac{1}{9}pp + \frac{5}{9}q - \frac{2r}{p} \\
+   \text{V.} \quad & FH^2 = \frac{rr}{16AA} - \frac{1}{9}(pp - 2q) \\
+   \text{VI.} \quad & GH^2 = \frac{rr}{16AA} - \frac{r}{p}
+   \end{aligned}
+
+[*in marg.:* Tab. II. Fig. 5.] vbi euidens est, esse :math:`EH = \frac{3}{2}EF` et :math:`FH = \frac{1}{2}EF`, sicque punctum :math:`H` per puncta :math:`E, F` sponte determinatur, scilicet si tria puncta :math:`E, F, G` forment triangulum :math:`EFG` tum quartum punctum :math:`H` ita in recta :math:`EF` producta erit situm vt sit :math:`FH = \frac{1}{2}EF` ideoque :math:`EH = \frac{3}{2}EF`. Hinc vero deducitur :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, quod cum valoribus inventis apprime congruit.
+
+.. unit-break:: solutio_facilis_1765/03-reconstruction-cubic
+
+19\. Quo nunc has formulas ad maiorem simplicitatem reuocemus, ponamus :math:`4pq - p^3 - 8r = 4s` vt sit :math:`4AA = ps` et :math:`4q = pp + \frac{8r}{p} + \frac{4s}{p}` ; tum vero faciamus :
+
+.. math::
+
+   \frac{rr}{ps} = R, \quad \frac{r}{p} = Q \quad \text{et} \quad pp = P
+
+ita vt :math:`P, Q, R` sint quantitates duas dimensiones involuentes. Quoniam igitur hinc est :math:`\frac{-s}{p} = \frac{QQ}{R}` [*sic*; lege :math:`\frac{s}{p} = \frac{QQ}{R}`] erit :math:`p = \sqrt{P}` ; :math:`q = \frac{1}{4}P + 2Q + \frac{QQ}{R}`, et :math:`r = Q\sqrt{P}`, at-

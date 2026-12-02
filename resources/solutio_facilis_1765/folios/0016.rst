@@ -1,0 +1,47 @@
+:folio: 0016
+:page: 117
+:language: la
+:unit: solutio_facilis_1765/03-reconstruction-cubic
+:signature: P 3
+
+.. math::
+
+   EF^2 = \frac{155}{72}; \quad EG^2 = \frac{11}{8}; \quad EH^2 = \frac{155}{32}; \quad FG^2 = \frac{1}{9}; \quad FH^2 = \frac{155}{288}; \quad GH^2 = \frac{35}{32}
+
+[*in marg.:* Tab. II. Fig. 6.] vnde situs horum punctorum talis prodit vti in fig. 6. repraesentatur. Cum igitur habeamus :
+
+.. math::
+
+   ff = \frac{35}{32}; \quad gg = \frac{155}{288} \quad \text{et} \quad hh = \frac{1}{9}
+
+videamus num solutio inuenta ad triangulum assumtum perducat.
+
+24\. Hinc autem fit :math:`3gg + 6hh - 2ff = \frac{3}{32}`, tum vero :math:`ff - gg - 2hh = \frac{1}{3}`; :math:`4ff + 5gg - 2hh = \frac{219}{32}`; colligitur
+
+.. math::
+
+   R = \frac{1225}{24}; \quad Q = \frac{35}{3}; \quad P = 324 \quad \text{et} \quad \frac{QQ}{R} = \frac{24}{9} = \frac{8}{3}
+
+vnde nanciscimur :
+
+.. math::
+
+   p = \sqrt{P} = 18; \quad q = 107 \quad \text{et} \quad r = \frac{35}{3} \cdot 18 = 5 \cdot 6 \cdot 7 = 210
+
+et aequatio cubica hinc oritur :
+
+.. math::
+
+   z^3 - 18zz + 107z - 210 = 0
+
+cuius tres radices manifesto sunt :math:`5, 6, 7` quae sunt ipsa tria latera trianguli satisfacientis.
+
+.. unit-break:: solutio_facilis_1765/04-collinear-isosceles-casus
+
+.. rubric:: Casus quo quatuor puncta in directum sunt sita.
+
+25\. [*in marg.:* Fig. 7.] Hoc ergo casu cum sit :
+
+.. math::
+
+   FH = g; \quad FG = h; \quad GH = f; \quad EF = 2g; \quad EH = 3g \quad \text{et} \quad EG = 2g - h
