@@ -1,217 +1,225 @@
-:type: la
-:title: Euler (1765) §§ 10–18 — Latina (1767)
-:track_label: Latin
 :layout: book
-:folio: § 10
-:folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
+:type: la
+:language: la
+:canonical_id: §§ 10–18
+:breadcrumb_title: §§ 10–18
+:order: 2
+:folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
+:page: 107–114
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-02-la:
 
-===============================================================================
-Caput II: Sex Interualla Mutua et Linea Recta Per Puncta E, F, H (§§ 10–18)
-===============================================================================
+Pars II: Functiones Symmetricae, Sex Distantiae Mutuae et Linea Euleriana (§§ 10–18)
+====================================================================================
 
-.. rubric:: L. Eulerus — *Solutio facilis problematum quorumdam geometricorum difficillimorum* (*Novi Commentarii*, Tom. XI, MDCCLXVII, pp. 107–114)
+.. rst-class:: latin-source
 
-.. contents:: Paragraphi huius partis
-   :local:
-   :depth: 2
-   :backlinks: none
-
-.. _euler-la-s10:
-
-§ 10. Expressiones sex distantiarum inter quaterna puncta
----------------------------------------------------------
-
-Hinc iam definire poterimus distantias inter haec quaterna puncta, si quidem in eadem figura exprimerentur, erit enim:
+**10.** Hinc iam definire poterimus distantias inter haec quaterna puncta, si quidem in eadem figura exprimerentur, erit enim;
 
 .. math::
 
    EF^2 &= (AP - AQ)^2 + (PE - QF)^2 \\
    EG^2 &= (AP - AR)^2 + (PE - RG)^2 \\
-   EH^2 &= (AP - AS)^2 + (PE - SH)^2
+   EH^2 &= (AP - AS)^2 + (PE - SH)^3 \text{ [}\textit{sic}\text{; lege } (PE - SH)^2\text{]}
 
 .. math::
 
    FG^2 &= (AQ - AR)^2 + (QF - RG)^2 \\
    FH^2 &= (AQ - AS)^2 + (QF - SH)^2 \\
-   GH^2 &= (AR - AS)^2 + (RG - SH)^2.
+   GH^2 &= (AR - AS)^2 + RG - SH)^2 \text{ [}\textit{sic}\text{; lege } (RG - SH)^2\text{]}.
 
 Haec autem interualla ideo colligi oportet, quod si proponantur terna horum quatuor punctorum quaeque tanquam data, nihil aliud praeter eorum mutuas distantias pro cognito assumatur, vnde deinceps latera trianguli sint inuestiganda.
 
-.. _euler-la-s11:
-
-§ 11. Quantitates symmetricae p, q, r et area A
------------------------------------------------
-
-Hic autem imprimis est obseruandum distantias illas inter quatuor nostra puncta necessario ita exprimi debere, vt tria trianguli latera in expressiones aequaliter ingrediantur, cum nulli lateri prae reliquis respectu harum distantiarum vlla praerogatiua tribui queat. Quam ob causam latera trianguli sine vllo discrimine contemplaturus ponam:
+**11.** Hic autem imprimis est obseruandum distantias illas inter quatuor nostra puncta necessario ita exprimi debere, vt tria trianguli latera in expressiones aequaliter ingrediantur, cum nulli lateri prae reliquis respectu harum distantiarum vlla praerogatiua tribui queat. Quam ob causam latera trianguli sine vllo discrimine contemplaturus ponam:
 
 .. math::
 
-   a + b + c = p; \qquad ab + ac + bc = q \qquad \text{et} \qquad abc = r
+   a + b + c = p; \quad ab + ac + bc = q \quad \text{et} \quad abc = r
 
-ita vt loco laterum iam istas ternas quantitates :math:`p, q` et :math:`r` ad singula aeque relatas in calculum sim introducturus. Hinc cum sit:
+ita vt loco laterum iam istas ternas quantitates :math:`p`, :math:`q` et :math:`r` ad singula aeque relatas in calculum sim introducturus. Hinc cum sit:
 
 .. math::
 
-   aa + bb + cc &= pp - 2q; \qquad aabb + aacc + bbcc = qq - 2pr \\
+   aa + bb + cc &= pp - 2q; \quad aabb + aacc + bbcc = qq - 2pr \\
    a^4 + b^4 + c^4 &= p^4 - 4ppq + 2qq + 4pr
 
-area :math:`\mathcal{A}` ita exprimitur vt sit:
+area :math:`A` ita exprimitur vt sit:
 
 .. math::
 
-   \mathcal{A}\mathcal{A} = \frac{1}{16}p(-p^3 + 4pq - 8r) = \frac{-p^4 + 4ppq - 8pr}{16}.
+   AA = \frac{1}{16}p(-p^3 + 4pq - 8r) = \frac{-p^4 + 4ppq - 3pr \text{ [}\textit{sic}\text{; lege } - 8pr\text{]}}{16}.
 
 Hoc notato superiores sex distantias ad has nouas quantitates seorsim sum reuocaturus.
 
-.. _euler-la-s12:
+.. rubric:: I. *Inuestigatio distantiae punctorum* E *et* F.
 
-§ 12. I. Inuestigatio distantiae punctorum E et F
--------------------------------------------------
-
-Hic primo habemus:
+**12.** Hic primo habemus:
 
 .. math::
 
-   AP - AQ &= \frac{cc + bb - aa}{2c} - \frac{3cc - bb + aa}{6c} \text{ [*sic*; lege } {+bb - aa}\text{]} = \frac{bb - aa}{3c} \\
-   PE - QF &= \frac{(cc + bb - aa)(aa + cc - bb)}{8c\mathcal{A}} - \frac{2\mathcal{A}}{3c}
-           = \frac{3(cc + bb - aa)(aa + cc - bb) - 16\mathcal{A}\mathcal{A}}{24c\mathcal{A}}
+   AP - AQ &= \frac{cc + bb - aa}{2c} - \frac{3cc - bb + aa}{6c} \text{ [}\textit{sic}\text{; lege } 3cc + bb - aa\text{]} = \frac{bb - aa}{3c} \\
+   PE - QF &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{2A}{3c} \\
+           &= \frac{3(cc + bb - aa)(aa + cc - bb) - 16AA}{24cA}
 
 quae expressiones ad communem denominatorem reductae, fiunt:
 
 .. math::
 
-   AP - AQ &= \frac{(bb - aa)\sqrt{2aabb + 2aacc + 2bbcc - a^4 - b^4 - c^4}}{12c\mathcal{A}} \\
-   PE - QF &= \frac{2c^4 - a^4 - b^4 + 2aabb - bbcc - aacc}{12c\mathcal{A}}
+   AP - AQ &= \frac{(bb - aa)\sqrt{(2aabb + 2aacc + 2bbcc - a^4 - b^4 - c^4)}}{12cA} \\
+   PE - QF &= \frac{2c^4 - a^4 - b^4 + 2aabb - bbcc - aacc}{12cA}
 
 quarum quadrata addita praebent:
 
 .. math::
 
-   EF^2 = \frac{1}{16\mathcal{A}\mathcal{A}} \text{ [*sic*; lege } 36\mathcal{A}\mathcal{A}\text{]}
-   \left(+a^6 + b^6 + c^6 - a^4bb - aab^4 - a^4cc - aac^4 - b^4cc - bbc^4 + 3aabbcc\right)
+   EF^2 = \frac{1}{16AA} \text{ [}\textit{sic}\text{; lege } 36AA\text{]}
+   \left\{\begin{aligned}
+   &+ a^6 + b^6 + c^6 \\
+   &- a^4bb - aab^4 - a^4cc - aac^4 - b^4cc - bbc^4 \\
+   &+ 3aabbcc
+   \end{aligned}\right)
 
-vbi vtique litterae :math:`a, b, c` aequaliter insunt. Est vero:
+vbi vtque [*sic*; lege vtique] litterae :math:`a, b, c` aequaliter insunt. Est vero:
 
 .. math::
 
    a^4bb + aab^4 + \text{etc.} &= ppqq - 2q^3 - 2p^3r + 4pqr - 3rr \\
-   a^6 + b^6 + c^6 &= p^6 - 6p^4q + 9ppqq - 2q^3 + 6p^3r - 12pqr + 3rr \text{ [impr. } {-3rr}\text{]}
+   a^6 + b^6 + c^6 &= p^6 - 6p^4q + 9ppqq - 2q^3 + 6p^3r \\
+                   &\quad - 12pqr - 3rr \text{ [}\textit{sic}\text{; lege } + 3rr\text{]}
 
 ex quo obtinemus:
 
 .. math::
 
-   EF^2 = \frac{1}{36\mathcal{A}\mathcal{A}}\left(p^6 - 6p^4q + 8ppqq + 8p^3r - 16pqr + 9rr\right)
+   EF^2 = \frac{1}{36AA}(p^6 - 6p^4q + 8ppqq + 8p^3r - 16pqr + 9rr)
 
-quae expressionem ad hanc formam reducere licet:
-
-.. math::
-
-   EF^2 = \frac{rr}{4\mathcal{A}\mathcal{A}} = \frac{4}{9}(pp - 2q) \quad [\text{*sic*; lege } \frac{rr}{4\mathcal{A}\mathcal{A}} - \frac{4}{9}(pp - 2q)].
-
-.. _euler-la-s13:
-
-§ 13. II. Inuestigatio distantiae punctorum E et G
---------------------------------------------------
-
-Hic habemus:
+quae [*sic*; lege quam] expressionem ad hanc formam reducere licet:
 
 .. math::
 
-   AP - AR &= \frac{cc + bb - aa}{2c} - \frac{c - b + a}{2} = \frac{bb - bc - aa + ac}{2c} \\
-   PE - RG &= \frac{(cc + bb - aa)(aa + cc - bb)}{8c\mathcal{A}} - \frac{2\mathcal{A}}{a + b + c} \quad \text{seu} \\
-   PE - RG &= \frac{c^4 - a^4 - b^4 + 2aabb}{8c\mathcal{A}} + \frac{p^3 - 4pq + 8r}{8\mathcal{A}}
+   EF^2 = \frac{rr}{4AA} = \text{ [}\textit{sic}\text{; lege } -\text{] } \frac{4}{9}(pp - 2q).
+
+.. rubric:: II. *Inuestigatio distantiae punctorum* E *et* G.
+
+**13.** Hic habemus:
+
+.. math::
+
+   AP - AR &= \frac{cc + bb - aa}{2c} - \frac{c - b + a}{2} \text{ [}\textit{sic}\text{; lege } c + b - a\text{]} = \frac{bb - bc - aa + ac}{2c} \\
+   PE - RG &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{2A}{a + b + c} \quad \text{seu} \\
+   PE - RG &= \frac{c^4 - a^4 - b^4 + 2aabb}{8cA} + \frac{p^3 - 4pq + 8r}{8A}
 
 atque ad communem denominatorem reducendo:
 
 .. math::
 
-   AP - AR &= \frac{(bb - bc - aa + ac)\sqrt{2aabb + 2aacc + 2bbcc - a^4 - b^4 - c^4}}{8c\mathcal{A}} \\
-   PE - RG &= \frac{2c^4 - (a + b)c^3 - (a - b)^2 cc + (a + b)(a - b)^2 c - (aa - bb)^2}{8c\mathcal{A}}
+   AP - AR &= \frac{bb - bc - aa + ac) \text{ [}\textit{sic}\text{; lege } (bb - bc - aa + ac)\text{]}\sqrt{(2aabb + aacc \text{ [}\textit{sic}\text{; lege } + 2aacc\text{]} + 2bbcc - a^4 - b^4 - c^4)}}{8cA} \\
+   PE - RG &= \frac{2c^4 - (a + b)c^3 - (a - b)^2 cc + (a + b)(a - b)^2 c - (aa - bb)^2}{8cA}
 
 quorum quadratorum summa per :math:`4cc` diuisa ad hanc formam redit:
 
 .. math::
 
-   EG^2 = \frac{1}{16\mathcal{A}\mathcal{A}}
-   \left(\begin{aligned}
-   &+ a^6 - a^5b - a^4bb + 3a^4bc - 2a^3bbc + 2a^3b^3 \\
-   &+ b^6 - ab^5 - aab^4 + 3ab^4c - 2a^3bcc + 2a^3c^3 + 6aabbcc \\
-   &+ c^6 - a^5c - a^4cc + 3abc^4 - 2aab^3c + 2b^3c^3 \\
-   &\phantom{+ c^6} - ac^5 - aac^4 - 2ab^3cc - b^5c - b^4cc - 2aabc^3 - bc^5 - bbc^4 - 2abbc^3
-   \end{aligned}\right).
+   EG^2 = \frac{1}{16AA}
+   \left\{\begin{aligned}
+   &+ a^6 - a^6 b \text{ [}\textit{sic}\text{; lege } - a^5 b\text{]} - a^4bb + 3a^4bc - 2a^3bbc + 2a^3b^3 \\
+   &+ b^6 - ab^5 - aab^4 + 3ab^4c - 2a^3bcc + 2a^3c^3 \\
+   &+ c^6 - a^5c - a^4cc + 3abc^4 - 2aab^3c + 2b^3c^3 + 6aabbcc \\
+   &\phantom{+ c^6} - ac^5 - aac^4 \phantom{+ 3abc^4} - 2ab^3cc \\
+   &\phantom{+ c^6} - b^5c - b^4cc \phantom{+ 3abc^4} - 2aabc^3 \\
+   &\phantom{+ c^6} - bc^5 - bbc^4 \phantom{+ 3abc^4} - 2abbc^3
+   \end{aligned}\right)
 
-Antequam hanc expressionem ad litteras :math:`p, q` et :math:`r` reduco, obseruo esse:
+Antequam hanc expressionem ad litteras :math:`p`, :math:`q` et :math:`r` reduco, obseruo esse:
 
 .. math::
 
-   EG^2 + aa + bb + cc - ab - ac - bc
-   &= \frac{abc}{4\mathcal{A}\mathcal{A}}\left(a^3 + b^3 + c^3 - aab - abb - aac - acc - bbc - bcc + 3abc\right) \\
-   &= \frac{abc(aa + bb + cc - 2ab - 2ac - 2bc)(a + b + c)}{4\mathcal{A}\mathcal{A}} + \frac{9aabbcc}{4\mathcal{A}\mathcal{A}}.
+   EG^2 \begin{aligned} &+ aa - ab \\ &+ bb - ac \\ &+ cc - bc \end{aligned}
+   &= \frac{abc}{4AA}
+   \left\{\begin{aligned}
+   &+ a^3 - aab + 3abc \\
+   &+ b^3 - abb \\
+   &+ c^3 - aac \\
+   &\phantom{+ c^3} - acc \\
+   &\phantom{+ c^3} - bbc \\
+   &\phantom{+ c^3} - bcc
+   \end{aligned}\right\} \\
+   &= \frac{abc(aa + bb + cc - 2ab - 2ac - 2bc)(a + b + c)}{4AA} \\
+   &\quad + \frac{9aabbcc}{4AA}.
 
 Iam cum sit :math:`aa + bb + cc = pp - 2q` reductio est facilis, quippe prodit:
 
 .. math::
 
-   EG^2 + pp - 3q = \frac{pr(pp - 4q) + 9rr}{4\mathcal{A}\mathcal{A}}
+   EG^2 + pp - 3q = \frac{pr(pp - 4q) + 9rr}{4AA}
 
 sicque haec distantia ita definitur vt sit:
 
 .. math::
 
-   EG^2 = \frac{r(p^3 - 4pq + 9r)}{4\mathcal{A}\mathcal{A}} - pp + 3q = \frac{rr}{4\mathcal{A}\mathcal{A}} - \frac{4r}{p} - pp + 3q.
+   EG^2 = \frac{r(p^3 - 4pq + 9r)}{4AA} - pp + 3q = \frac{rr}{4AA} - \frac{4r}{p} - pp + 3q.
 
-.. _euler-la-s14:
+.. rubric:: III. *Inuestigatio distantiae punctorum* E *et* H.
 
-§ 14. III. Inuestigatio distantiae punctorum E et H
----------------------------------------------------
-
-Cum hic sit:
+**14.** Cum hic sit:
 
 .. math::
 
-   AP - AS &= \frac{cc + bb - aa}{2c} - \frac{1}{2}c = \frac{bb - aa}{2c} \\
-   PE - SH &= \frac{(cc + bb - aa)(aa + cc - bb)}{8c\mathcal{A}} - \frac{c(aa + bb - cc)}{8\mathcal{A}}
-           = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{8c\mathcal{A}}
+   AP - AS &= \frac{cc + bb - aa}{2c} - \frac{1}{2}c \\
+   PE - SH &= \frac{(cc + bb - aa)(aa + cc - bb)}{8cA} - \frac{c(aa + bb - ce \text{ [}\textit{sic}\text{; lege } cc\text{]})}{8A}
+
+habebimus:
+
+.. math::
+
+   AP - AS = \frac{bb - aa}{2c} \quad \text{et} \quad PE - SH = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{8cA}
 
 et quadratis addendis diuisione facta per :math:`4cc` obtinetur:
 
 .. math::
 
-   EH^2 = \frac{1}{16\mathcal{A}\mathcal{A}}\left(a^6 + b^6 + c^6 - a^4bb - aac^4 - a^4cc - b^4cc - aab^4 - bbc^4 + 3aabbcc\right)
+   EH^2 = \frac{1}{16AA}
+   \left\{\begin{aligned}
+   &+ a^6 - a^4bb - aac^4 + 3aabbcc \\
+   &+ b^6 - a^4cc - b^4cc \\
+   &+ c^6 - aab^4 - bbc^4
+   \end{aligned}\right\}
 
-quae ob :math:`16\mathcal{A}\mathcal{A} = -a^4 - b^4 - c^4 + 2aabb + 2aacc + 2bbcc` reducitur ad hanc formam:
+quae ob :math:`16AA = -a^4 - b^4 - c^4 + 2aabb + 2aac6 \text{ [}\textit{sic}\text{; lege } 2aacc\text{]} + bbcc` reducitur ad hanc formam:
 
 .. math::
 
-   EH^2 = \frac{9aabbcc}{16\mathcal{A}\mathcal{A}} - aa - bb - cc
+   EH^2 = \frac{9aabbcc}{16AA} - aa - bb - cc
 
 vbi substitutio facile conficitur, resultat enim:
 
 .. math::
 
-   EH^2 = \frac{9rr}{16\mathcal{A}\mathcal{A}} - pp + 2q.
+   EH^2 = \frac{9rr}{16AA} - pp + 2q.
 
-.. _euler-la-s15:
+.. rubric:: IV. *Inuestigatio distantiae punctorum* F *et* G.
 
-§ 15. IV. Inuestigatio distantiae punctorum F et G
---------------------------------------------------
-
-Ex formulis supra inuentis habemus hic:
+**15.** Ex formulis supra inuentis habemus hic:
 
 .. math::
 
-   AQ - AR &= \frac{3cc + bb - aa}{6c} - \frac{c - b + a}{2} = \frac{3(a - b)c - aa + bb}{6c} \\
-   GF - RG \text{ [*sic*; lege } QF - RG\text{]} &= \frac{2\mathcal{A}}{3c} - \frac{2\mathcal{A}}{a + b + c} = \frac{2\mathcal{A}(a + b - 2c)}{3c(a + b + c)}
+   AQ - AR &= \frac{3cc + bb - aa}{6c} - \frac{c - b + a}{2} \text{ [}\textit{sic}\text{; lege } c + b - a\text{]} = \frac{3(a - b)c - aa + bb}{6c} \\
+   GF - RG \text{ [}\textit{sic}\text{; lege } QF - RG\text{]} &= \frac{2A}{3c} - \frac{2A}{a + b + c} = \frac{2A(a + b - 2c)}{3c(a + b + c)}
 
 quorum quadratorum summa reducitur ad hanc formam:
 
 .. math::
 
    FG^2 = \frac{1}{9(a + b + c)^2}
-   \left(-a^4 - b^4 - c^4 + a^3b + ab^3 + a^3c + ac^3 + b^3c + bc^3 + 4aabb + 4aacc + 4bbcc - 5abcc - 5abbc - 5aabc\right).
+   \left\{\begin{aligned}
+   &- a^4 + a^3b + 4aabb - 5abcc \\
+   &- b^4 + ab^3 + 4aacc - 5abbc \\
+   &- c^4 + a^3c + 4bbcc - 5aabc \\
+   &\phantom{- c^4} + ac^3 \\
+   &\phantom{- c^4} + b^3c \\
+   &\phantom{- c^4} + bc^3.
+   \end{aligned}\right\}
 
 Cum nunc sit:
 
@@ -226,77 +234,74 @@ expressio inuenta hanc induit formam:
 
 .. math::
 
-   FG^2 = \frac{1}{9pp}\left(-p^4 + 5ppq - 18pr\right) = \frac{-p^3 + 5pq - 18r}{9p}.
+   FG^2 = \frac{1}{9pp}(-p^4 + 5ppq - 18pr) = \frac{-p^3 + 5pq - 18r}{9p}
 
-.. _euler-la-s16:
+.. rubric:: V. *Inuestigatio distantiae punctorum* F *et* H.
 
-§ 16. V. Inuestigatio distantiae punctorum F et H
--------------------------------------------------
-
-Pro hoc casu habemus:
+**16.** Pro hoc casu habemus:
 
 .. math::
 
    AQ - AS &= \frac{3cc + bb - aa}{6c} - \frac{1}{2}c = \frac{bb - aa}{6c} \\
-   QF - SH &= \frac{2\mathcal{A}}{3c} - \frac{c(aa + bb - cc)}{8\mathcal{A}} = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{24c\mathcal{A}}.
+   QF - SH &= \frac{2A}{3c} - \frac{c(aa + bb - cc)}{8A} = \frac{2c^4 - (aa + bb)cc - (aa - bb)^2}{24cA}
 
 Quodsi has formulas cum casu primo comparemus, deprehendimus esse:
 
 .. math::
 
-   AQ - AS = \frac{1}{2}(AP - AQ) \qquad \text{et} \qquad QF - SH = \frac{1}{2}(PE - QF)
+   AQ - AS = \frac{1}{2}(AP - AQ) \quad \text{et} \quad QF - SH = \frac{1}{2}(PE - QF)
 
-vnde manifestum est fore :math:`FH = \tfrac{1}{2}EF` ideoque
+vnde manifestum est fore :math:`FH = \frac{1}{2}EF` ideoque :math:`FH^2 = \frac{rr}{16AA} - \frac{1}{9}(pp - 2q)`.
 
-.. math::
+.. rubric:: VI. *Inuestigatio distantiae punctorum* G *et* H.
 
-   FH^2 = \frac{rr}{16\mathcal{A}\mathcal{A}} - \frac{1}{9}(pp - 2q).
-
-.. _euler-la-s17:
-
-§ 17. VI. Inuestigatio distantiae punctorum G et H
---------------------------------------------------
-
-Pro hoc casu postremo habetur:
+**17.** Pro hoc casu postremo habetur:
 
 .. math::
 
    AR - AS &= \frac{c + b - a}{2} - \frac{1}{2}c = \frac{b - a}{2} \\
-   RG - SH &= \frac{2\mathcal{A}}{a + b + c} - \frac{c(aa + bb - cc)}{8\mathcal{A}}
-           = \frac{(a + b)c^3 + (aa + bb)cc - (a + b)(aa + bb)c - (aa - bb)^2}{8(a + b + c)\mathcal{A}}
+   RG - SH &= \frac{2A}{a + b + c} - \frac{c(aa + bb - cc)}{8A} = \frac{(a + b)c^3 + (aa + bb)cc - (a + b)(aa + bb)c - (aa - bb)^2}{8(a + b + c)A}
 
 quarum binarum formularum quadrata si addantur reperitur sequens expressio:
 
 .. math::
 
-   GH^2 = \frac{abc}{16(a + b + c)\mathcal{A}\mathcal{A}}\left(a^4 + b^4 + c^4 + aabc + abbc + abcc - 2aabb - 2aacc - 2bbcc\right)
+   GH^2 = \frac{abc}{16(a + b + c)^2 AA}
+   \left\{\begin{aligned}
+   &+ a^5 + a^4 b + ab^4 + abc^3 - 2a^3 bb - 2aab^3 \\
+   &+ b^5 + a^4 c + ac^4 + ab^3 c - 2a^3 cc - 2aac^3 \\
+   &+ c^5 + b^4 c + bc^4 + a^3 bc - 2b^3 cc - 2bbc^3
+   \end{aligned}\right\}
+
+quae per :math:`a + b + c` reducta abit in hanc:
+
+.. math::
+
+   GH^2 = \frac{abc}{16(a + b + c)AA}
+   \left\{\begin{aligned}
+   &+ a^4 + aabc - 2aabb \\
+   &+ b^4 + abbc - 2aacc \\
+   &+ c^4 + abcc - 2bbcc
+   \end{aligned}\right\}
 
 vnde facta substitutione colligitur
 
 .. math::
 
-   GH^2 = \frac{r}{16p\mathcal{A}\mathcal{A}}(p^4 - 4ppq + 9pr) = \frac{r(p^3 - 4pq + 9r)}{16\mathcal{A}\mathcal{A}} \qquad \text{seu} \qquad GH^2 = \frac{rr}{16\mathcal{A}\mathcal{A}} - \frac{r}{p}.
+   GH^2 &= \frac{r}{16pAA}(p^4 - 4ppq + 9pr) - \text{ [}\textit{sic}\text{; lege } =\text{] } \frac{r(p^3 - 4pq + 9r)}{16AA} \\
+   \text{seu} \quad GH^2 &= \frac{rr}{16AA} - \frac{r}{p}.
 
-.. _euler-la-s18:
-
-§ 18. Sex quadrata sub vno conspectu et linea Euleri
-----------------------------------------------------
-
-En ergo sub vno conspectu quadrata sex horum interuallorum:
+18\. En ergo sub vno conspectu quadrata sex horum interuallorum :
 
 .. math::
 
-   \text{I.} \quad EF^2 &= \frac{rr}{4\mathcal{A}\mathcal{A}} - \frac{4}{9}(pp - 2q) \\
-   \text{II.} \quad EG^2 &= \frac{rr}{4\mathcal{A}\mathcal{A}} - pp + 3q - \frac{4r}{p} \\
-   \text{III.} \quad EH^2 &= \frac{9rr}{16\mathcal{A}\mathcal{A}} - pp + 2q \\
-   \text{IV.} \quad FG^2 &= -\frac{1}{9}pp + \frac{5}{9}q - \frac{2r}{p} \\
-   \text{V.} \quad FH^2 &= \frac{rr}{16\mathcal{A}\mathcal{A}} - \frac{1}{9}(pp - 2q) \\
-   \text{VI.} \quad GH^2 &= \frac{rr}{16\mathcal{A}\mathcal{A}} - \frac{r}{p}
+   \begin{aligned}
+   \text{I.} \quad & EF^2 = \frac{rr}{4AA} - \frac{4}{9}(pp - 2q) \\
+   \text{II.} \quad & EG^2 = \frac{rr}{4AA} - pp + 3q - \frac{4r}{p} \\
+   \text{III.} \quad & EH^2 = \frac{9rr}{16AA} - pp + - 2q \quad [\text{*sic*; lege } + 2q] \\
+   \text{IV.} \quad & FG^2 = -\frac{1}{9}pp + \frac{5}{9}q - \frac{2r}{p} \\
+   \text{V.} \quad & FH^2 = \frac{rr}{16AA} - \frac{1}{9}(pp - 2q) \\
+   \text{VI.} \quad & GH^2 = \frac{rr}{16AA} - \frac{r}{p}
+   \end{aligned}
 
-vbi (`Tab. II. Fig. 5.`) euidens est, esse :math:`EH = \tfrac{3}{2}EF` et :math:`FH = \tfrac{1}{2}EF`, sicque punctum :math:`H` per puncta :math:`E, F` sponte determinatur, scilicet si tria puncta :math:`E, F, G` forment triangulum :math:`EFG` tum quartum punctum :math:`H` ita in recta :math:`EF` producta erit situm vt sit :math:`FH = \tfrac{1}{2}EF` ideoque :math:`EH = \tfrac{3}{2}EF`. Hinc vero deducitur
-
-.. math::
-
-   4GH^2 + 2EG^2 = 3EF^2 + 6FG^2,
-
-quod cum valoribus inuentis apprime congruit.
+[*in marg.:* Tab. II. Fig. 5.] vbi euidens est, esse :math:`EH = \frac{3}{2}EF` et :math:`FH = \frac{1}{2}EF`, sicque punctum :math:`H` per puncta :math:`E, F` sponte determinatur, scilicet si tria puncta :math:`E, F, G` forment triangulum :math:`EFG` tum quartum punctum :math:`H` ita in recta :math:`EF` producta erit situm vt sit :math:`FH = \frac{1}{2}EF` ideoque :math:`EH = \frac{3}{2}EF`. Hinc vero deducitur :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, quod cum valoribus inventis apprime congruit.

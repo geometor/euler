@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/" />
-  <meta name="description" content="Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz −…" />
+  <meta name="description" content="Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz − r = 0, and Euler’s integer…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="The Inverse Reconstruction Problem &amp; Side-Length Cubic (§§ 19–24) — An Easy Solution of Certain Very Difficult Geometric Problems • GEOMETOR" />
-  <meta property="og:description" content="Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz −…" />
+  <meta property="og:description" content="Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz − r = 0, and Euler’s integer…" />
   <meta property="og:url" content="https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/" />
   <meta property="og:image" content="https://geometor.github.io/euler/_static/social/solutio_facilis_1765.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Leonhard Euler — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="The Inverse Reconstruction Problem &amp; Side-Length Cubic (§§ 19–24) — An Easy Solution of Certain Very Difficult Geometric Problems • GEOMETOR" />
-  <meta name="twitter:description" content="Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz −…" />
+  <meta name="twitter:description" content="Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz − r = 0, and Euler’s integer…" />
   <meta name="twitter:image" content="https://geometor.github.io/euler/_static/social/solutio_facilis_1765.png" />
   <meta name="twitter:image:alt" content="Leonhard Euler — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 19">
+<body class="is-book-page book-theme-classical-serif" data-folio="0013">
   <header>
     <div class="logo">
       <a href="../../index.html" title="Home">
@@ -83,13 +83,13 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="solutio_facilis_1765/03-reconstruction-cubic/index" data-folio="§ 19" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="solutio_facilis_1765/03-reconstruction-cubic/index" data-folio="0013" data-canonical-id="§§ 19–24" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
             <a class="book-section-home-link" href="../index.html">Easy Solution</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <span class="book-crumb-current" aria-current="page">Euler (1765) §§ 19</span>
+            <span class="book-crumb-current" aria-current="page">§§ 19</span>
           </nav>
         </div>
         <div class="book-header-nav">
@@ -151,7 +151,81 @@
         <section class="level-2" id="statement-of-the-unified-inverse-problem">
         <span id="euler-en-s20"></span><h2>§ 20. Statement of the Unified Inverse Problem<a class="headerlink" href="#statement-of-the-unified-inverse-problem" title="Link to this heading">¶</a></h2>
         <p>Since therefore any three of these four points—provided one does not take the collinear triad <span class="math notranslate nohighlight">\(E, F\)</span>, and <span class="math notranslate nohighlight">\(H\)</span>—already contain the determination of the fourth, a single problem results, which runs as follows.</p>
-        <p><strong>Problem</strong> (<cite>Tab. II, Fig. 5</cite>). <em>Given in position these four points assignable in any triangle—1° the intersection of the perpendiculars drawn from the several angles upon the opposite sides</em> <span class="math notranslate nohighlight">\(E\)</span>, <em>2° the center of gravity</em> <span class="math notranslate nohighlight">\(F\)</span>, <em>3° the center of the inscribed circle</em> <span class="math notranslate nohighlight">\(G\)</span>, <em>and 4° the center of the circumscribed circle</em> <span class="math notranslate nohighlight">\(H\)</span>—<em>to construct the triangle.</em></p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" data-coord-space="pixel" data-graphic-id="0024.g5" data-folio="0024" data-graphic="g5" viewBox="0 0 485 377" width="485" height="377" role="img" aria-label="Tab. II. Fig. 5. — The Euler line E–F–H (EF = 2FH) with incenter G and segments EG, FG, GH" data-svg-scope="s-55ce642d">
+          <style>
+            svg[data-svg-scope="s-55ce642d"] { --geom-muted: #57534e; --geom-label: #1c1917; --geom-point-fill: #1c1917 }
+            svg[data-svg-scope="s-55ce642d"] .geom-polygon { fill: none; stroke: none; pointer-events: fill; transition: fill 0.15s ease }
+            svg[data-svg-scope="s-55ce642d"] .geom-segment { fill: none; stroke: var(--geom-fg, #1c1917); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s ease, stroke-width 0.15s ease }
+            svg[data-svg-scope="s-55ce642d"] .geom-segment.geom-primary { stroke-width: 1.85 }
+            svg[data-svg-scope="s-55ce642d"] .geom-segment.geom-sub { stroke: none; stroke-width: 6; pointer-events: stroke }
+            svg[data-svg-scope="s-55ce642d"] .geom-element { fill: none; stroke: var(--geom-muted, #57534e); stroke-width: 1.45; stroke-linecap: round; transition: stroke 0.15s ease, stroke-width 0.15s ease }
+            svg[data-svg-scope="s-55ce642d"] .geom-dashed { stroke-dasharray: 6 4 }
+            svg[data-svg-scope="s-55ce642d"] .geom-tick { fill: none; stroke: var(--geom-fg, #1c1917); stroke-width: 1.4; stroke-linecap: round }
+            svg[data-svg-scope="s-55ce642d"] .geom-overlay { fill: none; stroke: none; stroke-width: 3.2; stroke-linecap: round }
+            svg[data-svg-scope="s-55ce642d"] .geom-point { fill: var(--geom-point-fill, #1c1917); stroke: var(--geom-point-stroke, #fafaf9); stroke-width: 1.1; transition: fill 0.15s ease }
+            svg[data-svg-scope="s-55ce642d"] .geom-label { fill: var(--geom-label, #1c1917); font-family: "Cormorant Garamond", "EB Garamond", "STIX Two Text", Georgia, serif; font-size: 20px; font-weight: 500; user-select: none }
+            svg[data-svg-scope="s-55ce642d"] .geom-label.italic { font-style: italic }
+            svg[data-svg-scope="s-55ce642d"] .geom-active, svg[data-svg-scope="s-55ce642d"] .geom-highlight { stroke: var(--geom-accent, #d97706) !important; stroke-width: 2.8 !important }
+            svg[data-svg-scope="s-55ce642d"] .geom-point.geom-active, svg[data-svg-scope="s-55ce642d"] .geom-point.geom-highlight { fill: var(--geom-accent, #d97706) !important; stroke: var(--geom-point-stroke, #fafaf9) !important; stroke-width: 1.4 !important }
+            svg[data-svg-scope="s-55ce642d"] .geom-polygon.geom-active, svg[data-svg-scope="s-55ce642d"] .geom-polygon.geom-highlight { fill: rgba(217, 119, 6, 0.18) !important; stroke: none !important }
+            svg[data-svg-scope="s-55ce642d"] .geom-assert { stroke: var(--geom-assert, #15803d) !important; stroke-width: 2.8 !important }
+            svg[data-svg-scope="s-55ce642d"] .geom-coincide { stroke: var(--geom-coincide, #7c3aed) !important; stroke-width: 2.8 !important }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-55ce642d"] { --geom-muted: #a8a29e; --geom-label: #f5f5f4; --geom-point-fill: #f5f5f4 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-55ce642d"] .geom-polygon.geom-active, body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-55ce642d"] .geom-polygon.geom-highlight { fill: rgba(251, 191, 36, 0.2) !important }
+          </style>
+          <title>Tab. II. Fig. 5. — The Euler line E–F–H (EF = 2FH) with incenter G and segments EG, FG, GH</title>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="-2.2" y1="-5" x2="-2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="2.2" y1="-5" x2="2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="-3.5" y1="-5" x2="-3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <line x1="3.5" y1="-5" x2="3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </marker>
+          </defs>
+          <g class="layer-graphics" data-layer="graphics" id="graphics">
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; E F G &gt;" data-ref="&lt; E F G &gt;" data-aliases="&lt; F G E &gt; &lt; G E F &gt; &lt; G F E &gt; EFG" points="55.64,358.27 310.59,152.73 326.76,346.35"/>
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; F G H &gt;" data-ref="&lt; F G H &gt;" data-aliases="&lt; G H F &gt; &lt; H F G &gt; &lt; H G F &gt; FGH" points="310.59,152.73 326.76,346.35 438.06,49.96"/>
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; E G H &gt;" data-ref="&lt; E G H &gt;" data-aliases="&lt; G H E &gt; &lt; H E G &gt; &lt; H G E &gt; EGH" points="55.64,358.27 326.76,346.35 438.06,49.96"/>
+            <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ E F /" data-ref="/ E F /" data-aliases="/ F E / EF FE" d="M 55.64 358.27 L 183.11 255.50 L 310.59 152.73"/>
+            <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ F H /" data-ref="/ F H /" data-aliases="/ H F / FH HF" d="M 310.59 152.73 L 374.32 101.35 L 438.06 49.96"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ E G /" data-ref="/ E G /" data-aliases="/ G E / EG GE" d="M 55.64 358.27 L 191.20 352.31 L 326.76 346.35"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ F G /" data-ref="/ F G /" data-aliases="/ G F / FG GF" d="M 310.59 152.73 L 318.67 249.54 L 326.76 346.35"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ G H /" data-ref="/ G H /" data-aliases="/ H G / GH HG" d="M 326.76 346.35 L 382.41 198.16 L 438.06 49.96"/>
+            <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ E H /" data-ref="/ E H /" data-aliases="/ H E / EH HE" d="M 55.64 358.27 L 246.85 204.12 L 438.06 49.96"/>
+          </g>
+          <g class="layer-highlights" data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E F /" data-ref="/ E F /" data-aliases="/ F E / EF FE" d="M 55.64 358.27 L 183.11 255.50 L 310.59 152.73"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ F H /" data-ref="/ F H /" data-aliases="/ H F / FH HF" d="M 310.59 152.73 L 374.32 101.35 L 438.06 49.96"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E G /" data-ref="/ E G /" data-aliases="/ G E / EG GE" d="M 55.64 358.27 L 191.20 352.31 L 326.76 346.35"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ F G /" data-ref="/ F G /" data-aliases="/ G F / FG GF" d="M 310.59 152.73 L 318.67 249.54 L 326.76 346.35"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ G H /" data-ref="/ G H /" data-aliases="/ H G / GH HG" d="M 326.76 346.35 L 382.41 198.16 L 438.06 49.96"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E H /" data-ref="/ E H /" data-aliases="/ H E / EH HE" d="M 55.64 358.27 L 246.85 204.12 L 438.06 49.96"/>
+          </g>
+          <g class="layer-elements" data-layer="elements" id="elements">
+          </g>
+          <g class="layer-points" data-layer="points" id="points">
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="E" data-ref="E" cx="55.64" cy="358.27" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="F" data-ref="F" cx="310.59" cy="152.73" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="G" data-ref="G" cx="326.76" cy="346.35" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="H" data-ref="H" cx="438.06" cy="49.96" r="3.0"/>
+          </g>
+          <g class="layer-labels" data-layer="labels" id="labels">
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="E" data-ref="E" x="43.64" y="364.27" text-anchor="end">E</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="F" data-ref="F" x="296.59" y="142.73" text-anchor="end">F</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="G" data-ref="G" x="338.76" y="352.35" text-anchor="start">G</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="H" data-ref="H" x="442.06" y="37.96" text-anchor="middle">H</text>
+          </g>
+        </svg>
+        <figcaption><strong>Tab. II, Fig. 5 (§ 20):</strong> Given the positions of <span class="geom-ref" data-ref="0024.g5:E" title="E">E</span>, <span class="geom-ref" data-ref="0024.g5:F" title="F">F</span>, <span class="geom-ref" data-ref="0024.g5:G" title="G">G</span>, <span class="geom-ref" data-ref="0024.g5:H" title="H">H</span> linked by segments <span class="geom-ref" data-ref="0024.g5:/ G H /" title="/ G H /">GH</span> <span class="math notranslate nohighlight">\(= f\)</span>, <span class="geom-ref" data-ref="0024.g5:/ F H /" title="/ F H /">FH</span> <span class="math notranslate nohighlight">\(= g\)</span>, <span class="geom-ref" data-ref="0024.g5:/ F G /" title="/ F G /">FG</span> <span class="math notranslate nohighlight">\(= h\)</span>, to reconstruct the triangle.</figcaption>
+        </figure>
+        <p><strong>Problem</strong> (<cite>Tab. II, Fig. 5</cite>). <em>Given in position these four points assignable in any triangle—1° the intersection of the perpendiculars drawn from the several angles upon the opposite sides</em> <span class="geom-ref" data-ref="0024.g5:E" title="E">E</span>, <em>2° the center of gravity</em> <span class="geom-ref" data-ref="0024.g5:F" title="F">F</span>, <em>3° the center of the inscribed circle</em> <span class="geom-ref" data-ref="0024.g5:G" title="G">G</span>, <em>and 4° the center of the circumscribed circle</em> <span class="geom-ref" data-ref="0024.g5:H" title="H">H</span>—<em>to construct the triangle.</em></p>
         <p>Which problem we shall be able to resolve concisely enough from the properties of these points elicited thus far.</p>
         </section>
         <section class="level-2" id="rational-resolution-for-r-q-and-p">
@@ -188,6 +262,80 @@
         <p><strong>Example.</strong> Taking the sides of the triangle <span class="math notranslate nohighlight">\(a = 5\)</span>, <span class="math notranslate nohighlight">\(b = 6\)</span>, and <span class="math notranslate nohighlight">\(c = 7\)</span>, so that the area is <span class="math notranslate nohighlight">\(\mathcal{A} = 6\sqrt{6}\)</span>, therefrom are collected the squared distances of the four points:</p>
         <div class="math notranslate nohighlight">
         \[EF^2 = \frac{155}{72}; \quad EG^2 = \frac{11}{8}; \quad EH^2 = \frac{155}{32}; \quad FG^2 = \frac{1}{9}; \quad FH^2 = \frac{155}{288}; \quad GH^2 = \frac{35}{32},\]</div>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" data-coord-space="pixel" data-graphic-id="0024.g6" data-folio="0024" data-graphic="g6" viewBox="0 0 760 197" width="760" height="197" role="img" aria-label="Tab. II. Fig. 6. — Obtuse flat Euler triangle E–F–H with incenter G for the (5, 6, 7) benchmark" data-svg-scope="s-65d39d16">
+          <style>
+            svg[data-svg-scope="s-65d39d16"] { --geom-muted: #57534e; --geom-label: #1c1917; --geom-point-fill: #1c1917 }
+            svg[data-svg-scope="s-65d39d16"] .geom-polygon { fill: none; stroke: none; pointer-events: fill; transition: fill 0.15s ease }
+            svg[data-svg-scope="s-65d39d16"] .geom-segment { fill: none; stroke: var(--geom-fg, #1c1917); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s ease, stroke-width 0.15s ease }
+            svg[data-svg-scope="s-65d39d16"] .geom-segment.geom-primary { stroke-width: 1.85 }
+            svg[data-svg-scope="s-65d39d16"] .geom-segment.geom-sub { stroke: none; stroke-width: 6; pointer-events: stroke }
+            svg[data-svg-scope="s-65d39d16"] .geom-element { fill: none; stroke: var(--geom-muted, #57534e); stroke-width: 1.45; stroke-linecap: round; transition: stroke 0.15s ease, stroke-width 0.15s ease }
+            svg[data-svg-scope="s-65d39d16"] .geom-dashed { stroke-dasharray: 6 4 }
+            svg[data-svg-scope="s-65d39d16"] .geom-tick { fill: none; stroke: var(--geom-fg, #1c1917); stroke-width: 1.4; stroke-linecap: round }
+            svg[data-svg-scope="s-65d39d16"] .geom-overlay { fill: none; stroke: none; stroke-width: 3.2; stroke-linecap: round }
+            svg[data-svg-scope="s-65d39d16"] .geom-point { fill: var(--geom-point-fill, #1c1917); stroke: var(--geom-point-stroke, #fafaf9); stroke-width: 1.1; transition: fill 0.15s ease }
+            svg[data-svg-scope="s-65d39d16"] .geom-label { fill: var(--geom-label, #1c1917); font-family: "Cormorant Garamond", "EB Garamond", "STIX Two Text", Georgia, serif; font-size: 20px; font-weight: 500; user-select: none }
+            svg[data-svg-scope="s-65d39d16"] .geom-label.italic { font-style: italic }
+            svg[data-svg-scope="s-65d39d16"] .geom-active, svg[data-svg-scope="s-65d39d16"] .geom-highlight { stroke: var(--geom-accent, #d97706) !important; stroke-width: 2.8 !important }
+            svg[data-svg-scope="s-65d39d16"] .geom-point.geom-active, svg[data-svg-scope="s-65d39d16"] .geom-point.geom-highlight { fill: var(--geom-accent, #d97706) !important; stroke: var(--geom-point-stroke, #fafaf9) !important; stroke-width: 1.4 !important }
+            svg[data-svg-scope="s-65d39d16"] .geom-polygon.geom-active, svg[data-svg-scope="s-65d39d16"] .geom-polygon.geom-highlight { fill: rgba(217, 119, 6, 0.18) !important; stroke: none !important }
+            svg[data-svg-scope="s-65d39d16"] .geom-assert { stroke: var(--geom-assert, #15803d) !important; stroke-width: 2.8 !important }
+            svg[data-svg-scope="s-65d39d16"] .geom-coincide { stroke: var(--geom-coincide, #7c3aed) !important; stroke-width: 2.8 !important }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-65d39d16"] { --geom-muted: #a8a29e; --geom-label: #f5f5f4; --geom-point-fill: #f5f5f4 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-65d39d16"] .geom-polygon.geom-active, body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-65d39d16"] .geom-polygon.geom-highlight { fill: rgba(251, 191, 36, 0.2) !important }
+          </style>
+          <title>Tab. II. Fig. 6. — Obtuse flat Euler triangle E–F–H with incenter G for the (5, 6, 7) benchmark</title>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="-2.2" y1="-5" x2="-2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="2.2" y1="-5" x2="2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+              <line x1="-3.5" y1="-5" x2="-3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <line x1="3.5" y1="-5" x2="3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </marker>
+          </defs>
+          <g class="layer-graphics" data-layer="graphics" id="graphics">
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; E F G &gt;" data-ref="&lt; E F G &gt;" data-aliases="&lt; F G E &gt; &lt; G E F &gt; &lt; G F E &gt; EFG" points="41.50,103.63 486.17,99.68 377.89,151.99"/>
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; F G H &gt;" data-ref="&lt; F G H &gt;" data-aliases="&lt; G H F &gt; &lt; H F G &gt; &lt; H G F &gt; FGH" points="486.17,99.68 377.89,151.99 708.50,97.71"/>
+            <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; E G H &gt;" data-ref="&lt; E G H &gt;" data-aliases="&lt; G H E &gt; &lt; H E G &gt; &lt; H G E &gt; EGH" points="41.50,103.63 377.89,151.99 708.50,97.71"/>
+            <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ E F /" data-ref="/ E F /" data-aliases="/ F E / EF FE" d="M 41.50 103.63 L 263.83 101.65 L 486.17 99.68"/>
+            <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ F H /" data-ref="/ F H /" data-aliases="/ H F / FH HF" d="M 486.17 99.68 L 597.33 98.70 L 708.50 97.71"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ E G /" data-ref="/ E G /" data-aliases="/ G E / EG GE" d="M 41.50 103.63 L 209.70 127.81 L 377.89 151.99"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ F G /" data-ref="/ F G /" data-aliases="/ G F / FG GF" d="M 486.17 99.68 L 432.03 125.83 L 377.89 151.99"/>
+            <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ G H /" data-ref="/ G H /" data-aliases="/ H G / GH HG" d="M 377.89 151.99 L 543.20 124.85 L 708.50 97.71"/>
+            <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ E H /" data-ref="/ E H /" data-aliases="/ H E / EH HE" d="M 41.50 103.63 L 375.00 100.67 L 708.50 97.71"/>
+          </g>
+          <g class="layer-highlights" data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E F /" data-ref="/ E F /" data-aliases="/ F E / EF FE" d="M 41.50 103.63 L 263.83 101.65 L 486.17 99.68"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ F H /" data-ref="/ F H /" data-aliases="/ H F / FH HF" d="M 486.17 99.68 L 597.33 98.70 L 708.50 97.71"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E G /" data-ref="/ E G /" data-aliases="/ G E / EG GE" d="M 41.50 103.63 L 209.70 127.81 L 377.89 151.99"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ F G /" data-ref="/ F G /" data-aliases="/ G F / FG GF" d="M 486.17 99.68 L 432.03 125.83 L 377.89 151.99"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ G H /" data-ref="/ G H /" data-aliases="/ H G / GH HG" d="M 377.89 151.99 L 543.20 124.85 L 708.50 97.71"/>
+            <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ E H /" data-ref="/ E H /" data-aliases="/ H E / EH HE" d="M 41.50 103.63 L 375.00 100.67 L 708.50 97.71"/>
+          </g>
+          <g class="layer-elements" data-layer="elements" id="elements">
+          </g>
+          <g class="layer-points" data-layer="points" id="points">
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="E" data-ref="E" cx="41.50" cy="103.63" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="F" data-ref="F" cx="486.17" cy="99.68" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="G" data-ref="G" cx="377.89" cy="151.99" r="3.0"/>
+            <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="H" data-ref="H" cx="708.50" cy="97.71" r="3.0"/>
+          </g>
+          <g class="layer-labels" data-layer="labels" id="labels">
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="E" data-ref="E" x="29.50" y="108.63" text-anchor="end">E</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="F" data-ref="F" x="494.17" y="89.68" text-anchor="middle">F</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="G" data-ref="G" x="377.89" y="173.99" text-anchor="middle">G</text>
+            <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="H" data-ref="H" x="720.50" y="102.71" text-anchor="start">H</text>
+          </g>
+        </svg>
+        <figcaption><strong>Tab. II, Fig. 6 (§ 23):</strong> Configuration of <span class="geom-ref" data-ref="0024.g6:E" title="E">E</span>, <span class="geom-ref" data-ref="0024.g6:F" title="F">F</span>, <span class="geom-ref" data-ref="0024.g6:G" title="G">G</span>, <span class="geom-ref" data-ref="0024.g6:H" title="H">H</span> for Euler’s integer benchmark triangle <span class="math notranslate nohighlight">\((a, b, c) = (5, 6, 7)\)</span>.</figcaption>
+        </figure>
         <p>whence the position of these points comes forth such as is represented in <cite>Tab. II, Fig. 6</cite>. Since therefore we have:</p>
         <div class="math notranslate nohighlight">
         \[f^2 = \frac{35}{32}, \qquad g^2 = \frac{155}{288}, \qquad \text{and} \qquad h^2 = \frac{1}{9},\]</div>
@@ -229,10 +377,10 @@
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
             <span class="book-footer-folios-label">Folios</span>
-            <a class="book-footer-folio-link" href="https://archive.org/details/novicommentariac11impe/page/n173/mode/1up" target="_blank" rel="noopener" title="View Folio § 19" data-folio="§ 19">§ 19</a>
-            <a class="book-footer-folio-link" href="https://archive.org/details/novicommentariac11impe/page/n174/mode/1up" target="_blank" rel="noopener" title="View Folio § 19 (cont.)" data-folio="§ 19 (cont.)">§ 19 (cont.)</a>
-            <a class="book-footer-folio-link" href="https://archive.org/details/novicommentariac11impe/page/n175/mode/1up" target="_blank" rel="noopener" title="View Folio § 21 (cont.)" data-folio="§ 21 (cont.)">§ 21 (cont.)</a>
-            <a class="book-footer-folio-link" href="https://archive.org/details/novicommentariac11impe/page/n176/mode/1up" target="_blank" rel="noopener" title="View Folio § 23 (cont.)" data-folio="§ 23 (cont.)">§ 23 (cont.)</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/euler/main/resources/solutio_facilis_1765/folios/0013.png" target="_blank" rel="noopener" title="View Folio 0013 PNG" data-folio="0013">0013</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/euler/main/resources/solutio_facilis_1765/folios/0014.png" target="_blank" rel="noopener" title="View Folio 0014 PNG" data-folio="0014">0014</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/euler/main/resources/solutio_facilis_1765/folios/0015.png" target="_blank" rel="noopener" title="View Folio 0015 PNG" data-folio="0015">0015</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/euler/main/resources/solutio_facilis_1765/folios/0016.png" target="_blank" rel="noopener" title="View Folio 0016 PNG" data-folio="0016">0016</a>
           </nav>
         </div>
       </footer>
@@ -339,7 +487,7 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=92734c54"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../_static/js/collection_controls.js?v=aec22690"></script>

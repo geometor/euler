@@ -1,0 +1,54 @@
+src.geometor.euler.assemble
+===========================
+
+.. py:module:: src.geometor.euler.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Euler's *Solutio facilis* (E325, 1765/1767).
+
+   Assembles 100% of ``docsrc/solutio_facilis_1765/`` directly from ``resources/solutio_facilis_1765/``
+   on every ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container (``index.rst``) from ``structure_map.json["collections"]``
+   - Authentic 1767 Latin title page (``title-la.rst``) with inverted vignette (``0001.g1.png``)
+   - Treatise analytical summary (``summary.rst``)
+   - All 5 units (``01-four-centers``, ``02-six-distances-euler-line``, ``03-reconstruction-cubic``,
+     ``04-collinear-isosceles-casus``, and ``tabula_ii``) across 4 synchronized tracks: ``index.rst``
+     (GEOMETOR semantic English with ``:g:`` & ``euclid:`` InterSphinx wiring), ``la.rst``
+     (de-paginated 1767 Latin compiled straight from ``folios/0002.rst``–``0024.rst`` with
+     ``.. unit-break::`` splitting and cross-folio hyphenation healing), ``summary.rst``, and
+     ``notes.rst`` (with deterministic GitHub folio provenance tables).
+   - All 9 calibrated ``Tab. II`` ``.euclid-graphic`` vector SVGs (``0024.g1.svg``–``0024.g9.svg``)
+     and 3 inverted archival raster plates (``0001.g1.png``, ``0002.g1.png``, ``0024.g0.png``).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.euler.assemble.EDITION_SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.euler.assemble.assemble_edition
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'solutio_facilis_1765'
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Assemble ``docsrc/solutio_facilis_1765/`` from ``resources/solutio_facilis_1765/``.
+
+

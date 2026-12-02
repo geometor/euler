@@ -1,19 +1,23 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
-:title: An Easy Solution of Certain Very Difficult Geometric Problems
 :nav_title: Easy Solution
 :breadcrumb_title: Easy Solution
-:layout: book
+:title: An Easy Solution of Certain Very Difficult Geometric Problems
 :book_title: An Easy Solution of Certain Very Difficult Geometric Problems
-:book_subtitle: Solutio facilis problematum quorumdam geometricorum difficillimorum (1765)
+:book_subtitle: Solutio facilis problematum quorumdam geometricorum difficillimorum (1765 / 1767)
 :author: Leonhard Euler
+:publisher: Typis Academiae Scientiarum Imperialis Petropolitanae
+:location: Petropoli
 :year: 1765
 :tracks: English: index | Latin: title-la | Summary: summary
-:excerpt: Euler's 1765 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical triangle centers, and solving the inverse reconstruction problem via symmetric polynomials.
-:kicker: St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 4 Parts · 4 Synchronized Tracks
-:description: An Easy Solution of Certain Very Difficult Geometric Problems (Solutio facilis problematum quorumdam geometricorum difficillimorum) — Euler's complete 34-section St. Petersburg Academy memoir discovering the Euler line and solving the inverse triangle-center problem.
-:card_image: _static/constructions/euler_1765_centers.svg
+:folios: 0001, 0002
+:kicker: St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 24 Folios · 9 Original Tab. II Vector Figures
+:description: Leonhard Euler's complete 34-section 1765/1767 memoir discovering the Euler line, deriving all six squared inter-center distances, and solving the inverse triangle reconstruction problem.
+:excerpt: Euler's 1765/1767 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical centers, and solving the inverse reconstruction problem via symmetric polynomials.
+:card_image: solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg
+:media_style: vector
 
 .. _solutio_facilis_1765-index:
 .. _euler-1765-index:
@@ -21,14 +25,14 @@
 An Easy Solution of Certain Very Difficult Geometric Problems
 =============================================================
 
-.. rubric:: *Solutio facilis problematum quorumdam geometricorum difficillimorum* — :person:`Leonhard Euler <euler>` (1765, Eneström **E325**)
+.. rubric:: *Solutio facilis problematum quorumdam geometricorum difficillimorum* — :person:`Leonhard Euler <euler>` (1765 / 1767, Eneström **E325**)
 
 .. container:: title-page
 
    | **Author:** :person:`Leonhard Euler <euler>`
-   | **First Edition (Latin, 1767):** *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV, Petropoli: Typis Academiae Scientiarum, MDCCLXVII, pp. 103–123, Tab. II Fig. 1–9 (*Opera Omnia*, Ser. I, Vol. 26, pp. 139–157).
-   | **English Translation:** Original folio-verified translation curated for the GEOMETOR Digital Scriptorium.
-   | **Synchronized 4-Track Codex:** *English · Latin · Summary · Notes*, paired with exact symbolic verification in :mod:`geometor.euler`.
+   | **First Edition (Latin, 1767):** *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV, Petropoli: Typis Academiae Scientiarum, MDCCLXVII, pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (*Opera Omnia*, Ser. I, Vol. 26, pp. 139–157).
+   | **Archival Witness:** 24 high-resolution scans (`0001`–`0024`) from Internet Archive ``novicommentariac11impe``, with all 9 original copperplate diagrams calibrated as interactive ``.euclid-graphic`` vector figures.
+   | **Synchronized 4-Track Codex:** *English · Latin (1767) · Summary · Notes*, paired with exact symbolic verification in :mod:`geometor.euler`.
 
 .. epigraph::
 
@@ -36,17 +40,12 @@ An Easy Solution of Certain Very Difficult Geometric Problems
 
    “Moreover, once all difficulties have been happily overcome, certain remarkable properties among those four points reveal themselves, the knowledge of which must be judged of no small importance in Geometry.”
 
-   — :person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104)
+   — :person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104, folio ``0003``)
 
 ----
 
-.. picture:: /_static/constructions/euler_1765_centers.svg
-   :alt: Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle
-
-.. _table-of-contents:
-
-Chapters
---------
+Parts & Original Copperplate
+----------------------------
 
 .. collection::
    :sort: order
@@ -54,6 +53,7 @@ Chapters
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Title Pages
+   :caption: Title & Summary
 
    title-la
+   summary

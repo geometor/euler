@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0024.g3" data-folio="0024" data-graphic="g3" viewBox="0 0 675 553" width="675" height="553" role="img" aria-label="Tab. II. Fig. 3. — Triangle ABC with angle bisectors Aα, Bβ, Cγ meeting at incenter G and perpendicular GR">
+  <title>Tab. II. Fig. 3. — Triangle ABC with angle bisectors Aα, Bβ, Cγ meeting at incenter G and perpendicular GR</title>
+  <style>
+    .geometor-svg {
+      --geom-fg: #1c1917;
+      --geom-bg: transparent;
+      --geom-muted: #57534e;
+      --geom-accent: #d97706;
+      --geom-assert: #15803d;
+      --geom-coincide: #7c3aed;
+      --geom-label: #1c1917;
+      --geom-point-fill: #1c1917;
+      --geom-point-stroke: #fafaf9;
+    }
+    .geom-polygon {
+      fill: none;
+      stroke: none;
+      pointer-events: fill;
+      transition: fill 0.15s ease;
+    }
+    .geom-segment {
+      fill: none;
+      stroke: var(--geom-fg, #1c1917);
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: stroke 0.15s ease, stroke-width 0.15s ease;
+    }
+    .geom-segment.geom-primary {
+      stroke-width: 1.85;
+    }
+    .geom-segment.geom-sub {
+      stroke: none;
+      stroke-width: 6;
+      pointer-events: stroke;
+    }
+    .geom-element {
+      fill: none;
+      stroke: var(--geom-muted, #57534e);
+      stroke-width: 1.45;
+      stroke-linecap: round;
+      transition: stroke 0.15s ease, stroke-width 0.15s ease;
+    }
+    .geom-dashed {
+      stroke-dasharray: 6 4;
+    }
+    .geom-tick {
+      fill: none;
+      stroke: var(--geom-fg, #1c1917);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+    }
+    .geom-overlay {
+      fill: none;
+      stroke: none;
+      stroke-width: 3.2;
+      stroke-linecap: round;
+    }
+    .geom-point {
+      fill: var(--geom-point-fill, #1c1917);
+      stroke: var(--geom-point-stroke, #fafaf9);
+      stroke-width: 1.1;
+      transition: fill 0.15s ease;
+    }
+    .geom-label {
+      fill: var(--geom-label, #1c1917);
+      font-family: "Cormorant Garamond", "EB Garamond", "STIX Two Text", Georgia, serif;
+      font-size: 20px;
+      font-weight: 500;
+      user-select: none;
+    }
+    .geom-label.italic {
+      font-style: italic;
+    }
+    .geom-active, .geom-highlight {
+      stroke: var(--geom-accent, #d97706) !important;
+      stroke-width: 2.8 !important;
+    }
+    .geom-point.geom-active, .geom-point.geom-highlight {
+      fill: var(--geom-accent, #d97706) !important;
+      stroke: var(--geom-point-stroke, #fafaf9) !important;
+      stroke-width: 1.4 !important;
+    }
+    .geom-polygon.geom-active, .geom-polygon.geom-highlight {
+      fill: rgba(217, 119, 6, 0.18) !important;
+      stroke: none !important;
+    }
+    .geom-assert {
+      stroke: var(--geom-assert, #15803d) !important;
+      stroke-width: 2.8 !important;
+    }
+    .geom-coincide {
+      stroke: var(--geom-coincide, #7c3aed) !important;
+      stroke-width: 2.8 !important;
+    }
+    @media (prefers-color-scheme: dark) {
+      .geometor-svg {
+        --geom-fg: #f5f5f4;
+        --geom-bg: transparent;
+        --geom-muted: #a8a29e;
+        --geom-accent: #fbbf24;
+        --geom-assert: #4ade80;
+        --geom-coincide: #c084fc;
+        --geom-label: #f5f5f4;
+        --geom-point-fill: #f5f5f4;
+        --geom-point-stroke: #18181b;
+      }
+      .geom-polygon.geom-active, .geom-polygon.geom-highlight {
+        fill: rgba(251, 191, 36, 0.2) !important;
+      }
+    }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-2.2" y1="-5" x2="-2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="2.2" y1="-5" x2="2.2" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <line x1="-3.5" y1="-5" x2="-3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="0" y1="-5" x2="0" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="3.5" y1="-5" x2="3.5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g class="layer-graphics" data-layer="graphics" id="graphics">
+    <polygon class="geom-polygon" fill="none" stroke="none" data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-aliases="&lt; B C A &gt; &lt; C A B &gt; &lt; C B A &gt; ABC" points="55.08,519.77 629.51,511.65 448.32,33.03"/>
+    <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ A B /" data-ref="/ A B /" data-aliases="/ B A / AB BA" d="M 55.08 519.77 L 342.29 515.71 L 629.51 511.65"/>
+    <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ B C /" data-ref="/ B C /" data-aliases="/ C B / BC CB" d="M 629.51 511.65 L 538.92 272.34 L 448.32 33.03"/>
+    <path class="geom-segment geom-primary" fill="none" stroke="#1c1917" stroke-width="1.85" stroke-linecap="round" data-id="/ A C /" data-ref="/ A C /" data-aliases="/ C A / AC CA" d="M 55.08 519.77 L 251.70 276.40 L 448.32 33.03"/>
+    <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ A alpha /" data-ref="/ A alpha /" data-aliases="/ alpha A / Aalpha alphaA / A α / / α A / Aα" d="M 55.08 519.77 L 300.56 405.47 L 546.05 291.18"/>
+    <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ B beta /" data-ref="/ B beta /" data-aliases="/ beta B / Bbeta betaB / B β / / β B / Bβ" d="M 629.51 511.65 L 445.71 387.70 L 261.91 263.76"/>
+    <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ C gamma /" data-ref="/ C gamma /" data-aliases="/ gamma C / Cgamma gammaC / C γ / / γ C / Cγ" d="M 448.32 33.03 L 414.00 274.11 L 379.67 515.18"/>
+    <path class="geom-segment" fill="none" stroke="#1c1917" stroke-width="1.65" stroke-linecap="round" data-id="/ G R /" data-ref="/ G R /" data-aliases="/ R G / GR RG" d="M 402.02 358.24 L 406.35 436.49 L 410.69 514.74"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ A R /" data-ref="/ A R /" data-aliases="/ R A / AR RA" d="M 55.08 519.77 L 232.88 517.26 L 410.69 514.74"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ B R /" data-ref="/ B R /" data-aliases="/ R B / BR RB" d="M 629.51 511.65 L 520.10 513.20 L 410.69 514.74"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ A gamma /" data-ref="/ A gamma /" data-aliases="/ gamma A / Agamma gammaA / A γ /" d="M 55.08 519.77 L 217.37 517.48 L 379.67 515.18"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ B gamma /" data-ref="/ B gamma /" data-aliases="/ gamma B / Bgamma gammaB / B γ /" d="M 629.51 511.65 L 504.59 513.42 L 379.67 515.18"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ A G /" data-ref="/ A G /" data-aliases="/ G A / AG GA" d="M 55.08 519.77 L 228.55 439.00 L 402.02 358.24"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ B G /" data-ref="/ B G /" data-aliases="/ G B / BG GB" d="M 629.51 511.65 L 515.77 434.94 L 402.02 358.24"/>
+    <path class="geom-segment geom-sub" fill="none" stroke="none" stroke-width="6" data-id="/ C G /" data-ref="/ C G /" data-aliases="/ G C / CG GC" d="M 448.32 33.03 L 425.17 195.63 L 402.02 358.24"/>
+  </g>
+  <g class="layer-highlights" data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A B /" data-ref="/ A B /" data-aliases="/ B A / AB BA" d="M 55.08 519.77 L 342.29 515.71 L 629.51 511.65"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ B C /" data-ref="/ B C /" data-aliases="/ C B / BC CB" d="M 629.51 511.65 L 538.92 272.34 L 448.32 33.03"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A C /" data-ref="/ A C /" data-aliases="/ C A / AC CA" d="M 55.08 519.77 L 251.70 276.40 L 448.32 33.03"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A alpha /" data-ref="/ A alpha /" data-aliases="/ alpha A / Aalpha alphaA / A α / / α A / Aα" d="M 55.08 519.77 L 300.56 405.47 L 546.05 291.18"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ B beta /" data-ref="/ B beta /" data-aliases="/ beta B / Bbeta betaB / B β / / β B / Bβ" d="M 629.51 511.65 L 445.71 387.70 L 261.91 263.76"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ C gamma /" data-ref="/ C gamma /" data-aliases="/ gamma C / Cgamma gammaC / C γ / / γ C / Cγ" d="M 448.32 33.03 L 414.00 274.11 L 379.67 515.18"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ G R /" data-ref="/ G R /" data-aliases="/ R G / GR RG" d="M 402.02 358.24 L 406.35 436.49 L 410.69 514.74"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A R /" data-ref="/ A R /" data-aliases="/ R A / AR RA" d="M 55.08 519.77 L 232.88 517.26 L 410.69 514.74"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ B R /" data-ref="/ B R /" data-aliases="/ R B / BR RB" d="M 629.51 511.65 L 520.10 513.20 L 410.69 514.74"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A gamma /" data-ref="/ A gamma /" data-aliases="/ gamma A / Agamma gammaA / A γ /" d="M 55.08 519.77 L 217.37 517.48 L 379.67 515.18"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ B gamma /" data-ref="/ B gamma /" data-aliases="/ gamma B / Bgamma gammaB / B γ /" d="M 629.51 511.65 L 504.59 513.42 L 379.67 515.18"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ A G /" data-ref="/ A G /" data-aliases="/ G A / AG GA" d="M 55.08 519.77 L 228.55 439.00 L 402.02 358.24"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ B G /" data-ref="/ B G /" data-aliases="/ G B / BG GB" d="M 629.51 511.65 L 515.77 434.94 L 402.02 358.24"/>
+    <path class="geom-overlay" fill="none" stroke="none" stroke-width="3.2" data-id="/ C G /" data-ref="/ C G /" data-aliases="/ G C / CG GC" d="M 448.32 33.03 L 425.17 195.63 L 402.02 358.24"/>
+  </g>
+  <g class="layer-elements" data-layer="elements" id="elements">
+  </g>
+  <g class="layer-points" data-layer="points" id="points">
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="A" data-ref="A" cx="55.08" cy="519.77" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="B" data-ref="B" cx="629.51" cy="511.65" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="C" data-ref="C" cx="448.32" cy="33.03" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="alpha" data-ref="alpha" data-aliases="α" cx="546.05" cy="291.18" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="beta" data-ref="beta" data-aliases="β" cx="261.91" cy="263.76" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="gamma" data-ref="gamma" data-aliases="γ" cx="379.67" cy="515.18" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="G" data-ref="G" cx="402.02" cy="358.24" r="2.6"/>
+    <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="R" data-ref="R" cx="410.69" cy="514.74" r="2.6"/>
+  </g>
+  <g class="layer-labels" data-layer="labels" id="labels">
+    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="A" data-ref="A" x="45.08" y="525.77" text-anchor="end">A</text>
+    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="B" data-ref="B" x="639.51" y="517.65" text-anchor="start">B</text>
+    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="C" data-ref="C" x="448.32" y="23.03" text-anchor="middle">C</text>
+    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="alpha" data-ref="alpha" data-aliases="α" x="558.05" y="289.18" text-anchor="start">α</text>
+    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="beta" data-ref="beta" data-aliases="β" x="249.91" y="257.76" text-anchor="end">β</text>
+    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="gamma" data-ref="gamma" data-aliases="γ" x="373.67" y="537.18" text-anchor="end">γ</text>
+    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="G" data-ref="G" x="413.02" y="344.24" text-anchor="start">G</text>
+    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="R" data-ref="R" x="414.69" y="536.74" text-anchor="start">R</text>
+  </g>
+</svg>

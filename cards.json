@@ -18,7 +18,7 @@
       "title": "About",
       "url": "https://geometor.github.io/euler/about/",
       "kicker": "GEOMETOR • euler",
-      "description": "the Swiss mathematician whose 1765 memoir discovered the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle",
+      "description": "Primary Digital Scriptorium codex for Leonhard Euler’s Solutio facilis problematum quorumdam geometricorum difficillimorum (Eneström E325, 1765/1767), assembled deterministically from 24 high-resolution scans of the St. Petersburg Academy…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "About"
@@ -207,7 +207,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/euler/changelog.html",
       "kicker": "GEOMETOR • euler",
-      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
+      "description": "Archival 1767 Primary-Source Folio Edition & Tabula II Vector Calibration: Ingested all 24 canonical high-resolution scans (0001–0024) from the St. Petersburg Academy editio princeps (Novi Commentarii Tom. XI pro Anno MDCCLXV, Petropoli…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
@@ -517,6 +517,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "src.geometor.euler.app"
+    },
+    "modules/api/src/geometor/euler/assemble/index": {
+      "id": "modules/api/src/geometor/euler/assemble/index",
+      "docname": "modules/api/src/geometor/euler/assemble/index",
+      "type": "article",
+      "title": "src.geometor.euler.assemble",
+      "url": "https://geometor.github.io/euler/modules/api/src/geometor/euler/assemble/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Deterministic source-first Book Codex assembler for Euler’s Solutio facilis (E325, 1765/1767).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "src.geometor.euler.assemble"
     },
     "modules/api/src/geometor/euler/euler/index": {
       "id": "modules/api/src/geometor/euler/euler/index",
@@ -980,13 +992,15 @@
       "id": "solutio_facilis_1765/01-four-centers/index",
       "docname": "solutio_facilis_1765/01-four-centers/index",
       "type": "section",
-      "title": "Euler (1765) §§ 1–9 — The Four Classical Centers & Orthogonal Coordinates",
+      "title": "The Four Classical Triangle Centers & Orthogonal Coordinates (§§ 1–9)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/",
       "kicker": "GEOMETOR • euler",
-      "description": "Enumeration of the four classical triangle concurrency centers — orthocenter E, centroid F, incenter G, and circumcenter H — formulation of the inverse determination problem, and derivation of their rational orthogonal coordinates on base…",
+      "description": "Enumeration of the four classical triangle concurrency centers — orthocenter E, centroid F, incenter G, and circumcenter H — formulation of the inverse problem, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig.…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 1–9 — The Four Classical Centers & Orthogonal Coordinates",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
+      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1010,13 +1024,14 @@
       "id": "solutio_facilis_1765/01-four-centers/la",
       "docname": "solutio_facilis_1765/01-four-centers/la",
       "type": "la",
-      "title": "Euler (1765) §§ 1–9 — Latina (1767)",
+      "title": "Pars I: Quatuor Puncta Notabilia et Coordinatae Orthogonales (§§ 1–9)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/la.html",
       "kicker": "GEOMETOR • euler",
-      "description": "§ 1. Enumeratio quatuor punctorum trianguli",
+      "description": "In omni triangulo quatuor potissimum dantur puncta, quae in Geometria considerari solent.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 1–9 — Latina (1767)",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0002.g1_300w_e8ca2b9e.webp",
+      "image_alt": "Decorative typographic floral headpiece ornament on p. 103",
       "facets": {
         "languages": [
           "English",
@@ -1024,29 +1039,21 @@
         ]
       },
       "labels": [
-        "euler-01-la",
-        "euler-la-s1",
-        "euler-la-s2",
-        "euler-la-s3",
-        "euler-la-s4",
-        "euler-la-s5",
-        "euler-la-s6",
-        "euler-la-s7",
-        "euler-la-s8",
-        "euler-la-s9"
+        "euler-01-la"
       ]
     },
     "solutio_facilis_1765/01-four-centers/notes": {
       "id": "solutio_facilis_1765/01-four-centers/notes",
       "docname": "solutio_facilis_1765/01-four-centers/notes",
       "type": "notes",
-      "title": "Euler (1765) §§ 1–9 — Critical & Symbolic Notes",
+      "title": "Critical & Symbolic Notes — §§ 1–9: The Four Classical Centers",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/notes.html",
       "kicker": "GEOMETOR • euler",
       "description": "In § 1 (p. 103), Euler takes for granted the concurrency of all four cevian and perpendicular families. Historically:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 1–9 — Critical & Symbolic Notes",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
+      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
       "facets": {
         "languages": [
           "English",
@@ -1061,13 +1068,14 @@
       "id": "solutio_facilis_1765/01-four-centers/summary",
       "docname": "solutio_facilis_1765/01-four-centers/summary",
       "type": "summary",
-      "title": "Euler (1765) §§ 1–9 — Summary",
+      "title": "Summary — §§ 1–9: The Four Classical Centers",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/summary.html",
       "kicker": "GEOMETOR • euler",
       "description": "Problem Statement (§§ 1–3): Euler isolates the four classical concurrency centers of a non-equilateral plane triangle \\triangle ABC with side lengths BC = a, AC = b, AB = c, and area \\mathcal{A}:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 1–9 — Summary",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
+      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
       "facets": {
         "languages": [
           "English",
@@ -1082,14 +1090,15 @@
       "id": "solutio_facilis_1765/02-six-distances-euler-line/index",
       "docname": "solutio_facilis_1765/02-six-distances-euler-line/index",
       "type": "section",
-      "title": "Euler (1765) §§ 10–18 — Symmetric Polynomials, Six Quadrances & The Euler Line",
+      "title": "Symmetric Polynomials, Six Mutual Quadrances & The Euler Line (§§ 10–18)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/",
       "kicker": "GEOMETOR • euler",
-      "description": "Elementary symmetric polynomial transformation, symmetric Heron area expansion, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center…",
+      "description": "Elementary symmetric polynomial transformation, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center Stewart compatibility law (pp.…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1113,14 +1122,14 @@
       "id": "solutio_facilis_1765/02-six-distances-euler-line/la",
       "docname": "solutio_facilis_1765/02-six-distances-euler-line/la",
       "type": "la",
-      "title": "Euler (1765) §§ 10–18 — Latina (1767)",
+      "title": "Pars II: Functiones Symmetricae, Sex Distantiae Mutuae et Linea Euleriana (§§ 10–18)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/la.html",
       "kicker": "GEOMETOR • euler",
-      "description": "§ 10. Expressiones sex distantiarum inter quaterna puncta",
+      "description": "10. Hinc iam definire poterimus distantias inter haec quaterna puncta, si quidem in eadem figura exprimerentur, erit enim;",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH",
       "facets": {
         "languages": [
           "English",
@@ -1128,30 +1137,21 @@
         ]
       },
       "labels": [
-        "euler-02-la",
-        "euler-la-s10",
-        "euler-la-s11",
-        "euler-la-s12",
-        "euler-la-s13",
-        "euler-la-s14",
-        "euler-la-s15",
-        "euler-la-s16",
-        "euler-la-s17",
-        "euler-la-s18"
+        "euler-02-la"
       ]
     },
     "solutio_facilis_1765/02-six-distances-euler-line/notes": {
       "id": "solutio_facilis_1765/02-six-distances-euler-line/notes",
       "docname": "solutio_facilis_1765/02-six-distances-euler-line/notes",
       "type": "notes",
-      "title": "Euler (1765) §§ 10–18 — Critical & Symbolic Notes",
+      "title": "Critical & Symbolic Notes — §§ 10–18: Six Quadrances & The Euler Line",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/notes.html",
       "kicker": "GEOMETOR • euler",
       "description": "Visual inspection of the 1767 Novi Commentarii pages reveals four minor printing slips in the intermediate derivations, all of which Euler silently corrects in his summary table § 18 on p. 114:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH",
       "facets": {
         "languages": [
           "English",
@@ -1166,14 +1166,14 @@
       "id": "solutio_facilis_1765/02-six-distances-euler-line/summary",
       "docname": "solutio_facilis_1765/02-six-distances-euler-line/summary",
       "type": "summary",
-      "title": "Euler (1765) §§ 10–18 — Summary",
+      "title": "Summary — §§ 10–18: Six Mutual Quadrances & The Euler Line",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/summary.html",
       "kicker": "GEOMETOR • euler",
       "description": "Symmetric Basis (§ 11): Because the mutual distances among E, F, G, H cannot privilege any side of \\triangle ABC, Euler introduces p = a+b+c, q = ab+ac+bc, r = abc, rewriting Heron’s formula as 16\\mathcal{A}^2 = -p^4 + 4p^2q - 8pr. Since…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four centers E=X(4), F=X(2), G=X(1), H=X(3), circumcircle, incircle, and Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH",
       "facets": {
         "languages": [
           "English",
@@ -1188,13 +1188,15 @@
       "id": "solutio_facilis_1765/03-reconstruction-cubic/index",
       "docname": "solutio_facilis_1765/03-reconstruction-cubic/index",
       "type": "section",
-      "title": "Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic",
+      "title": "The Inverse Reconstruction Problem & Side-Length Cubic (§§ 19–24)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/",
       "kicker": "GEOMETOR • euler",
-      "description": "Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz − r = 0, and the integer benchmark triangle…",
+      "description": "Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète’s side-length cubic z³ − pz² + qz − r = 0, and Euler’s integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab.…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/0024.g6.svg",
+      "image_alt": "Tab. II, Fig. 5 — The four triangle centers E, F, G, H with collinear Euler line E-F-H",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1215,13 +1217,14 @@
       "id": "solutio_facilis_1765/03-reconstruction-cubic/la",
       "docname": "solutio_facilis_1765/03-reconstruction-cubic/la",
       "type": "la",
-      "title": "Euler (1765) §§ 19–24 — Latina (1767)",
+      "title": "Pars III: Problema Inversum et Aequatio Cubica Laterum Trianguli (§§ 19–24)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/la.html",
       "kicker": "GEOMETOR • euler",
-      "description": "§ 19. Quantitates auxiliares duarum dimensionum P, Q, R",
+      "description": "19. Quo nunc has formulas ad maiorem simplicitatem reuocemus, ponamus 4pq - p^3 - 8r = 4s vt sit 4AA = ps et 4q = pp + \\frac{8r}{p} + \\frac{4s}{p} ; tum vero faciamus :",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 19–24 — Latina (1767)",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The four triangle centers E, F, G, H with collinear Euler line E-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1229,26 +1232,21 @@
         ]
       },
       "labels": [
-        "euler-03-la",
-        "euler-la-s19",
-        "euler-la-s20",
-        "euler-la-s21",
-        "euler-la-s22",
-        "euler-la-s23",
-        "euler-la-s24"
+        "euler-03-la"
       ]
     },
     "solutio_facilis_1765/03-reconstruction-cubic/notes": {
       "id": "solutio_facilis_1765/03-reconstruction-cubic/notes",
       "docname": "solutio_facilis_1765/03-reconstruction-cubic/notes",
       "type": "notes",
-      "title": "Euler (1765) §§ 19–24 — Critical & Symbolic Notes",
+      "title": "Critical & Symbolic Notes — §§ 19–24: Inverse Reconstruction Cubic",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/notes.html",
       "kicker": "GEOMETOR • euler",
       "description": "p. 114, § 19, penult. line: The folio prints Quoniam igitur hinc est -s/p = QQ/R; since R = \\frac{r^2}{ps} and Q = \\frac{r}{p}, we have \\frac{Q^2}{R} = \\frac{r^2/p^2}{r^2/(ps)} = +\\frac{s}{p} (as Euler immediately uses in q = \\frac{1}{4}P…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 19–24 — Critical & Symbolic Notes",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The four triangle centers E, F, G, H with collinear Euler line E-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1263,13 +1261,14 @@
       "id": "solutio_facilis_1765/03-reconstruction-cubic/summary",
       "docname": "solutio_facilis_1765/03-reconstruction-cubic/summary",
       "type": "summary",
-      "title": "Euler (1765) §§ 19–24 — Summary",
+      "title": "Summary — §§ 19–24: Inverse Reconstruction & Side Cubic",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/summary.html",
       "kicker": "GEOMETOR • euler",
       "description": "Why the System Collapses to Rational Linear Equations (§§ 19–21): Introducing homogeneous dimension-2 invariants P = p^2, Q = \\frac{r}{p} = 2R_{\\text{circ}}r_{\\text{in}}, and R = \\frac{r^2}{4\\mathcal{A}^2} = 4R_{\\text{circ}}^2 turns…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 19–24 — Summary",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/03-reconstruction-cubic/0024.g5.svg",
+      "image_alt": "Tab. II, Fig. 5 — The four triangle centers E, F, G, H with collinear Euler line E-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1284,13 +1283,15 @@
       "id": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
       "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
       "type": "section",
-      "title": "Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis",
+      "title": "Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/",
       "kicker": "GEOMETOR • euler",
-      "description": "Degenerate collinearity of all four centers along the Euler line forcing an isosceles triangle, classification of the four positional regimes, symmetric parameterization by (EG, GH, EH), reality diorismos inequalities, and angle…",
+      "description": "Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp.…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/0024.g7.svg",
+      "image_alt": "Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1315,13 +1316,14 @@
       "id": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
       "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
       "type": "la",
-      "title": "Euler (1765) §§ 25–34 — Latina (1767)",
+      "title": "Pars IV: De Casu Collineari, Triangulo Isoscele et Casu Irreducibili (§§ 25–34)",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/la.html",
       "kicker": "GEOMETOR • euler",
-      "description": "§ 25. Casus quo quatuor puncta in directum sunt sita",
+      "description": "25. [in marg.: Fig. 7.] Hoc ergo casu cum sit :",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 25–34 — Latina (1767)",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/0024.g7.svg",
+      "image_alt": "Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1329,30 +1331,21 @@
         ]
       },
       "labels": [
-        "euler-04-la",
-        "euler-la-s25",
-        "euler-la-s26",
-        "euler-la-s27",
-        "euler-la-s28",
-        "euler-la-s29",
-        "euler-la-s30",
-        "euler-la-s31",
-        "euler-la-s32",
-        "euler-la-s33",
-        "euler-la-s34"
+        "euler-04-la"
       ]
     },
     "solutio_facilis_1765/04-collinear-isosceles-casus/notes": {
       "id": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
       "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
       "type": "notes",
-      "title": "Euler (1765) §§ 25–34 — Critical & Symbolic Notes",
+      "title": "Critical & Symbolic Notes — §§ 25–34: Isosceles Locus, 60° Family & Trisection",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/notes.html",
       "kicker": "GEOMETOR • euler",
       "description": "In §§ 28–29 (pp. 119–120), Euler bisects the segment EH (= 2d) and classifies every isosceles triangle according as EG < d (Fig. 8, a > c) or EG > d (Fig. 9, a < c). Geometrically, the midpoint of EH is precisely Feuerbach’s nine-point…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 25–34 — Critical & Symbolic Notes",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/0024.g7.svg",
+      "image_alt": "Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1367,13 +1360,14 @@
       "id": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
       "docname": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
       "type": "summary",
-      "title": "Euler (1765) §§ 25–34 — Summary",
+      "title": "Summary — §§ 25–34: Collinear Centers, 60° Family & Angle Trisection",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/summary.html",
       "kicker": "GEOMETOR • euler",
       "description": "Isosceles Characterization of Euler-Line Collinearity (§§ 25–29): The incenter G = X(1) lies on the Euler Line EH if and only if \\triangle ABC is isosceles (a = b). Setting EH = 2d around the midpoint of EH (namely the nine-point center L…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euler (1765) §§ 25–34 — Summary",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/04-collinear-isosceles-casus/0024.g7.svg",
+      "image_alt": "Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H",
       "facets": {
         "languages": [
           "English",
@@ -1390,14 +1384,15 @@
       "type": "book",
       "title": "An Easy Solution of Certain Very Difficult Geometric Problems",
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/",
-      "subtitle": "Solutio facilis problematum quorumdam geometricorum difficillimorum (1765)",
+      "subtitle": "Solutio facilis problematum quorumdam geometricorum difficillimorum (1765 / 1767)",
       "kicker": "GEOMETOR • euler",
-      "hero_kicker": "St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 4 Parts · 4 Synchronized Tracks",
-      "description": "An Easy Solution of Certain Very Difficult Geometric Problems (Solutio facilis problematum quorumdam geometricorum difficillimorum) — Euler’s complete 34-section St. Petersburg Academy memoir discovering the Euler line and solving the…",
+      "hero_kicker": "St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 24 Folios · 9 Original Tab. II Vector Figures",
+      "description": "Leonhard Euler’s complete 34-section 1765/1767 memoir discovering the Euler line, deriving all six squared inter-center distances, and solving the inverse triangle reconstruction problem.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
+      "image_alt": "An Easy Solution of Certain Very Difficult Geometric Problems",
+      "media_style": "vector",
       "facets": {
         "author": "Leonhard Euler",
         "year": "1765",
@@ -1408,10 +1403,12 @@
           "Latin"
         ]
       },
+      "bib": {
+        "publisher": "Typis Academiae Scientiarum Imperialis Petropolitanae"
+      },
       "labels": [
         "solutio_facilis_1765-index",
-        "euler-1765-index",
-        "table-of-contents"
+        "euler-1765-index"
       ]
     },
     "solutio_facilis_1765/summary": {
@@ -1424,8 +1421,8 @@
       "description": "Solutio facilis problematum quorumdam geometricorum difficillimorum resolves the inverse problem of reconstructing a plane triangle \\triangle ABC from the positions of its four classical concurrency centers—orthocenter E = X(4), centroid…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/0001.g1_300w_798febad.webp",
+      "image_alt": "Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).",
       "facets": {
         "languages": [
           "English",
@@ -1436,6 +1433,95 @@
         "solutio_facilis_1765-summary"
       ]
     },
+    "solutio_facilis_1765/tabula_ii/index": {
+      "id": "solutio_facilis_1765/tabula_ii/index",
+      "docname": "solutio_facilis_1765/tabula_ii/index",
+      "type": "section",
+      "title": "Tabula II (1767 Copperplate) & Index Commentariorum",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the authentic 1767 printed Index Commentariorum (p. 571).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0.png",
+      "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "euler-tabula-ii-en"
+      ]
+    },
+    "solutio_facilis_1765/tabula_ii/la": {
+      "id": "solutio_facilis_1765/tabula_ii/la",
+      "docname": "solutio_facilis_1765/tabula_ii/la",
+      "type": "la",
+      "title": "Tabula II (Fig. 1–9) et Index Commentariorum (1767)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/la.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "L. Euleri, De vsu functionum discontinuarum in Analysi pag. 3.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_alt": "Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II. copperplate sheet (Fig. 1–Fig. 9)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "euler-tabula-ii-la"
+      ]
+    },
+    "solutio_facilis_1765/tabula_ii/notes": {
+      "id": "solutio_facilis_1765/tabula_ii/notes",
+      "docname": "solutio_facilis_1765/tabula_ii/notes",
+      "type": "notes",
+      "title": "Critical Notes — Tabula II (1767) & Index (p. 571)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/notes.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Copperplate Witness Details (`0024.png`): Engraved heading reads Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II. In Fig. 4, the 1767 engraver rendered circumradius AH as a solid line (explicitly cited by Euler in § 9 as Iuncta autem recta…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "euler-tabula-ii-notes"
+      ]
+    },
+    "solutio_facilis_1765/tabula_ii/summary": {
+      "id": "solutio_facilis_1765/tabula_ii/summary",
+      "docname": "solutio_facilis_1765/tabula_ii/summary",
+      "type": "summary",
+      "title": "Summary — Tabula II (1767) & Index Commentariorum",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/summary.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Folding Copperplate Tabula II (Folio 0024): Houses all nine engraved figures of Euler’s E325 — the four separated triangle-center constructions (Fig. 1–4), the historic first printed diagram of the Euler Line (Fig. 5), Euler’s (5, 6, 7)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "euler-tabula-ii-summary"
+      ]
+    },
     "solutio_facilis_1765/title-la": {
       "id": "solutio_facilis_1765/title-la",
       "docname": "solutio_facilis_1765/title-la",
@@ -1444,11 +1530,11 @@
       "url": "https://geometor.github.io/euler/solutio_facilis_1765/title-la.html",
       "subtitle": "Leonhardus Euler (Petropoli, MDCCLXVII)",
       "kicker": "GEOMETOR • euler",
-      "description": "Latin · English · Summary · Notes",
-      "description_source": "fallback",
+      "description": "Original 1767 St. Petersburg Academy Latin title page and copperplate vignette for Leonhard Euler’s Solutio facilis (E325).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/_static/constructions/euler_1765_centers.svg",
-      "image_alt": "Euler's four classical triangle centers X(1), X(2), X(3), X(4) and the Euler line on the (15, 13, 14) triangle",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/0001.g1_300w_798febad.webp",
+      "image_alt": "Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).",
       "facets": {
         "author": "Leonhardus Euler",
         "languages": [
@@ -1605,15 +1691,6 @@
     "euler-en-s8": "solutio_facilis_1765/01-four-centers/index",
     "euler-en-s9": "solutio_facilis_1765/01-four-centers/index",
     "euler-01-la": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s1": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s2": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s3": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s4": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s5": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s6": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s7": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s8": "solutio_facilis_1765/01-four-centers/la",
-    "euler-la-s9": "solutio_facilis_1765/01-four-centers/la",
     "euler-01-notes": "solutio_facilis_1765/01-four-centers/notes",
     "euler-01-summary": "solutio_facilis_1765/01-four-centers/summary",
     "euler-02-en": "solutio_facilis_1765/02-six-distances-euler-line/index",
@@ -1627,15 +1704,6 @@
     "euler-en-s17": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-en-s18": "solutio_facilis_1765/02-six-distances-euler-line/index",
     "euler-02-la": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s10": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s11": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s12": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s13": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s14": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s15": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s16": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s17": "solutio_facilis_1765/02-six-distances-euler-line/la",
-    "euler-la-s18": "solutio_facilis_1765/02-six-distances-euler-line/la",
     "euler-02-notes": "solutio_facilis_1765/02-six-distances-euler-line/notes",
     "euler-02-summary": "solutio_facilis_1765/02-six-distances-euler-line/summary",
     "euler-03-en": "solutio_facilis_1765/03-reconstruction-cubic/index",
@@ -1646,12 +1714,6 @@
     "euler-en-s23": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-en-s24": "solutio_facilis_1765/03-reconstruction-cubic/index",
     "euler-03-la": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s19": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s20": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s21": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s22": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s23": "solutio_facilis_1765/03-reconstruction-cubic/la",
-    "euler-la-s24": "solutio_facilis_1765/03-reconstruction-cubic/la",
     "euler-03-notes": "solutio_facilis_1765/03-reconstruction-cubic/notes",
     "euler-03-summary": "solutio_facilis_1765/03-reconstruction-cubic/summary",
     "euler-04-en": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
@@ -1666,22 +1728,15 @@
     "euler-en-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-en-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/index",
     "euler-04-la": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s25": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s26": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s27": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s28": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s29": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s30": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s31": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s32": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s33": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
-    "euler-la-s34": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-04-notes": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
     "euler-04-summary": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
     "solutio_facilis_1765-index": "solutio_facilis_1765/index",
     "euler-1765-index": "solutio_facilis_1765/index",
-    "table-of-contents": "solutio_facilis_1765/index",
     "solutio_facilis_1765-summary": "solutio_facilis_1765/summary",
+    "euler-tabula-ii-en": "solutio_facilis_1765/tabula_ii/index",
+    "euler-tabula-ii-la": "solutio_facilis_1765/tabula_ii/la",
+    "euler-tabula-ii-notes": "solutio_facilis_1765/tabula_ii/notes",
+    "euler-tabula-ii-summary": "solutio_facilis_1765/tabula_ii/summary",
     "solutio_facilis_1765-title-la": "solutio_facilis_1765/title-la",
     "cite-altshiller-court-1952": "sources/altshiller-court-1952",
     "cite-fuss-1797": "sources/fuss-1797",
