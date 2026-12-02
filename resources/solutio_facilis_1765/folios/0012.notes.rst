@@ -1,0 +1,21 @@
+:folio: 0012
+:page: 113
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+:signature: P
+
+Folio 0012 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``113`` (top right, oldstyle numerals).
+- **Running header**: ``P R O B L E M A T V M .`` (centered, letterspaced Roman capitals with trailing period).
+- **Signature mark**: ``P`` (centered at foot); volume norm ``Tom. XI. Nou. Comm.`` at bottom left.
+- **Catchword**: ``18. En`` (bottom right, anticipating ``§ 18`` on p. 114 / folio ``0013``).
+- **Marginal cues**: None.
+- **Section starts**: Continuation of ``§ 16`` (``Quodsi has formulas...``), subheading ``VI. Inuestigatio distantiae punctorum G et H.``, ``§ 17`` (``17.``).
+- **Visual & compositorial observations**:
+  - **Major newly observed omission in ``la/`` (``§ 17``)**: After ``quarum binarum formularum quadrata si addantur reperitur sequens expressio:``, the 1767 witness prints **two** braced ``GH^2`` expansions separated by the clause ``quae per a + b + c reducta abit in hanc:`` — first the unreduced degree-5 expansion of 18 terms over ``16(a + b + c)^2 AA``, then the reduced degree-4 expansion of 9 terms over ``16(a + b + c)AA``. The existing ``la/02-six-distances-euler-line.rst`` omitted the entire first expansion and connecting clause.
+  - **Newly observed 1767 printing slip (``§ 17``, confirmed at 2x zoom)**: In ``vnde facta substitutione colligitur``, prints a single minus bar ``-`` instead of ``=`` between ``(p^4 - 4ppq + 9pr)`` and ``r(p^3 - 4pq + 9r)/(16AA)`` (flagged ``[*sic*; lege =]``; ``la/02-six-distances-euler-line.rst`` silently read ``=``).
+  - Unlike ``§ 13`` (p. 110) and ``§ 15`` (p. 112), here in ``§ 17`` ``AR`` is printed accurately as ``(c + b - a)/2``.
+  - ``seu GH^2 = rr/(16AA) - r/p.`` stands on its own separate line beginning flush left with ``seu``.
+  - Heavy inking fills the bowls of several superscript exponents on this page (``FH^2``, ``-(aa - bb)^2``, ``-2aab^3``, and ``p^3`` in ``r(p^3 - 4pq + 9r)``); all verified at 2x zoom.
+  - Original 1767 orthography preserved: ``Quodsi``, ``vnde``, ``Inuestigatio``.

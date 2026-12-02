@@ -1,6 +1,11 @@
-:type: notes
-:title: Euler (1765) §§ 10–18 — Critical & Symbolic Notes
 :layout: book
+:type: notes
+:canonical_id: §§ 10–18 (Notes)
+:breadcrumb_title: Notes
+:order: 2
+:folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
+:page: 107–114
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-02-notes:
 
@@ -56,3 +61,49 @@ On our canonical triangle :math:`(a, b, c) = (15, 13, 14)` with :math:`p = 42, q
    GH^2 = \frac{65}{64},
 
 satisfying :math:`4\left(\frac{65}{64}\right) + 2\left(\frac{17}{16}\right) = \frac{99}{16} = 3\left(\frac{265}{144}\right) + 6\left(\frac{1}{9}\right)` identically.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Leonhard Euler, *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Eneström **E325**), *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli: Typis Academiae Scientiarum, 1767), pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (Internet Archive ``novicommentariac11impe``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1767 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0006 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.png>`__
+     - 107
+     - —
+     - §§ 8–9 circumcenter H + mid-page unit-break to § 10 (sig. O 2) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.notes.rst>`__)
+   * - `0007 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0007.png>`__
+     - 108
+     - —
+     - §§ 10–11 elementary symmetric polynomials (p, q, r) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0007.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0007.notes.rst>`__)
+   * - `0008 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0008.png>`__
+     - 109
+     - —
+     - § 12 distance EF² (sig. O 3) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0008.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0008.notes.rst>`__)
+   * - `0009 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0009.png>`__
+     - 110
+     - —
+     - § 13 distance EG² (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0009.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0009.notes.rst>`__)
+   * - `0010 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0010.png>`__
+     - 111
+     - —
+     - §§ 13–14 distance EH² (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0010.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0010.notes.rst>`__)
+   * - `0011 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0011.png>`__
+     - 112
+     - —
+     - §§ 15–16 distances FG² and FH² (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0011.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0011.notes.rst>`__)
+   * - `0012 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0012.png>`__
+     - 113
+     - —
+     - §§ 16–17 distance GH² = R² − 2Rr (sig. P) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0012.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0012.notes.rst>`__)
+   * - `0013 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.png>`__
+     - 114
+     - —
+     - § 18 Euler Line & Stewart law + mid-page unit-break to § 19 (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0013.notes.rst>`__)

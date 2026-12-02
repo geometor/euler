@@ -1,0 +1,25 @@
+:folio: 0020
+:page: 121
+:language: la
+
+Philological Audit — Folio 0020 (p. 121)
+========================================
+
+- **Printed page**: ``121`` (recto, upper right).
+- **Running header**: ``P R O B L E M A T V M.`` (centered, spaced capitals).
+- **Quire signature**: ``Tom. XI. Nou. Comm.`` (bottom left) and ``Q`` (bottom center, opening gathering ``Q``).
+- **Catchword**: ``sit`` (bottom right; matches ``sit iam ee = ff = 2 ...`` on p. 122 / folio ``0021``).
+- **Marginalia**: None.
+- **Sections**:
+
+  - ``§ 30`` (conclusion): Expressions for :math:`P`, :math:`QQ/R`, :math:`p, q, r`, and the normalized cubic in :math:`y = z/\sqrt{P}`.
+  - ``§ 31`` (complete): Positivity conditions on :math:`P, Q, R` constraining :math:`e, f, k`.
+  - ``§ 32`` (beginning; continues onto folio ``0021``): Special solvable family :math:`ee = ff` (:math:`EG = GH`).
+
+- **Visual errata & orthographic notes**:
+
+  - **§ 30, line 1 (1767 printing slip)**: The first denominator in :math:`P` is printed literally as ``2ee - 2ff - kk`` (clear minus sign between ``2ee`` and ``2ff``, verified at high magnification); should read ``2ee + 2ff - kk``, as printed immediately to the right in the combined fraction.
+  - **§ 30, normalized cubic in y (1767 printing slip)**: The numerator coefficient of :math:`y` prints ``+ 3eekk`` instead of ``- 3eekk`` (compare the correct :math:`q` on line 3 above: ``2e⁴ + f⁴ + k⁴ - 6eeff - 3eekk + 2ffkk``).
+  - **§ 31 (authorial algebraic slip)**: From :math:`P_{\text{num}} = 3k^4 + (2f^2 - 8e^2)k^2 + (4e^4 - 12e^2f^2 + 11f^4) > 0`, solving the quadratic in :math:`k^2` gives :math:`3kk > 4ee - ff + 2\sqrt{e^4 + 7eeff - 8f^4}` (where the radicand factors as :math:`(ee - ff)(ee + 8ff)`). Euler wrote ``4ee + ff`` and ``+ 11eeff``, and consistently derived the two bounds printed on the next line (:math:`ff > \frac{8}{19}ee` and :math:`ff < \frac{11 + \sqrt{153}}{16}ee \approx \frac{19}{13}ee`) directly from his slipped inequality.
+  - **§ 32, last line (1767 printing slip)**: The denominator of :math:`r = Q\sqrt{P}` is printed literally as ``4(ff - kk)√(4ff - kk)`` (transposed opening parenthesis and ``4``, verified at high magnification). Should read ``(4ff - kk)√(4ff - kk)`` (which matches :math:`r = 10\sqrt{3}` for :math:`ee = ff = 2, kk = 7` on p. 122 and the general cubic in § 33).
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vnde``, ``obseruo``, ``vt``, ``positiua``, ``positiuos``, ``positiuum``).

@@ -1,0 +1,26 @@
+:folio: 0023
+:page: 571
+:language: la
+:unit: solutio_facilis_1765/tabula_ii
+:signature: Cccc 2
+
+INDEX COMMENTARIORVM
+====================
+
+.. rubric:: *Mathematica.*
+
+*L. Euleri*, De vsu functionum discontinuarum in Analysi pag. 3.
+
+*Eiusdem* , De vsu noui Algorithmi in soluendo problemate Pelliano pag. 28.
+
+*Eiusdem* , Proprietates triangulorum , quorum anguli certam inter se rationem tenent p. 67.
+
+*Eiusdem* , Solutio facilis problematum quorundam geometricorum difficillimorum p. 103.
+
+*Eiusdem* , Obseruationes Analyticae pag. 124.
+
+*Eiusdem* , De motu rectilineo trium corporum se mutuo attrahentium pag. 144.
+
+*Eiusdem* , De motu corporis ad duo centra virium fixa attracti pag. 152.
+
+*Eiusdem* , De phaenomenis coeli per segmenta sphaerica diaphana spectati pag. 185.

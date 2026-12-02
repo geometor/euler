@@ -1,0 +1,19 @@
+:folio: 0010
+:page: 111
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+Folio 0010 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``111`` (top right, oldstyle numerals).
+- **Running header**: ``P R O B L E M A T V M .`` (centered, letterspaced Roman capitals with trailing period).
+- **Signature mark**: None (fourth recto of gathering ``O``, unsigned following ``O 3``).
+- **Catchword**: ``IV.`` (bottom right, Roman capitals).
+- **Marginal cues**: None.
+- **Section starts**: Continuation of ``§ 13`` (``Iam cum sit...``), subheading ``III. Inuestigatio distantiae punctorum E et H.``, ``§ 14`` (``14.``).
+- **Visual & compositorial observations**:
+  - **Newly observed structural omission in ``la/`` (``§ 14``)**: The 1767 witness sets the unsimplified expressions for ``AP - AS`` and ``PE - SH`` on two lines, followed by the separate transitional line ``habebimus:`` and a dedicated display line ``AP - AS = (bb - aa)/(2c) et PE - SH = (2c^4 - (aa + bb)cc - (aa - bb)^2)/(8cA)``; ``la/02-six-distances-euler-line.rst`` collapsed these lines and omitted ``habebimus:``.
+  - **Newly observed 1767 printing slip #1 (``§ 14``, confirmed at 2x zoom)**: In ``PE - SH``, the numerator of the second fraction prints ``c(aa + bb - ce)`` with italic ``e`` instead of ``c`` (flagged ``[*sic*; lege cc]``).
+  - **Newly observed 1767 printing slip #2 (``§ 14``, confirmed at 2x zoom)**: In ``quae ob 16AA = -a^4 - b^4 - c^4 + 2aabb + 2aac6 + bbcc``, the compositor set numeral ``6`` instead of ``c`` at the end of the line (flagged ``[*sic*; lege 2aacc]``).
+  - In ``EH^2``, the exact 3-row brace order is ``+ a^6 - a^4bb - aac^4 + 3aabbcc`` / ``+ b^6 - a^4cc - b^4cc`` / ``+ c^6 - aab^4 - bbc^4`` enclosed in matching tall curly braces ``{ ... }``.
+  - Original 1767 orthography preserved: ``vt``, ``Inuestigatio``, ``diuisione``, ``vbi``.

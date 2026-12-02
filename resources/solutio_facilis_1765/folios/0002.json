@@ -1,0 +1,19 @@
+{
+  "folio": "0002",
+  "page": "103",
+  "white_point": [249, 234, 203],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0002.g1.png",
+      "svg_file": "",
+      "type": "ornament",
+      "kind": "ornament",
+      "bbox": [555, 221, 388, 99],
+      "white_point": [249, 234, 203],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Typographic floral headpiece ornament (central rosette flanked by symmetrical arabesque scrolls) opening Euler's memoir on p. 103 (Novi Commentarii, Tom. XI, 1767)."
+    }
+  ]
+}

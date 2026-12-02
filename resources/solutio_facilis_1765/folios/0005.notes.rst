@@ -1,0 +1,21 @@
+:folio: 0005
+:page: 106
+:unit: solutio_facilis_1765/01-four-centers
+
+Folio 0005 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``106`` (top left, oldstyle numerals).
+- **Running header**: ``S O L V T I O`` (centered, letterspaced Roman capitals).
+- **Signature mark**: None.
+- **Catchword**: ``datur,`` (bottom right, with trailing comma, completing ``rescin-`` across the turn to p. 107).
+- **Marginal cues**:
+  - Left margin beside ``§ 7`` (two lines): ``Tab. II.`` / ``Fig. 2.``.
+  - Left margin beside subheading ``III.`` (one line): ``Fig. 3.`` (without ``Tab. II.``).
+- **Section starts**: Continuation of ``§ 6`` (``vnde similitudo...``), subheading ``II. Pro centro grauitatis F.``, ``§ 7`` (``7.``), subheading ``III. Pro centro circuli inscripti G.``, ``§ 8`` (``8.``).
+- **Visual & compositorial observations**:
+  - **Verified 1767 printing slip (``§ 7``, 3 occurrences, confirmed at 2x zoom)**: In ``cQ = (bb - aa)/(bc)``, inline ``AQ = (3cc + bb - aa)/(bc)``, and displayed ``AQ = (3cc + bb - aa)/(bc)``, the compositor unequivocally set slanted italic ``b`` (``bc``) instead of ``6`` (``6c``) in all three denominators (flagged ``[*sic*; lege 6c]``).
+  - In ``§ 7``, a flush-left line break separates the short line ``et CP = 2A/c.`` from ``Iam vero ex elementis...``.
+  - **Verified 1767 printing slip (``§ 8``)**: ``si a latere BC ex A aequale interuallum c - x`` prints ``ex A`` instead of ``ex B`` (flagged ``[*sic*; lege B]``).
+  - Original 1767 orthography preserved: ``vnde``, ``vt``, ``grauitatis``, ``interuallo``, ``interuallum``.
+  - Final line breaks mid-word with ``rescin-`` (healed with ``datur,`` on folio ``0006``).

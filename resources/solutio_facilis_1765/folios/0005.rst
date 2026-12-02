@@ -1,0 +1,32 @@
+:folio: 0005
+:page: 106
+:language: la
+:unit: solutio_facilis_1765/01-four-centers
+
+vnde similitudo triangulorum :math:`ABM` et :math:`AEP` praebet
+
+.. math::
+
+   AM : BM = AP : EP
+
+hincque fit :math:`EP = \frac{(cc + bb - aa)(aa + cc - bb)}{8cA}`.
+
+Quocirca situs puncti :math:`E` respectu basis :math:`AB` ita definitur vt sit
+
+.. math::
+
+   AP = \frac{cc + bb - aa}{2c} \quad \text{et} \quad PE = \frac{(cc + bb - aa)(aa + cc - bb)}{8cA}.
+
+.. rubric:: II. *Pro centro grauitatis* F.
+
+**7.** Demisso ex angulo :math:`C` in basin :math:`AB` perpendiculo :math:`CP` habemus vt ante :math:`AP = \frac{cc + bb - aa}{2c}` et :math:`CP = \frac{2A}{c}`.
+
+Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et :math:`cQ = \frac{1}{3}cP`. Cum autem sit :math:`Ac = \frac{1}{2}c` erit :math:`cP = \frac{bb - aa}{2c}` ideoque :math:`cQ = \frac{bb - aa}{bc}` [*sic*; lege :math:`6c`], et consequenter :math:`AQ = \frac{3cc + bb - aa}{bc}` [*sic*; lege :math:`6c`]. Quam ob rem situs puncti :math:`F` respectu basis :math:`AB` ita definitur, vt sit:
+
+.. math::
+
+   AQ = \frac{3cc + bb - aa}{bc} \text{ [}\textit{sic}\text{; lege } 6c\text{]} \quad \text{et} \quad QF = \frac{2A}{3c}.
+
+.. rubric:: III. *Pro centro circuli inscripti* G.
+
+**8.** Cum :math:`GR` sit radius circuli inscripti, erit :math:`\frac{1}{2}GR(a + b + c)` area trianguli :math:`= A` vnde fit :math:`GR = \frac{2A}{a + b + c}`. Tum vero posito segmento :math:`AR = x`, si ab :math:`AC` ex :math:`A` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :math:`C` distat interuallo :math:`= b - x`. Deinde ob :math:`BR = c - x` si a latere :math:`BC` ex :math:`A` [*sic*; lege :math:`B`] aequale interuallum :math:`c - x` rescin-

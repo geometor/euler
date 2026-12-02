@@ -1,0 +1,32 @@
+:folio: 0004
+:page: 105
+:language: la
+:unit: solutio_facilis_1765/01-four-centers
+:signature: O
+
+guli. In tertia figura rectae :math:`A\alpha`, :math:`B\beta`, :math:`C\gamma` angulos :math:`A`, :math:`B`, :math:`C` bisecant, earumque intersectio :math:`G` praebet tertium punctum ante memoratum, nempe centrum circuli inscripti. Tandem in quarta figura ex singulorum laterum punctis mediis :math:`S`, :math:`T`, :math:`V` erectae sunt perpendiculares :math:`SH`, :math:`TH` et :math:`VH` sua intersectione :math:`H` centrum circuli circumscripti exhibentes.
+
+**5.** Quo horum quatuor punctorum positionem facilius definire eaque deinceps inter se comparare queam, ex singulis in latus :math:`AB` pro basi assumtum demitto perpendicula :math:`EP`, :math:`FQ`, :math:`GR` et :math:`HS`, quorum quidem primum et quartum iam in constructione ipsa occurrunt. Tum vero voco terna trianguli latera;
+
+.. math::
+
+   AB = c; \quad AC = b \quad \text{et} \quad BC = a
+
+praeterea vero etiam aream trianguli in computum duci decet, quae sit :math:`= A`, eritque vti constat:
+
+.. math::
+
+   AA &= \frac{1}{16}(a + b + c)(a + b - c)(b + c - a)(c + a - b) \\
+   \text{seu} \quad AA &= \frac{1}{16}(2aabb + 2aacc + 2bbcc - a^4 - b^4 - c^4)
+
+Hinc igitur situm cuiusque horum quatuor punctorum respectu basis :math:`AB` seorsim inuestigo sequenti modo.
+
+.. rubric:: I. *Pro intersectione perpendiculorum* E.
+
+**6.** Primo ex elementis constat fore:
+
+.. math::
+
+   AP = \frac{cc + bb - aa}{2c}, \quad \text{similique modo} \quad BM = \frac{aa + cc - bb}{2a}.
+
+Deinde vero ob :math:`\frac{1}{2}AM \cdot BC = A` erit :math:`AM = \frac{2A}{a}`,

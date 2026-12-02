@@ -1,0 +1,24 @@
+:folio: 0014
+:page: 115
+:language: la
+
+Philological Audit — Folio 0014 (p. 115)
+========================================
+
+- **Printed page**: ``115`` (recto, upper right).
+- **Running header**: ``P R O B L E M A T V M.`` (centered, spaced capitals).
+- **Quire signature**: ``P 2`` (centered bottom).
+- **Catchword**: ``GH = f,`` (italic *f*, bottom right; matches first formula on p. 116 / folio ``0015``).
+- **Marginalia**: ``Tab. II. / Fig. 5.`` in right margin beside lines 1–2 of the italicized ``Problema.`` enunciation.
+- **Sections**:
+
+  - ``§ 19`` (conclusion, continuing ``at-`` / ``que`` from folio ``0013``): Six squared pairwise distances expressed in :math:`P, Q, R`.
+  - ``§ 20`` (complete): Statement of the unique inverse reconstruction problem (``Problema.``) for a triangle given its four classical centers :math:`E, F, G, H`.
+  - ``Solutio.`` and ``§ 21`` (beginning; continues onto folio ``0015``).
+
+- **Visual errata & orthographic notes**:
+
+  - **Eq. IV**: Printed with blank horizontal alignment space between ``=`` and ``+`` so that the :math:`P`, :math:`Q`, and :math:`QQ/R` terms align vertically with Eq. I–III and V.
+  - **Eq. VI**: The numerator ``1`` of :math:`\frac{1}{4}R` is slightly over-inked/worn at its upper serif, verified at high magnification as ``1`` matching Eq. V (:math:`GH^2 = \frac{rr}{16AA} - \frac{r}{p} = \frac{1}{4}R - Q`).
+  - **Problema enunciation**: Printed in italic with upright Roman point labels ``E``, ``F``, ``G``, ``H``. Note the asymmetric ordinal punctuation in the original print: ``1°.``, ``2°.``, ``3°.``, ``4° centro`` (no period after ``4°`` and lowercase ``centro``).
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``interualla``, ``vnicum``, ``grauitatis``, ``resoluere``).

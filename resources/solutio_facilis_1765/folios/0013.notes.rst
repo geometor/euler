@@ -1,0 +1,23 @@
+:folio: 0013
+:page: 114
+:language: la
+
+Philological Audit — Folio 0013 (p. 114)
+========================================
+
+- **Printed page**: ``114`` (verso, upper left).
+- **Running header**: ``S O L V T I O`` (centered, spaced capitals).
+- **Quire signature**: None (verso leaf).
+- **Catchword**: ``que`` (completing line-final ``at-`` → ``atque`` on p. 115 / folio ``0014``).
+- **Marginalia**: ``Tab. II. / Fig. 5.`` in left margin beside ``vbi euidens est ...``.
+- **Sections**:
+
+  - ``§ 18`` (complete): Summary table of the six squared pairwise distances among :math:`E, F, G, H`, statement of the collinearity :math:`EH = \frac{3}{2}EF`, :math:`FH = \frac{1}{2}EF` (Euler line), and Apollonius/Stewart identity :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`. Unit: ``solutio_facilis_1765/02-six-distances-euler-line``.
+  - Mid-page unit break (``.. unit-break:: solutio_facilis_1765/03-reconstruction-cubic``) immediately before ``§ 19``.
+  - ``§ 19`` (beginning; continues onto folio ``0014``): Introduction of the two-dimensional auxiliary invariants :math:`P, Q, R` and parameter :math:`s`.
+
+- **Visual errata & orthographic notes**:
+
+  - **Eq. III (1767 printing slip)**: Printed literally as :math:`EH^2 = \frac{9rr}{16AA} - pp + - 2q` (stray minus sign immediately following the plus sign; verified at high magnification). Should read :math:`+ 2q`, since :math:`EH^2 = \frac{9}{4}EF^2 = \frac{9rr}{16AA} - (pp - 2q) = \frac{9rr}{16AA} - pp + 2q`.
+  - **§ 19 (1767 printing slip)**: Printed literally as :math:`\frac{-s}{p} = \frac{QQ}{R}` (spurious minus sign before :math:`s` in the numerator; verified at high magnification). From :math:`R = \frac{rr}{ps}` and :math:`Q = \frac{r}{p}`, the correct positive identity is :math:`\frac{s}{p} = \frac{QQ}{R}`, which Euler immediately uses in :math:`q = \frac{1}{4}P + 2Q + \frac{QQ}{R}`.
+  - **Typography**: Long ``ſ`` modernized to ``s``. 1767 ``u/v`` orthography preserved verbatim (``vno``, ``interuallorum``, ``vbi``, ``euidens``, ``vt``, ``reuocemus``; note line-break initial ``v`` in ``in- / ventis`` and ``in- / voluentes``). Area is printed throughout as upright Roman capital ``A`` (``4AA``, ``16AA``), matching uppercase variables ``E, F, G, H, P, Q, R``.

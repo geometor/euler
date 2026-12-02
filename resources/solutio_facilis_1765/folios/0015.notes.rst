@@ -1,0 +1,24 @@
+:folio: 0015
+:page: 116
+:language: la
+
+Philological Audit — Folio 0015 (p. 116)
+========================================
+
+- **Printed page**: ``116`` (verso, upper left).
+- **Running header**: ``S O L V T I O`` (centered, spaced capitals).
+- **Quire signature**: None (verso leaf).
+- **Catchword**: ``EF²`` (bottom right; matches first formula on p. 117 / folio ``0016``).
+- **Marginalia**: None.
+- **Sections**:
+
+  - ``§ 21`` (conclusion): Designation :math:`GH = f`, :math:`FH = g`, :math:`FG = h`, three-equation system, and closed-form inversion for :math:`R, Q, P, QQ/R`.
+  - ``§ 22`` (complete): Recovery of :math:`p, q, r` and the fundamental side-length cubic :math:`z^3 - pzz + qz - r = 0`.
+  - ``Exemplum.`` and ``§ 23`` (beginning; continues onto folio ``0016``): Benchmark triangle :math:`a = 5, b = 6, c = 7`, area :math:`A = 6\sqrt{6}`.
+
+- **Visual errata & orthographic notes**:
+
+  - **§ 21, Eq. III (1767 printing slip)**: Printed literally as :math:`hh = \frac{1}{36}P - \frac{8}{9}Q + \frac{6QQ}{9R}`. Comparing with § 19 Eq. IV on p. 115 (:math:`FG^2 = +\frac{1}{36}P - \frac{8}{9}Q + \frac{5QQ}{9R}`), the numerator ``6`` is a printing error for ``5`` (:math:`\frac{5QQ}{9R}`). Euler's subsequent solutions for :math:`R, Q, P` use the correct coefficient ``5``.
+  - **§ 21, expression for P**: The exponent ``4`` in ``27f^4`` is set slightly low on the baseline (``27f4``), clearly intended as :math:`27f^4`.
+  - **§ 21, expression for QQ/R**: The fraction bar is slightly split in the middle, and the minus sign between ``gg`` and ``2hh`` sits close to the rule, reading :math:`(ff - gg - 2hh)^2`.
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``nouimusque``, ``vnde``, ``inuentis``, ``inuestigentur``, ``Sumtis``, ``vt``). Area printed as upright Roman capital ``A`` (``area A = 6√6``).

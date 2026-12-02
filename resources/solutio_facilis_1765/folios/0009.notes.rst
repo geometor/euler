@@ -1,0 +1,21 @@
+:folio: 0009
+:page: 110
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+Folio 0009 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``110`` (top left, oldstyle numerals).
+- **Running header**: ``S O L V T I O`` (centered, letterspaced Roman capitals).
+- **Signature mark**: None.
+- **Catchword**: ``Iam`` (bottom right).
+- **Marginal cues**: None.
+- **Section starts**: Subheading ``II. Inuestigatio distantiae punctorum E et G.``, ``§ 13`` (``13.``; continues onto p. 111).
+- **Visual & compositorial observations**:
+  - **Newly observed 1767 printing slip #1 (``§ 13``, line 1)**: Prints ``AP - AR = (cc + bb - aa)/(2c) - (c - b + a)/2`` with reversed inner signs in ``AR`` (compare ``§ 8``, p. 107: ``AR = (c + b - a)/2``; flagged ``[*sic*; lege c + b - a]``; the simplified RHS ``(bb - bc - aa + ac)/(2c)`` is exact; ``la/02-six-distances-euler-line.rst`` copied ``c - b + a`` without noting the slip).
+  - **Newly observed 1767 printing slip #2 (``§ 13``, line 4, confirmed at 2x zoom)**: Prints ``bb - bc - aa + ac)`` omitting the opening parenthesis ``(`` before ``bb`` (flagged ``[*sic*; lege (bb - bc - aa + ac)]``).
+  - **Newly observed 1767 printing slip #3 (``§ 13``, line 4, confirmed at 2x zoom)**: Inside the radical prints ``\sqrt{(2aabb + aacc + 2bbcc - a^4 - b^4 - c^4)}`` omitting the coefficient ``2`` before ``aacc`` (flagged ``[*sic*; lege + 2aacc]``; ``la/`` silently supplied ``2aacc``).
+  - **Newly observed 1767 printing slip #4 (``§ 13``, ``EG^2`` row 1, confirmed at 2x zoom)**: Prints ``+ a^6 - a^6 b`` with exponent ``6`` instead of ``5`` (closed lower loop identical to ``+ a^6`` immediately left, contrasting with open ``5`` in ``- ab^5`` below; flagged ``[*sic*; lege - a^5 b]``; ``la/`` silently printed ``- a^5 b``).
+  - In ``EG^2``, Euler arranges the 27-term numerator in a 6-row cyclic table behind a tall left brace ``{`` closed by a parenthesis ``)`` after ``+ 6aabbcc`` on row 3 (rows 4–6 stack the companion terms directly under columns 2, 3, and 5).
+  - In the final display, the LHS stacks ``+ aa - ab`` / ``+ bb - ac`` / ``+ cc - bc`` beside ``EG^2``, and the compositor's 3-line metal brace pair ``{ ... }`` encloses only rows 1–3 of the RHS while ``- acc`` / ``- bbc`` / ``- bcc`` hang directly underneath ``- aac``.
+  - Original 1767 orthography preserved: ``Inuestigatio``, ``diuisa``, ``obseruo``.

@@ -1,0 +1,20 @@
+:folio: 0001
+:page: [title]
+:unit: title-la
+
+Folio 0001 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: Unnumbered volume title page (*Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI, *pro Anno MDCCLXV*, published 1767).
+- **Running header**: None.
+- **Signature mark**: None.
+- **Catchword**: None.
+- **Marginal cues**: None printed. Pencil library shelfmark ``5.06 (47.4) ...`` added to the right of ``TOM. XI.``, and pencil collation note ``4/18/1916 | Collated ...`` at bottom right.
+- **Section starts**: Volume title page (frontmatter).
+- **Visual & compositorial observations**:
+  - Faint embossed rectangular stamp at top center: ``LIBRARY / OF THE / AMERICAN MUSEUM / OF NATURAL HISTORY``.
+  - Title set in five centered lines of Roman capitals: ``NOVI`` / ``COMMENTARII`` / ``ACADEMIAE SCIENTIARVM`` / ``IMPERIALIS`` / ``PETROPOLITANAE``, preserving epigraphic ``V`` for ``U`` in ``SCIENTIARVM`` and unligatured ``AE`` in ``ACADEMIAE`` and ``PETROPOLITANAE``.
+  - Full-width horizontal printer's rule separates the title from ``TOM. XI.`` and ``pro Anno MDCCLXV.``.
+  - Central copperplate engraving (``0001.g1.png``, ``bbox: [92, 1109, 1465, 685]``) depicts a still-life harvest of grapes, squash/pumpkin, melons, pears, apples, and leafy stems resting on a draped stone pedestal inscribed with the Academy's motto in Roman capitals with interpuncts and terminal colon: ``EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :`` (using ``Æ`` ligature and modern ``U``).
+  - Below the vignette, a full-width horizontal fleuron rule of repeating scrolled printer's flowers precedes the imprint: ``PETROPOLI`` (slanted italic capitals), ``TYPIS ACADEMIAE SCIENTIARVM`` (Roman capitals with ``V``), and ``MDCCLXVII.`` (the right foot of the final ``I`` touches or fuses with the trailing period).
+  - Faint verso show-through visible behind the vignette reads ``DISSERTATIONVM / QVAS CONTINET``.

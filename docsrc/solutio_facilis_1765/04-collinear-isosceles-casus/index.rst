@@ -1,9 +1,13 @@
-:order: 4
-:title: Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis
 :layout: book
-:folio: § 25
-:folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
-:excerpt: Degenerate collinearity of all four centers along the Euler line forcing an isosceles triangle, classification of the four positional regimes, symmetric parameterization by (EG, GH, EH), reality diorismos inequalities, and angle trisection in the casus irreducibilis (pp. 117–123).
+:canonical_id: §§ 25–34
+:breadcrumb_title: §§ 25–34
+:order: 4
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:page: 117–123
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9).
+:card_image: 0024.g7.svg
+:media_style: vector
 
 .. _euler-04-en:
 
@@ -22,6 +26,10 @@ Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)
 
 § 25. Case Where All Four Points Lie in a Straight Line
 -------------------------------------------------------
+
+.. picture:: 0024.g7.svg
+   :alt: Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H
+   :caption: **Tab. II, Fig. 7 (§ 25):** All four centers :g:`E <0024.g7:E>`, :g:`G <0024.g7:G>`, :g:`F <0024.g7:F>`, :g:`H <0024.g7:H>` lying along a single straight line :g:`EH <0024.g7:/ E H />`.
 
 *Case in which the four points are situated in a straight line* (`Tab. II, Fig. 7`). In this case therefore, since we have:
 
@@ -92,6 +100,14 @@ whence, because the feet :math:`P, Q, R, S` coincide at the midpoint of the base
 
 § 28. Ordering of the Collinear Points When a > c vs. a < c
 -----------------------------------------------------------
+
+.. picture:: 0024.g8.svg
+   :alt: Tab. II, Fig. 8 — Isosceles collinear ray O...E-G-F-H when a > c
+   :caption: **Tab. II, Fig. 8 (§§ 28–29):** Collinear ordering :g:`O <0024.g8:O>` :math:`\cdots` :g:`E <0024.g8:E>` – :g:`G <0024.g8:G>` – :g:`F <0024.g8:F>` – :g:`H <0024.g8:H>` when :math:`a > c`.
+
+.. picture:: 0024.g9.svg
+   :alt: Tab. II, Fig. 9 — Isosceles collinear ray O...H-F-G-E when a < c
+   :caption: **Tab. II, Fig. 9 (§§ 28–29):** Reversed collinear ordering :g:`O <0024.g9:O>` :math:`\cdots` :g:`H <0024.g9:H>` – :g:`F <0024.g9:F>` – :g:`G <0024.g9:G>` – :g:`E <0024.g9:E>` when :math:`a < c`.
 
 Here it is fitting to contemplate two cases according as :math:`a > c` or :math:`a < c`, for if :math:`a = c`, i.e. an equilateral triangle, all four points coalesce into one:
 
@@ -253,3 +269,10 @@ to resolve which, let an acute angle :math:`\alpha` be sought whose cosine is gi
    c = \frac{1}{3}\sqrt{71} - \frac{2}{3}\sqrt{5}\cos\frac{1}{3}\alpha;
 
 and thus **by the trisection of an angle** the problem will always be resolved expeditiously enough.
+
+.. toctree::
+   :hidden:
+
+   la
+   summary
+   notes

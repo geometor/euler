@@ -1,0 +1,18 @@
+:folio: 0007
+:page: 108
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+Folio 0007 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``108`` (top left, oldstyle numerals).
+- **Running header**: ``S O L V T I O`` (centered, letterspaced Roman capitals).
+- **Signature mark**: None.
+- **Catchword**: ``I. In-`` (bottom right: upright Roman ``I.``, italic ``In-``).
+- **Marginal cues**: None.
+- **Section starts**: Continuation of ``§ 10`` (final three distance equations ``FG^2``, ``FH^2``, ``GH^2`` and closing paragraph), ``§ 11`` (``11.``).
+- **Visual & compositorial observations**:
+  - **Newly observed 1767 printing slip (``§ 10``, eq. 6, confirmed at 2x zoom)**: Prints ``GH^2 = (AR - AS)^2 + RG - SH)^2.`` omitting the opening parenthesis ``(`` before ``RG - SH)`` (flagged ``[*sic*; lege (RG - SH)^2]``; ``la/02-six-distances-euler-line.rst`` silently supplied ``(``).
+  - **Newly observed 1767 printing slip (``§ 11``, confirmed at 2x zoom)**: In the numerator of ``AA = (-p^4 + 4ppq - 8pr)/16``, the fraction-size numeral before ``pr`` prints cleanly as ``3`` (``- 3pr``) rather than ``8`` (no trace of a left bowl; identical in cut to ``-p^3`` on the same line, whereas the preceding factor cleanly prints ``- 8r)``; flagged ``[*sic*; lege - 8pr]``).
+  - Faint ink speck sits above the ``e`` of ``aequaliter`` (line 4 of ``§ 11``); text clearly reads ``aequaliter``.
+  - Original 1767 orthography preserved: ``interualla``, ``quatuor``, ``vnde``, ``inuestiganda``, ``obseruandum``, ``vt``, ``vlla``, ``praerogatiua``, ``vllo``, ``nouas``, ``reuocaturus``.

@@ -1,0 +1,28 @@
+:folio: 0016
+:page: 117
+:language: la
+
+Philological Audit — Folio 0016 (p. 117)
+========================================
+
+- **Printed page**: ``117`` (recto, upper right).
+- **Running header**: ``P R O B L E M A T V M.`` (centered, spaced capitals).
+- **Quire signature**: ``P 3`` (centered bottom).
+- **Catchword**: ``erit`` (bottom right; matches first word on p. 118 / folio ``0017``).
+- **Marginalia**:
+
+  - ``Tab. II. / Fig. 6.`` in right margin beside ``vnde situs horum punctorum ... fig. 6.``.
+  - ``Fig. 7.`` in right margin beside ``25. Hoc ergo casu cum sit :``.
+
+- **Sections**:
+
+  - ``§ 23`` (conclusion): Six squared pairwise distances for the :math:`(5, 6, 7)` triangle, referencing ``Tab. II. Fig. 6.``.
+  - ``§ 24`` (complete): Numerical verification recovering :math:`R = \frac{1225}{24}`, :math:`Q = \frac{35}{3}`, :math:`P = 324`, :math:`p = 18, q = 107, r = 210`, and :math:`z^3 - 18zz + 107z - 210 = 0` with roots :math:`5, 6, 7`.
+  - Mid-page unit break (``.. unit-break:: solutio_facilis_1765/04-collinear-isosceles-casus``) immediately before the centered heading ``Casus quo quatuor puncta in directum sunt sita.``.
+  - ``§ 25`` (beginning; continues onto folio ``0017``): Collinear degeneration of the four centers, referencing ``Fig. 7.``.
+
+- **Visual errata & orthographic notes**:
+
+  - All numerical fractions and identities on p. 117 are mathematically exact with zero printing errors.
+  - Note printed ``ct`` ligatures in ``puncta`` and ``directum`` in the section heading, and baseline multiplication dots in ``35/3 . 18 = 5 . 6 . 7 = 210``.
+  - Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vnde``, ``vti``, ``inuenta``, ``assumtum``).

@@ -1,0 +1,51 @@
+:folio: 0012
+:page: 113
+:language: la
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+:signature: P
+
+Quodsi has formulas cum casu primo comparemus, deprehendimus esse:
+
+.. math::
+
+   AQ - AS = \frac{1}{2}(AP - AQ) \quad \text{et} \quad QF - SH = \frac{1}{2}(PE - QF)
+
+vnde manifestum est fore :math:`FH = \frac{1}{2}EF` ideoque :math:`FH^2 = \frac{rr}{16AA} - \frac{1}{9}(pp - 2q)`.
+
+.. rubric:: VI. *Inuestigatio distantiae punctorum* G *et* H.
+
+**17.** Pro hoc casu postremo habetur:
+
+.. math::
+
+   AR - AS &= \frac{c + b - a}{2} - \frac{1}{2}c = \frac{b - a}{2} \\
+   RG - SH &= \frac{2A}{a + b + c} - \frac{c(aa + bb - cc)}{8A} = \frac{(a + b)c^3 + (aa + bb)cc - (a + b)(aa + bb)c - (aa - bb)^2}{8(a + b + c)A}
+
+quarum binarum formularum quadrata si addantur reperitur sequens expressio:
+
+.. math::
+
+   GH^2 = \frac{abc}{16(a + b + c)^2 AA}
+   \left\{\begin{aligned}
+   &+ a^5 + a^4 b + ab^4 + abc^3 - 2a^3 bb - 2aab^3 \\
+   &+ b^5 + a^4 c + ac^4 + ab^3 c - 2a^3 cc - 2aac^3 \\
+   &+ c^5 + b^4 c + bc^4 + a^3 bc - 2b^3 cc - 2bbc^3
+   \end{aligned}\right\}
+
+quae per :math:`a + b + c` reducta abit in hanc:
+
+.. math::
+
+   GH^2 = \frac{abc}{16(a + b + c)AA}
+   \left\{\begin{aligned}
+   &+ a^4 + aabc - 2aabb \\
+   &+ b^4 + abbc - 2aacc \\
+   &+ c^4 + abcc - 2bbcc
+   \end{aligned}\right\}
+
+vnde facta substitutione colligitur
+
+.. math::
+
+   GH^2 &= \frac{r}{16pAA}(p^4 - 4ppq + 9pr) - \text{ [}\textit{sic}\text{; lege } =\text{] } \frac{r(p^3 - 4pq + 9r)}{16AA} \\
+   \text{seu} \quad GH^2 &= \frac{rr}{16AA} - \frac{r}{p}.

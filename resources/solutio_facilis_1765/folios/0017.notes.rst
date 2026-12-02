@@ -1,0 +1,24 @@
+:folio: 0017
+:page: 118
+:language: la
+
+Philological Audit — Folio 0017 (p. 118)
+========================================
+
+- **Printed page**: ``118`` (verso, upper left).
+- **Running header**: ``S O L V T I O`` (centered, spaced capitals).
+- **Quire signature**: None (verso leaf).
+- **Catchword**: ``lum`` (completing line-final ``triangu-`` → ``triangulum`` on p. 119 / folio ``0018``).
+- **Marginalia**: None.
+- **Sections**:
+
+  - ``§ 25`` (conclusion): Substitution :math:`g = f - h` yielding :math:`R, Q, P, QQ/R` and :math:`p, q, r` in terms of :math:`f, h`.
+  - ``§ 26`` (complete): Rescaling of the side-length cubic to :math:`y^3 - (4f - 3h)yy + f(5f - 6h)y - ff(2f - 3h) = 0` with double root :math:`y = f`, proving the reconstructed triangle is isosceles (:math:`a = b`).
+  - ``§ 27`` (beginning; continues onto folio ``0018``): Direct geometric solution of the isosceles case.
+
+- **Visual errata & orthographic notes**:
+
+  - **§ 27 (1767 printing slips)**: Two minor slips in the opening line: (1) section number ``27`` is printed without a trailing period; (2) ``solutu et facilis`` is printed with ``et`` instead of ``est`` (verified directly on the scan: plain ``et``, not ``eſt``). Annotated inline as ``et [*sic*; lege est]``.
+  - **§ 26**: ``quod fit isosceles`` verified on scan as ``fit`` (with full crossbar, matching ``facilis`` below, as distinct from ``ſit`` on p. 119 line 2).
+  - **Radical notation**: Throughout p. 118, the 1767 edition prints ``√ 3h(4f - 3h)`` without a horizontal vinculum overbar; rendered in modern LaTeX as :math:`\sqrt{3h(4f - 3h)}`.
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vnde``).

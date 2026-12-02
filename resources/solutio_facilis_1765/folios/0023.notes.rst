@@ -1,0 +1,18 @@
+:folio: 0023
+:page: 571
+:language: la
+
+Philological Audit — Folio 0023 (p. 571)
+========================================
+
+- **Printed page**: ``571`` (recto, upper right; end-of-volume Table of Contents of *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI, pro anno MDCCLXV, published MDCCLXVII).
+- **Running header**: Typographic fleuron ornament ``) 0 (`` flanked by scrollwork (centered).
+- **Quire signature**: ``Cccc 2`` (centered bottom).
+- **Catchword**: *Phy-* (italic, bottom right; catching *Physico-Mathematica.* on verso p. 572).
+- **Marginalia**: None. Horizontal printer's rule separates ``INDEX / COMMENTARIORVM`` from ``Mathematica.``.
+- **Sections**: Complete ``Mathematica.`` class of the volume ``INDEX COMMENTARIORVM``, listing all eight mathematical memoirs in Tom. XI (all authored by Leonhard Euler), including our treatise at entry 4 (``p. 103``).
+- **Visual errata & orthographic notes**:
+
+  - **Orthographic variant**: Entry 4 prints ``quorundam`` (with ``n``), whereas the memoir's own title page (p. 103) uses ``quorumdam`` (with ``m``); preserved diplomatically.
+  - **Pagination abbreviations**: Entries 1, 2, 5, 6, 7, 8 use ``pag.``, whereas entries 3 and 4 use ``p.``; preserved verbatim.
+  - **Typography**: Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``COMMENTARIORVM``, ``vsu``, ``noui``, ``soluendo``, ``Obseruationes``). Author attribution ``L. Euleri`` / ``Eiusdem`` printed in italic.

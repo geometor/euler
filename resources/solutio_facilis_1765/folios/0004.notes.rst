@@ -1,0 +1,24 @@
+:folio: 0004
+:page: 105
+:unit: solutio_facilis_1765/01-four-centers
+:signature: O
+
+Folio 0004 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``105`` (top right, oldstyle numerals).
+- **Running header**: ``P R O B L E M A T V M .`` (centered, letterspaced Roman capitals with trailing period).
+- **Signature mark**: ``O`` (centered at foot); volume norm ``Tom. XI. Nou. Comm.`` at bottom left.
+- **Catchword**: ``vnde`` (bottom right).
+- **Marginal cues**: Right margin beside the final sentence of ``§ 5`` (two lines): ``Tab. II.`` / ``Fig. 1.``.
+- **Section starts**: Continuation of ``§ 4`` (``guli. In tertia figura...``), ``§ 5`` (``5.``), printed centered subheading ``I. Pro intersectione perpendiculorum E.``, ``§ 6`` (``6.``).
+- **Visual & compositorial observations**:
+  - ``In tertia figura...`` runs directly on the same line after ``guli.`` as part of a single paragraph in ``§ 4`` (the existing ``la/01-four-centers.rst`` introduced a paragraph break here).
+  - Greek lowercase letters ``α, β, γ`` paired with upright Roman capitals in ``Aα, Bβ, Cγ``.
+  - ``§ 5`` ends ``terna trianguli latera;`` with a semicolon before the displayed side definitions ``AB = c; AC = b et BC = a``.
+  - **Area notation**: Throughout the 1767 edition, Euler prints the triangle area as upright Roman capital ``A`` (``= A``, ``AA = ...``, ``AM.BC = A``, ``AM = 2A/a``), typographically identical to vertex ``A``; this diplomatic folio preserves ``A`` faithfully (while ``la/`` distinguishes area as ``\mathcal{A}``).
+  - No trailing period appears after the second ``AA = ... - c^4)`` display line; ``seu`` stands flush left at the start of that display line.
+  - Printed subheading ``I. Pro intersectione perpendiculorum E.`` (``I.`` and ``E.`` upright Roman, Latin phrase italic) stands centered directly above ``6.``.
+  - Multiplication dot in ``\frac{1}{2}AM.BC = A`` is printed as a baseline period; rendered canonically as ``\cdot`` in LaTeX math.
+  - Page ends mid-sentence after the comma in ``erit AM = 2A/a,`` (continues directly with ``vnde`` on folio ``0005``).
+  - Original 1767 orthography preserved: ``assumtum``, ``vti``, ``inuestigo``.

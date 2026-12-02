@@ -1,0 +1,21 @@
+:folio: 0002
+:page: 103
+:unit: solutio_facilis_1765/01-four-centers
+
+Folio 0002 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``103`` (top right, oldstyle numerals).
+- **Running header**: None (memoir opening page; top center occupied by typographic floral headpiece ornament).
+- **Signature mark**: None.
+- **Catchword**: ``tisfa-`` (completing ``sa-`` at the end of the final line across the turn to p. 104).
+- **Marginal cues**: None.
+- **Section starts**: Memoir title, ``§ 1`` (centered ``1.`` above two-line drop-cap ``I``), ``§ 2`` (inline paragraph opener ``2.``).
+- **Visual & compositorial observations**:
+  - Typographic floral headpiece ornament (``0002.g1.png``, ``bbox: [555, 221, 388, 99]``) centered at top: a central 12-petal rosette flanked symmetrically by scrolled printer's flowers and tiny terminal florets.
+  - Title set in three centered lines of Roman capitals preserving epigraphic ``V`` for ``U``: ``SOLVTIO FACILIS`` / ``PROBLEMATVM QVORVMDAM GEOMETRI-`` / ``CORVM DIFFICILLIMORVM.``.
+  - Author line set as centered Roman ``Auctore`` (with ``ct`` ligature) above ``L. EVLERO.`` (upright ``L.``, letterspaced italic capitals ``EVLERO.`` with ``V``).
+  - Article ``1.`` is centered on its own line (without ``§``) above a two-line Roman drop-cap ``I`` in ``In omni triangulo...``; the four notable points follow as an indented numbered list ``1.``–``4.``.
+  - Long-s (``ſ``) modernized to ``s`` throughout; ``ct`` ligatures (``Auctore``, ``puncta``, ``rectarum``, ``ductae``, ``punctum``, ``puncto``, ``punctis``) expanded silently. Original 1767 orthography preserved: ``quatuor``, ``grauitatis``, ``euidens``, ``vno``, ``eueniat``.
+  - Eighteenth-century thin spaces before commas and semicolons normalized to standard punctuation spacing.
+  - Final line ends mid-word with ``sa-`` (healed with ``tisfacient.`` on folio ``0003``).

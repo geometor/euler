@@ -1,6 +1,11 @@
-:type: summary
-:title: Euler (1765) §§ 1–9 — Summary
 :layout: book
+:type: summary
+:canonical_id: §§ 1–9 (Summary)
+:breadcrumb_title: Summary
+:order: 1
+:folios: 0002, 0003, 0004, 0005, 0006
+:page: 103–107
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _euler-01-summary:
 

@@ -1,0 +1,21 @@
+:folio: 0003
+:page: 104
+:unit: solutio_facilis_1765/01-four-centers
+
+Folio 0003 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``104`` (top left, oldstyle numerals).
+- **Running header**: ``S O L V T I O`` (centered, letterspaced Roman capitals).
+- **Signature mark**: None.
+- **Catchword**: ``guli.`` (completing ``trian-`` at the end of the final line across the turn to p. 105).
+- **Marginal cues**: Left margin beside the opening of ``§ 4`` (three lines): ``Tab. II.`` / ``Fig. 1. 2.`` / ``3. 4.``.
+- **Section starts**: Continuation of ``§ 2`` (``tisfacient. ...``), ``§ 3`` (``3.``), ``§ 4`` (``4.``).
+- **Visual & compositorial observations**:
+  - Continuation from p. 103 heals ``sa-`` + ``tisfacient.`` into ``satisfacient.``.
+  - In ``§ 4``, the 1767 witness prints inline parenthetical ``(fig. 1.)`` with lowercase ``f`` inside ``in primo scilicet (fig. 1.)``.
+  - **Verified 1767 printing slip (``§ 4``)**: prints ``AM, BN et CN`` where the third altitude from ``C`` to ``AB`` is ``CP`` (flagged ``[*sic*; lege CP]``; ``N`` already names the foot of the altitude from ``B`` on ``AC``).
+  - **Compositorial detail (``§ 4``, line 4)**: ``normales`` breaks across lines as ``sunt nor`` / ``males,`` with an omitted line-end hyphen.
+  - Geometric point labels are set in upright Roman capitals (``ABC``, ``AM``, ``BN``, ``CN``, ``E``, ``F``) while midpoint labels ``a, b, c`` in ``Aa, Bb et Cc`` are italic lowercase.
+  - Long-s (``ſ``) modernized to ``s``; original 1767 orthography preserved: ``resolui``, ``quicunque``, ``vt``, ``perueniatur``, ``cauendum``, ``leuis``, ``vbi``, ``commemoraui``, ``grauitatis``.
+  - Final line ends mid-word with ``trian-`` (healed with ``guli.`` on folio ``0004``).

@@ -1,0 +1,50 @@
+:folio: 0021
+:page: 122
+:language: la
+:unit: solutio_facilis_1765/04-collinear-isosceles-casus
+
+sit iam :math:`ee = ff = 2` et :math:`kk = 7`; fietque
+
+.. math::
+
+   p = 5\sqrt{3}; \quad q = 23, \quad \text{et} \quad r = 10\sqrt{3}
+
+et latera trianguli quaesiti erunt radices huius aequationis cubicae :math:`z^3 - 5zz\sqrt{3} + 23z - 10\sqrt{3} = 0`, quae posito ;
+
+.. math::
+
+   z = \frac{y}{\sqrt{3}} \quad \text{abit in} \quad y^3 - 15yy + 69y - 90 = 0
+
+cuius vna radix est :math:`y = 6`, vnde binae reliquae sunt
+
+.. math::
+
+   y = \frac{9 + \sqrt{21}}{2} \quad \text{et} \quad y = \frac{9 - \sqrt{21}}{2}
+
+sicque trianguli quaesiti latera sunt :
+
+.. math::
+
+   a = \frac{3\sqrt{3} + \sqrt{7}}{2}; \quad b = \frac{3\sqrt{3} - \sqrt{7}}{2}; \quad c = 2\sqrt{3}.
+
+33\. Verum etiam generalius manente :math:`ee = ff` quomodocunque accipiatur :math:`k`, si ponatur :math:`z = \frac{y}{\sqrt{3(4ff - kk)}}` habetur haec aequatio resoluenda :
+
+.. math::
+
+   y^3 - 3(kk - ff)yy + 3(k^4 - ffkk - 3f^4)y - 9ff(kk - 3ff)(kk - ff) = 0
+
+cui primo satisfacit :math:`y = 3ff`, et duae reliquae radices ex hac aequatione
+
+.. math::
+
+   yy - 3(kk - 2ff)y + 3(kk - 3ff)(kk - ff) = 0
+
+quae sunt :math:`y = \frac{3(kk - 2ff) \pm k\sqrt{3(4ff - kk)}}{2}` sicque tria latera trianguli quaesiti fiunt :
+
+.. math::
+
+   \begin{aligned}
+   a &= \frac{(kk - 2ff)\sqrt{3}}{2\sqrt{(4ff - kk)}} + \frac{1}{2}k \\
+   b &= \frac{(kk - 2ff)\sqrt{3}}{2\sqrt{(4ff - kk)}} - \frac{1}{2}k \\
+   c &= \frac{ff\sqrt{3}}{\sqrt{(4ff - kk)}}.
+   \end{aligned}

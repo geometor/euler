@@ -1,9 +1,13 @@
-:order: 3
-:title: Euler (1765) §§ 19–24 — Inverse Reconstruction Problem & Side-Length Cubic
 :layout: book
-:folio: § 19
-:folios: § 19, § 19 (cont.), § 21 (cont.), § 23 (cont.)
-:excerpt: Reduction of the inverse triangle reconstruction problem from given centers (E, F, G, H) to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and the integer benchmark triangle (5, 6, 7) (pp. 114–118).
+:canonical_id: §§ 19–24
+:breadcrumb_title: §§ 19–24
+:order: 3
+:folios: 0013, 0014, 0015, 0016
+:page: 114–117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6).
+:card_image: 0024.g6.svg
+:media_style: vector
 
 .. _euler-03-en:
 
@@ -53,7 +57,11 @@ and :math:`4\mathcal{A}^2 = \frac{PQ^2}{R}`, and our six intervals will be so ex
 
 Since therefore any three of these four points—provided one does not take the collinear triad :math:`E, F`, and :math:`H`—already contain the determination of the fourth, a single problem results, which runs as follows.
 
-**Problem** (`Tab. II, Fig. 5`). *Given in position these four points assignable in any triangle—1° the intersection of the perpendiculars drawn from the several angles upon the opposite sides* :math:`E`, *2° the center of gravity* :math:`F`, *3° the center of the inscribed circle* :math:`G`, *and 4° the center of the circumscribed circle* :math:`H`—*to construct the triangle.*
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — The four triangle centers E, F, G, H with collinear Euler line E-F-H
+   :caption: **Tab. II, Fig. 5 (§ 20):** Given the positions of :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>`, :g:`H <0024.g5:H>` linked by segments :g:`GH <0024.g5:/ G H />` :math:`= f`, :g:`FH <0024.g5:/ F H />` :math:`= g`, :g:`FG <0024.g5:/ F G />` :math:`= h`, to reconstruct the triangle.
+
+**Problem** (`Tab. II, Fig. 5`). *Given in position these four points assignable in any triangle—1° the intersection of the perpendiculars drawn from the several angles upon the opposite sides* :g:`E <0024.g5:E>`, *2° the center of gravity* :g:`F <0024.g5:F>`, *3° the center of the inscribed circle* :g:`G <0024.g5:G>`, *and 4° the center of the circumscribed circle* :g:`H <0024.g5:H>`—*to construct the triangle.*
 
 Which problem we shall be able to resolve concisely enough from the properties of these points elicited thus far.
 
@@ -120,6 +128,10 @@ whose three roots will give the three sides of the sought triangle, whereby its 
 
    EF^2 = \frac{155}{72}; \quad EG^2 = \frac{11}{8}; \quad EH^2 = \frac{155}{32}; \quad FG^2 = \frac{1}{9}; \quad FH^2 = \frac{155}{288}; \quad GH^2 = \frac{35}{32},
 
+.. picture:: 0024.g6.svg
+   :alt: Tab. II, Fig. 6 — Configuration of E, F, G, H for Euler's (5, 6, 7) benchmark triangle
+   :caption: **Tab. II, Fig. 6 (§ 23):** Configuration of :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` for Euler's integer benchmark triangle :math:`(a, b, c) = (5, 6, 7)`.
+
 whence the position of these points comes forth such as is represented in `Tab. II, Fig. 6`. Since therefore we have:
 
 .. math::
@@ -152,3 +164,10 @@ and hence this cubic equation arises:
    z^3 - 18z^2 + 107z - 210 = 0,
 
 whose three roots are manifestly :math:`5, 6, 7`, which are the very three sides of the satisfying triangle.
+
+.. toctree::
+   :hidden:
+
+   la
+   summary
+   notes

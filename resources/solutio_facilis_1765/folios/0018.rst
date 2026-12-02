@@ -1,0 +1,25 @@
+:folio: 0018
+:page: 119
+:language: la
+:unit: solutio_facilis_1765/04-collinear-isosceles-casus
+
+lum in duas partes similes necessario secet , ideoque triangulum sit isosceles. Posito autem statim a principio :math:`b = a`, fit :math:`A = \frac{1}{4}c\sqrt{(4aa - cc)}` et :math:`AP = AQ = AR = AS = \frac{1}{2}c`, tum vero
+
+.. math::
+
+   PE = \frac{c^3}{4A}; \quad QF = \frac{2A}{3c}; \quad RG = \frac{2A}{2a + c}; \quad SH = \frac{c(2aa - cc)}{8A}
+
+vnde ob puncta :math:`P, Q, R, S` coincidentia in basis puncto medio, quod sit :math:`O`, interualla inter haec puncta erunt :
+
+.. math::
+
+   \begin{aligned}
+   OF - OE &= \frac{2(aa - cc)}{3\sqrt{(4aa - cc)}}; \quad OG - OE = \frac{c(a - c)}{\sqrt{(4aa - cc)}}; \quad OH - OE = \frac{aa - cc}{\sqrt{(4aa - cc)}} \\
+   OF - OG &= \frac{(a - c)(2a - c)}{3\sqrt{(4aa - cc)}}; \quad OH - OF = \frac{aa - cc}{3\sqrt{(4aa - cc)}}; \quad OH - OG = \frac{a(a - c)}{\sqrt{(4aa - cc)}}.
+   \end{aligned}
+
+28\. Hic duos casus contemplari conuenit prout fuerit vel :math:`a > c` vel :math:`a < c`, nam si :math:`a = c`, seu triangulum aequilaterum, omnia quatuor puncta in vnum coalescunt ;
+
+I\. Si :math:`a > c` puncta erunt disposita vti fig. 8. [*in marg.:* Tab. II. Fig. 8.] refert , vbi est :math:`HF = \frac{1}{3}EH` seu :math:`EF = \frac{2}{3}EH` et :math:`EG < \frac{1}{2}EH` hocque casu punctum basis medium :math:`O` in recta :math:`HE` producta vltra :math:`E` cadit: vt sit :math:`OE = \frac{cc}{2\sqrt{(4aa - cc)}}`.
+
+II\. Si :math:`a < c`, puncta erunt disposita vti fig. 9. [*in marg.:* Fig. 9.] refert , vbi est iterum :math:`HF = \frac{1}{3}EH` seu :math:`EF = \frac{2}{3}EH` at :math:`EG > \frac{1}{2}EH` Hoc autem casu punctum basis medium :math:`O` in recta :math:`EH` producta vltra :math:`H` cadit; vt sit

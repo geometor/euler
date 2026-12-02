@@ -9,7 +9,8 @@ the Swiss mathematician whose 1765 memoir discovered the Euler line connecting t
 - **Organization**: `geometor` (`GEOMETOR`)
 - **Package**: `geometor.euler` (`src/geometor/euler/`)
 - **Archetype**: `codex`
-- **Work**: *Solutio facilis problematum quorumdam geometricorum difficillimorum* — Leonhard Euler
+- **Work**: *Solutio facilis problematum quorumdam geometricorum difficillimorum* (E325, Petropoli 1767) — Leonhard Euler
+- **Archival Edition**: `resources/solutio_facilis_1765/` (`24` canonical 1767 scans `0001`–`0024`, `9` calibrated *Tab. II* `.euclid-graphic` SVGs `0024.g1..g9.svg`, `3` inverted archival plates `0001.g1.png`, `0002.g1.png`, `0024.g0.png`, assembled via `src/geometor/euler/assemble.py` & `publish assemble`)
 
 ---
 

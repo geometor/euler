@@ -1,0 +1,53 @@
+:folio: 0015
+:page: 116
+:language: la
+:unit: solutio_facilis_1765/03-reconstruction-cubic
+
+.. math::
+
+   GH = f, \quad FH = g \quad \text{et} \quad FG = h
+
+nouimusque fore :math:`EF = 2g` et :math:`EH = 3g`, itemque
+
+.. math::
+
+   EG = \sqrt{(6gg + 3hh - 2ff)}.
+
+Nunc igitur statim habemus has tres aequationes
+
+.. math::
+
+   \begin{aligned}
+   \text{I.} \quad & ff = \frac{1}{4}R - Q \\
+   \text{II.} \quad & gg = \frac{1}{4}R - \frac{1}{18}P + \frac{4}{9}Q + \frac{2QQ}{9R} \\
+   \text{III.} \quad & hh = \frac{1}{36}P - \frac{8}{9}Q + \frac{6QQ}{9R} \quad [\text{*sic*; lege } \frac{5QQ}{9R}]
+   \end{aligned}
+
+ex quarum resolutione colligimus :
+
+.. math::
+
+   \begin{aligned}
+   R &= \frac{4f^4}{3gg + 6hh - 2ff}; \quad Q = \frac{3ff(ff - gg - 2hh)}{3gg + 6hh - 2ff} \\
+   \text{et } P &= \frac{27f^4}{3gg + 6hh - 2ff} - 12ff - 15gg + 6hh
+   \end{aligned}
+
+vnde fit :math:`\frac{QQ}{R} = \frac{9(ff - gg - 2hh)^2}{4(3gg + 6hh - 2ff)}`.
+
+22\. His valoribus inuentis inuestigentur tres sequentes expressiones :
+
+.. math::
+
+   p = \sqrt{P}, \quad q = \frac{1}{4}P + 2Q + \frac{QQ}{R}, \quad \text{et} \quad r = Q\sqrt{P}
+
+indeque formetur haec aequatio cubica :
+
+.. math::
+
+   z^3 - pzz + qz - r = 0
+
+cuius tres radices dabunt tria latera trianguli quaesiti , quo pacto eius constructio facillima habetur.
+
+.. rubric:: Exemplum.
+
+23\. Sumtis lateribus trianguli :math:`a = 5`, :math:`b = 6` et :math:`c = 7`, vt sit area :math:`A = 6\sqrt{6}`, inde colliguntur distantiae quaternorum punctorum :

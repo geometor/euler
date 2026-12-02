@@ -1,0 +1,26 @@
+:folio: 0024
+:page: Tab. II
+:language: la
+
+Philological Audit — Folio 0024 (Tab. II)
+=========================================
+
+- **Printed plate**: Folding copperplate ``Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II.`` (engraved script header at upper right; scan dimensions ``2133×2142`` px).
+- **Running header / signature / catchword**: None (unpaginated folding copperplate bound at end of volume).
+- **Figures**: Nine engraved geometric diagrams illustrating *Solutio facilis problematum quorumdam geometricorum difficillimorum* (pp. 103–123):
+
+  - ``0024.g0`` (``plate_sheet``): Full cropped copperplate sheet (``publish_png: true``, ``invert_png: true``).
+  - ``0024.g1`` (``Fig. 1.``): Acute triangle :math:`ABC` with altitudes :math:`AM, BN, CP` concurrent at orthocenter :math:`E`.
+  - ``0024.g2`` (``Fig. 2.``): Triangle :math:`ABC` with medians :math:`Aa, Bb, Cc` concurrent at centroid :math:`F`, solid perpendicular :math:`FQ`, and dashed altitude :math:`CP`.
+  - ``0024.g3`` (``Fig. 3.``): Triangle :math:`ABC` with angle bisectors :math:`A\alpha, B\beta, C\gamma` concurrent at incenter :math:`G` and solid perpendicular :math:`GR`.
+  - ``0024.g4`` (``Fig. 4.``): Triangle :math:`ABC` with perpendicular bisectors :math:`SH, TH, VH` concurrent at circumcenter :math:`H` and dashed altitudes :math:`AM, CP`.
+  - ``0024.g5`` (``Fig. 5.``): The **Euler Line** — collinear :math:`E, F, H` (:math:`EF = 2FH`) with incenter :math:`G` and solid segments :math:`EG, FG, HG`.
+  - ``0024.g6`` (``Fig. 6.``): Obtuse flat triangle :math:`EFGH` for Euler's :math:`(5, 6, 7)` benchmark (§ 23), with :math:`G` below :math:`EFH`.
+  - ``0024.g7`` (``Fig. 7.``): Horizontal collinear line :math:`E-G-F-H` with vertical tick marks for the isosceles case (§ 25).
+  - ``0024.g8`` (``Fig. 8.``): Collinear ray from base midpoint :math:`O` with dashed :math:`OE` and solid :math:`E-G-F-H` (:math:`a > c`, :math:`EG < \frac{1}{2}EH`, §§ 28–29).
+  - ``0024.g9`` (``Fig. 9.``): Collinear ray from base midpoint :math:`O` with dashed :math:`OH` and solid :math:`H-F-G-E` (:math:`a < c`, :math:`EG > \frac{1}{2}EH`, §§ 28–29).
+
+- **Engraving & calibration notes**:
+
+  - The copperplate shows faint vertical fold creases and light edge-tanning along the right and bottom borders, trimmed cleanly in ``0024.g0.png``.
+  - All nine diagrams are calibrated pixel-for-pixel from ``0024.g1.png``–``0024.g9.png`` into 5-layer ``.euclid-graphic`` vector SVGs snapping exact mathematical incidences (altitude concurrency at :math:`E`, median concurrency at :math:`F`, bisector concurrency at :math:`G`, perpendicular-bisector concurrency at :math:`H`, orthogonal feet :math:`P, Q, R, S, M, N`, and exact collinear Euler line :math:`EF = 2FH`).

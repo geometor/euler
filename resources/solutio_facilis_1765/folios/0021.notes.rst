@@ -1,0 +1,23 @@
+:folio: 0021
+:page: 122
+:language: la
+
+Philological Audit — Folio 0021 (p. 122)
+========================================
+
+- **Printed page**: ``122`` (verso, upper left).
+- **Running header**: ``S O L V T I O`` (centered, spaced capitals).
+- **Quire signature**: None (verso leaf).
+- **Catchword**: ``34. Re-`` (bottom right; matches ``34. Reliquis ...`` on p. 123 / folio ``0022``).
+- **Marginalia**: None.
+- **Sections**:
+
+  - ``§ 32`` (conclusion): Numerical example :math:`ee = ff = 2, kk = 7` yielding :math:`y^3 - 15yy + 69y - 90 = 0` with rational root :math:`y = 6` and triangle sides :math:`\frac{3\sqrt{3}\pm\sqrt{7}}{2}, 2\sqrt{3}`.
+  - ``§ 33`` (complete): General factorization for any :math:`k` when :math:`ee = ff`, with explicit closed-form root :math:`y = 3ff` and quadratic factor giving closed-form radical side lengths :math:`a, b, c`.
+
+- **Visual errata & orthographic notes**:
+
+  - All algebraic formulas and numerical results on p. 122 are 100% mathematically exact (independently confirming that the ``4(ff - kk)`` in the denominator of :math:`r` on p. 121 was a typesetter transposition for ``(4ff - kk)``).
+  - Note the printed semicolon after ``quae posito ;`` on line 6 before the displayed substitution :math:`z = \frac{y}{\sqrt{3}}`.
+  - Radical notation prints ``√ 3(4ff - kk)`` without overbars; rendered cleanly as :math:`\sqrt{3(4ff - kk)}`.
+  - Long ``ſ`` modernized to ``s``; 1767 orthography preserved (``vna``, ``vnde``, ``resoluenda``).

@@ -1,0 +1,16 @@
+:folio: 0022
+:page: 123
+:language: la
+:unit: solutio_facilis_1765/04-collinear-isosceles-casus
+:signature: Q 2
+
+34\. Reliquis casibus negotium non tam facile expeditur , quia aequatio cubica factores non admittit. Quod vt exemplo ostendatur sit :math:`ee = 3`, :math:`ff = 2` et :math:`kk = 9`; vnde trianguli latera sunt radices huius aequationis cubicae :math:`z^3 - zz\sqrt{71} + 22z - 2\sqrt{71} = 0`; ad quam resoluendam quaeratur angulus :math:`\alpha`, cuius cosinus sit :math:`= +\sqrt{\frac{71}{75}}` [*sic*; lege :math:`+\sqrt{\frac{71}{125}}`], qui erit acutus, quo inuento latera trianguli erunt :
+
+.. math::
+
+   \begin{aligned}
+   a &= \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cdot\cos.\left(60^\circ - \frac{1}{3}\alpha\right) \quad \text{et} \quad c = \frac{1}{3}\sqrt{71} - \frac{2}{3}\sqrt{5}\cdot\cos.\frac{1}{3}\alpha \\
+   b &= \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cdot\cos.\left(60^\circ + \frac{1}{3}\alpha\right)
+   \end{aligned}
+
+vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 36''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.

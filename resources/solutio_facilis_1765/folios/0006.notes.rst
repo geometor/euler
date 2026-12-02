@@ -1,0 +1,21 @@
+:folio: 0006
+:page: 107
+:unit: solutio_facilis_1765/01-four-centers
+:signature: O 2
+
+Folio 0006 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``107`` (top right, oldstyle numerals).
+- **Running header**: ``P R O B L E M A T V M .`` (centered, letterspaced Roman capitals with trailing period).
+- **Signature mark**: ``O 2`` (centered at foot).
+- **Catchword**: ``FG²`` (bottom right, with heavily inked superscript ``2``).
+- **Marginal cues**: Right margin beside subheading ``IV.`` and opening of ``§ 9`` (two lines): ``Tab. II.`` / ``Fig. 4.``.
+- **Section starts**: Continuation of ``§ 8`` (``datur, ibi hoc latus...``), subheading ``IV. Pro centro circuli circumscripti H.``, ``§ 9`` (``9.``), **mid-page unit break** (``.. unit-break:: solutio_facilis_1765/02-six-distances-euler-line``), ``§ 10`` (``10.``).
+- **Visual & compositorial observations**:
+  - Continuation from p. 106 heals ``rescin-`` + ``datur,`` into ``rescindatur,``.
+  - Small ink blot/smudge touches the left stroke of ``A`` in ``AS = \frac{1}{2}c.`` (line 2 of ``§ 9``).
+  - Semicolons precede the displayed formulas in ``vnde fit;`` (``§ 9``) and ``erit enim;`` (``§ 10``).
+  - In ``§ 9``, a flush-left line break separates the short line ``sicque colligitur HS = ...`` from ``Quare situs puncti H...``.
+  - **Newly observed 1767 printing slip (``§ 10``, eq. 3, confirmed at 2x zoom)**: Prints ``(PE - SH)^3`` with superscript ``3`` instead of ``2`` (flagged ``[*sic*; lege (PE - SH)^2]``; ``la/02-six-distances-euler-line.rst`` silently read ``^2``).
+  - Original 1767 orthography preserved: ``vnde``, ``interuallo``, ``vt``, ``Iuncta``.

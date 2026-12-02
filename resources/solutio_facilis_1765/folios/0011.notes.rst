@@ -1,0 +1,20 @@
+:folio: 0011
+:page: 112
+:unit: solutio_facilis_1765/02-six-distances-euler-line
+
+Folio 0011 — Philological & Compositorial Audit
+===============================================
+
+- **Printed page**: ``112`` (top left, oldstyle numerals).
+- **Running header**: ``S O L V T I O`` (centered, letterspaced Roman capitals).
+- **Signature mark**: None.
+- **Catchword**: ``Quod-`` (bottom right, anticipating ``Quodsi`` at top of p. 113).
+- **Marginal cues**: None.
+- **Section starts**: Subheading ``IV. Inuestigatio distantiae punctorum F et G.``, ``§ 15`` (``15.``), subheading ``V. Inuestigatio distantiae punctorum F et H.``, ``§ 16`` (``16.``; continues onto p. 113).
+- **Visual & compositorial observations**:
+  - **Newly observed 1767 printing slip #1 (``§ 15``, line 1)**: Prints ``AQ - AR = (3cc + bb - aa)/(6c) - (c - b + a)/2`` with reversed inner signs in ``AR`` (same slip as ``§ 13``, p. 110; flagged ``[*sic*; lege c + b - a]``; the simplified RHS ``(3(a - b)c - aa + bb)/(6c)`` is exact; ``la/02-six-distances-euler-line.rst`` printed ``c - b + a`` without flagging).
+  - **Verified 1767 printing slip #2 (``§ 15``, line 2)**: Prints ``GF - RG`` instead of ``QF - RG`` (flagged ``[*sic*; lege QF - RG]``). In the denominator of the second fraction ``2A/(a + b + c)``, the ``c`` is slightly over-inked at its upper hook (confirmed ``c`` at 2x zoom).
+  - In ``FG^2``, the compositor's 3-line metal brace pair ``{ ... }`` encloses rows 1–3 while the remaining three cubic terms ``+ ac^3`` / ``+ b^3c`` / ``+ bc^3.`` hang directly beneath column 2.
+  - No trailing period appears at the end of ``FG^2 = (-p^3 + 5pq - 18r)/(9p)`` near the right margin.
+  - At the far right of ``§ 16`` (``QF - SH``), the superscript ``2`` in ``-(aa - bb)^2`` is heavily inked.
+  - Original 1767 orthography preserved: ``Inuestigatio``, ``inuentis``, ``inuenta``.
