@@ -1,6 +1,7 @@
 :layout: book
 :type: la
 :language: la
+:title: §§ 1–9
 :canonical_id: §§ 1–9
 :breadcrumb_title: §§ 1–9
 :order: 1
@@ -10,8 +11,8 @@
 
 .. _euler-01-la:
 
-Pars I: Quatuor Puncta Notabilia et Coordinatae Orthogonales (§§ 1–9)
-=====================================================================
+§§ 1–9
+======
 
 .. rst-class:: latin-source
 

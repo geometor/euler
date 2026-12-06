@@ -18,7 +18,7 @@ src.geometor.euler.assemble
      (GEOMETOR semantic English with ``:g:`` & ``euclid:`` InterSphinx wiring), ``la.rst``
      (de-paginated 1767 Latin compiled straight from ``folios/0002.rst``–``0024.rst`` with
      ``.. unit-break::`` splitting and cross-folio hyphenation healing), ``summary.rst``, and
-     ``notes.rst`` (with deterministic GitHub folio provenance tables).
+     ``notes.rst`` (with compact GitHub provenance colophon via ``render_provenance_colophon``).
    - All 9 calibrated ``Tab. II`` ``.euclid-graphic`` vector SVGs (``0024.g1.svg``–``0024.g9.svg``)
      and 3 inverted archival raster plates (``0001.g1.png``, ``0002.g1.png``, ``0024.g0.png``).
 

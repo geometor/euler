@@ -1,6 +1,7 @@
 :layout: book
 :type: la
 :language: la
+:title: §§ 25–34
 :canonical_id: §§ 25–34
 :breadcrumb_title: §§ 25–34
 :order: 4
@@ -10,8 +11,8 @@
 
 .. _euler-04-la:
 
-Pars IV: De Casu Collineari, Triangulo Isoscele et Casu Irreducibili (§§ 25–34)
-===============================================================================
+§§ 25–34
+========
 
 .. rst-class:: latin-source
 

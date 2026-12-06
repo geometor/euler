@@ -1,6 +1,7 @@
 :layout: book
 :type: la
 :language: la
+:title: §§ 10–18
 :canonical_id: §§ 10–18
 :breadcrumb_title: §§ 10–18
 :order: 2
@@ -10,8 +11,8 @@
 
 .. _euler-02-la:
 
-Pars II: Functiones Symmetricae, Sex Distantiae Mutuae et Linea Euleriana (§§ 10–18)
-====================================================================================
+§§ 10–18
+========
 
 .. rst-class:: latin-source
 
