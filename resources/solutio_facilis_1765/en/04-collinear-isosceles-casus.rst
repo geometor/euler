@@ -1,27 +1,25 @@
 :order: 4
-:title: Euler (1765) §§ 25–34 — Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis
+:title: Sections 25–34
 :layout: book
-:folio: § 25
-:folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
-:excerpt: Degenerate collinearity of all four centers along the Euler line forcing an isosceles triangle, classification of the four positional regimes, symmetric parameterization by (EG, GH, EH), reality diorismos inequalities, and angle trisection in the casus irreducibilis (pp. 117–123).
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:excerpt: Collinear & Isosceles Cases — Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9).
 
 .. _euler-04-en:
 
-==================================================================================
-Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)
-==================================================================================
+Sections 25–34
+==============
 
-.. rubric:: Leonhard Euler — *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 117–123)
+.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 117–123)
 
-.. contents:: Sections in This Chapter
+.. contents:: Sections
    :local:
    :depth: 2
    :backlinks: none
 
 .. _euler-en-s25:
 
-§ 25. Case Where All Four Points Lie in a Straight Line
--------------------------------------------------------
+§ 25. Case Where the Four Points Are Situated in a Straight Line
+----------------------------------------------------------------
 
 .. picture:: 0024.g7.svg
    :alt: Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H
@@ -49,8 +47,8 @@ and therefore :math:`\frac{Q^2}{R} = \frac{9h^2(2f - 3h)^2}{4(f - 3h)^2}`. From 
 
 .. _euler-en-s26:
 
-§ 26. Double Root of the Cubic and Isosceles Necessity
-------------------------------------------------------
+§ 26
+----
 
 Since now the roots of this cubic equation :math:`z^3 - pz^2 + qz - r = 0` furnish the three sides :math:`a, b, c` of the sought triangle, in order to render it neater let us set
 
@@ -72,8 +70,8 @@ whose roots are manifestly :math:`f, f`, and :math:`2f - 3h`. Wherefore the side
 
 .. _euler-en-s27:
 
-§ 27. Direct Verification on an Isosceles Triangle
---------------------------------------------------
+§ 27
+----
 
 Now this case is also easy to solve in itself, since that straight line on which the given points lie necessarily cuts the triangle into two similar halves, and therefore the triangle becomes isosceles. Indeed, setting :math:`b = a` right from the start, we obtain :math:`\mathcal{A} = \tfrac{1}{4}c\sqrt{4a^2 - c^2}` and :math:`AP = AQ = AR = AS = \tfrac{1}{2}c`, and further:
 
@@ -94,8 +92,8 @@ whence, because the feet :math:`P, Q, R, S` coincide at the midpoint of the base
 
 .. _euler-en-s28:
 
-§ 28. Ordering of the Collinear Points When a > c vs. a < c
------------------------------------------------------------
+§ 28
+----
 
 .. picture:: 0024.g8.svg
    :alt: Tab. II, Fig. 8 — Isosceles collinear ray O...E-G-F-H when a > c
@@ -118,8 +116,8 @@ whence if :math:`2a^2 < c^2` [an obtuse isosceles triangle], the point :math:`O`
 
 .. _euler-en-s29:
 
-§ 29. Explicit Isosceles Formulas Relative to the Midpoint of EH
-----------------------------------------------------------------
+§ 29
+----
 
 Given therefore on a straight line the three points :math:`E, G`, and :math:`H` such that :math:`G` is situated between the extremes :math:`E` and :math:`H`, one must inspect whether :math:`EG < \tfrac{1}{2}EH` or :math:`EG > \tfrac{1}{2}EH`:
 
@@ -143,8 +141,8 @@ Given therefore on a straight line the three points :math:`E, G`, and :math:`H` 
 
 .. _euler-en-s30:
 
-§ 30. Concise General Formulation Omitting the Centroid F
----------------------------------------------------------
+§ 30
+----
 
 From this case we may gather that in general, too (`Fig. 5`), a neater solution will come forth if, omitting the point :math:`F`, the three points :math:`E, G`, and :math:`H` are considered. Let us therefore set:
 
@@ -181,8 +179,8 @@ and the roots of the equation :math:`z^3 - pz^2 + qz - r = 0` give the sides of 
 
 .. _euler-en-s31:
 
-§ 31. Diorismos: Positivity Inequalities on (e, f, k)
------------------------------------------------------
+§ 31
+----
 
 Here, however, I observe that these given quantities :math:`e, f, k` must not only be so assumed that they form a triangle, but since the sides :math:`a, b, c` of the sought triangle must be regarded as positive, :math:`P` as well as :math:`Q` and :math:`R` must also receive positive values. Not only, therefore, must :math:`k^2 < 2e^2 + 2f^2`, but also :math:`k^2 > 2e^2 + f^2`; and further, so that :math:`P` may become positive, it is necessary that
 
@@ -194,8 +192,8 @@ and when this condition is compared with the preceding ones [requiring :math:`3(
 
 .. _euler-en-s32:
 
-§ 32. Reducible Family e = f (60° Angle) and Worked Example
------------------------------------------------------------
+§ 32. Example
+-------------
 
 **Example.** Let :math:`e^2 = f^2` [i.e. :math:`EG = GH`]; we shall have:
 
@@ -228,8 +226,8 @@ which upon setting :math:`z = \frac{y}{\sqrt{3}}` passes into :math:`y^3 - 15y^2
 
 .. _euler-en-s33:
 
-§ 33. Universal Factorization Whenever EG = GH
-----------------------------------------------
+§ 33
+----
 
 Indeed, even more generally, while :math:`e^2 = f^2` remains, however :math:`k` be chosen, if we set :math:`z = \frac{y}{\sqrt{3(4f^2 - k^2)}}`, we have this equation to solve:
 
@@ -247,8 +245,8 @@ which is satisfied first by :math:`y = 3f^2`, and the remaining two roots come f
 
 .. _euler-en-s34:
 
-§ 34. The Irreducible General Case & Solution by Angle Trisection
------------------------------------------------------------------
+§ 34
+----
 
 In the remaining cases the business is not dispatched so easily, because the cubic equation does not admit rational factors [:term:`casus irreducibilis <casus-irreducibilis>`]. To show this by an example, let :math:`e^2 = 3`, :math:`f^2 = 2`, and :math:`k^2 = 9`; whence the sides of the triangle are the roots of this cubic equation:
 

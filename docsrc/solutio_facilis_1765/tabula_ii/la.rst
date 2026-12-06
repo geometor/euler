@@ -1,6 +1,7 @@
 :layout: book
 :type: la
 :language: la
+:title: Tabula II et Index Commentariorum
 :canonical_id: Tab. II & Index
 :breadcrumb_title: Tab. II
 :order: 5
@@ -10,8 +11,8 @@
 
 .. _euler-tabula-ii-la:
 
-Tabula II (Fig. 1–9) et Index Commentariorum (1767)
-===================================================
+Tabula II et Index Commentariorum
+=================================
 
 .. rst-class:: latin-source
 

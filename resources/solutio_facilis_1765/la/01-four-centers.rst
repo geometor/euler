@@ -1,15 +1,13 @@
 :type: la
-:title: Euler (1765) §§ 1–9 — Latina (1767)
+:title: §§ 1–9
 :track_label: Latin
 :layout: book
-:folio: § 1
-:folios: § 1, § 2 (cont.), § 4 (cont.), § 6 (cont.), § 8 (cont.)
+:folios: 0002, 0003, 0004, 0005, 0006
 
 .. _euler-01-la:
 
-=========================================================================
-Caput I: Quatuor Puncta Notabilia et Coordinatae Orthogonales (§§ 1–9)
-=========================================================================
+§§ 1–9
+======
 
 .. rubric:: L. Eulerus — *Solutio facilis problematum quorumdam geometricorum difficillimorum* (*Novi Commentarii*, Tom. XI, MDCCLXVII, pp. 103–107)
 

@@ -44,8 +44,8 @@ An Easy Solution of Certain Very Difficult Geometric Problems
 
 ----
 
-Parts & Original Copperplate
-----------------------------
+Sections & Plate II
+-------------------
 
 .. collection::
    :sort: order

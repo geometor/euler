@@ -1,15 +1,13 @@
 :type: la
-:title: Euler (1765) §§ 25–34 — Latina (1767)
+:title: §§ 25–34
 :track_label: Latin
 :layout: book
-:folio: § 25
-:folios: § 25, § 25 (cont.), § 27 (cont.), § 28 (cont.), § 30 (cont.), § 32 (cont.), § 34
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 
 .. _euler-04-la:
 
-=====================================================================================
-Caput IV: Casus Punctorum in Directum Sitorum et Trisectio Anguli (§§ 25–34)
-=====================================================================================
+§§ 25–34
+========
 
 .. rubric:: L. Eulerus — *Solutio facilis problematum quorumdam geometricorum difficillimorum* (*Novi Commentarii*, Tom. XI, MDCCLXVII, pp. 117–123)
 

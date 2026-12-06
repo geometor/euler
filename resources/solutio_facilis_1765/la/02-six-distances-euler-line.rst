@@ -1,15 +1,13 @@
 :type: la
-:title: Euler (1765) §§ 10–18 — Latina (1767)
+:title: §§ 10–18
 :track_label: Latin
 :layout: book
-:folio: § 10
-:folios: § 10, § 10 (cont.), § 12, § 13, § 13 (cont.), § 15, § 16 (cont.), § 18
+:folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
 
 .. _euler-02-la:
 
-===============================================================================
-Caput II: Sex Interualla Mutua et Linea Recta Per Puncta E, F, H (§§ 10–18)
-===============================================================================
+§§ 10–18
+========
 
 .. rubric:: L. Eulerus — *Solutio facilis problematum quorumdam geometricorum difficillimorum* (*Novi Commentarii*, Tom. XI, MDCCLXVII, pp. 107–114)
 

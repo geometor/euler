@@ -74,7 +74,7 @@
         "attribution": ":person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104, folio ``0003``)"
       },
       "separator_before_collection": true,
-      "collection_heading": "Parts & Original Copperplate",
+      "collection_heading": "Sections & Plate II",
       "collection": {"sort": "order"},
       "extra_blocks": [
         ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary"
@@ -87,68 +87,69 @@
       "order": 1,
       "canonical_id": "§§ 1–9",
       "breadcrumb_title": "§§ 1–9",
-      "title_en": "The Four Classical Triangle Centers & Orthogonal Coordinates (§§ 1–9)",
-      "title_la": "Pars I: Quatuor Puncta Notabilia et Coordinatae Orthogonales (§§ 1–9)",
+      "title_en": "Sections 1–9",
+      "title_la": "§§ 1–9",
       "pages": "103–107",
       "folios": ["0002", "0003", "0004", "0005", "0006"],
       "figures": ["0024.g1.svg", "0024.g2.svg", "0024.g3.svg", "0024.g4.svg"],
       "card_image": "0024.g1.svg",
       "media_style": "vector",
       "anchors_la": ["euler-01-la"],
-      "excerpt": "Enumeration of the four classical triangle concurrency centers — orthocenter E, centroid F, incenter G, and circumcenter H — formulation of the inverse problem, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4)."
+      "excerpt": "The Four Triangle Centers — Enumeration of the orthocenter E, centroid F, incenter G, and circumcenter H, statement of the inverse determination problems, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4)."
     },
     {
       "unit": "02-six-distances-euler-line",
       "order": 2,
       "canonical_id": "§§ 10–18",
       "breadcrumb_title": "§§ 10–18",
-      "title_en": "Symmetric Polynomials, Six Mutual Quadrances & The Euler Line (§§ 10–18)",
-      "title_la": "Pars II: Functiones Symmetricae, Sex Distantiae Mutuae et Linea Euleriana (§§ 10–18)",
+      "title_en": "Sections 10–18",
+      "title_la": "§§ 10–18",
       "pages": "107–114",
       "folios": ["0006", "0007", "0008", "0009", "0010", "0011", "0012", "0013"],
       "figures": ["0024.g5.svg"],
       "card_image": "0024.g5.svg",
       "media_style": "vector",
       "anchors_la": ["euler-02-la"],
-      "excerpt": "Elementary symmetric polynomial transformation, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center Stewart compatibility law (pp. 107–114, Tab. II Fig. 5)."
+      "excerpt": "Six Mutual Distances & the Collinear Line of Centers — Elementary symmetric polynomials (p, q, r), closed-form derivation of all six squared inter-center distances (Rational Trigonometry quadrances, Formulas I–VI), collinearity of E, F, H (FH = 1/2 EF, the Euler line), and Stewart's four-center compatibility law (pp. 107–114, Tab. II Fig. 5)."
     },
     {
       "unit": "03-reconstruction-cubic",
       "order": 3,
       "canonical_id": "§§ 19–24",
       "breadcrumb_title": "§§ 19–24",
-      "title_en": "The Inverse Reconstruction Problem & Side-Length Cubic (§§ 19–24)",
-      "title_la": "Pars III: Problema Inversum et Aequatio Cubica Laterum Trianguli (§§ 19–24)",
+      "title_en": "Sections 19–24",
+      "title_la": "§§ 19–24",
       "pages": "114–117",
       "folios": ["0013", "0014", "0015", "0016"],
       "figures": ["0024.g5.svg", "0024.g6.svg"],
       "card_image": "0024.g6.svg",
       "media_style": "vector",
       "anchors_la": ["euler-03-la"],
-      "excerpt": "Reduction of the inverse triangle reconstruction problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6)."
+      "excerpt": "Reconstruction of the Triangle — Reduction of the inverse problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6)."
     },
     {
       "unit": "04-collinear-isosceles-casus",
       "order": 4,
       "canonical_id": "§§ 25–34",
       "breadcrumb_title": "§§ 25–34",
-      "title_en": "Collinear Centers, Isosceles Degeneracy & Casus Irreducibilis (§§ 25–34)",
-      "title_la": "Pars IV: De Casu Collineari, Triangulo Isoscele et Casu Irreducibili (§§ 25–34)",
+      "title_en": "Sections 25–34",
+      "title_la": "§§ 25–34",
       "pages": "117–123",
       "folios": ["0016", "0017", "0018", "0019", "0020", "0021", "0022"],
       "figures": ["0024.g7.svg", "0024.g8.svg", "0024.g9.svg"],
       "card_image": "0024.g7.svg",
       "media_style": "vector",
       "anchors_la": ["euler-04-la"],
-      "excerpt": "Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9)."
+      "excerpt": "Collinear & Isosceles Cases — Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9)."
     },
     {
       "unit": "tabula_ii",
       "order": 5,
       "canonical_id": "Tab. II & Index",
-      "breadcrumb_title": "Tab. II",
-      "title_en": "Tabula II (1767 Copperplate) & Index Commentariorum",
-      "title_la": "Tabula II (Fig. 1–9) et Index Commentariorum (1767)",
+      "breadcrumb_title": "Plate II",
+      "breadcrumb_title_la": "Tab. II",
+      "title_en": "Plate II & Index",
+      "title_la": "Tabula II et Index Commentariorum",
       "pages": "571, Tab. II",
       "folios": ["0023", "0024"],
       "figures": ["0024.g1.svg", "0024.g2.svg", "0024.g3.svg", "0024.g4.svg", "0024.g5.svg", "0024.g6.svg", "0024.g7.svg", "0024.g8.svg", "0024.g9.svg"],
@@ -156,7 +157,7 @@
       "card_image": "0024.g0.png",
       "media_style": "dark-plate",
       "anchors_la": ["euler-tabula-ii-la"],
-      "excerpt": "Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the authentic 1767 printed Index Commentariorum (p. 571)."
+      "excerpt": "Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the printed Index Commentariorum (p. 571)."
     }
   ]
 }

@@ -1,31 +1,31 @@
 :layout: book
+:title: Sections 10–18
 :canonical_id: §§ 10–18
 :breadcrumb_title: §§ 10–18
 :order: 2
 :folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
 :page: 107–114
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Elementary symmetric polynomial transformation, closed-form derivation of all six squared inter-center distances (Formulas I–VI), discovery of the Euler line (FH = 1/2 EF, EH = 3/2 EF), and the four-center Stewart compatibility law (pp. 107–114, Tab. II Fig. 5).
+:excerpt: Six Mutual Distances & the Collinear Line of Centers — Elementary symmetric polynomials (p, q, r), closed-form derivation of all six squared inter-center distances (Rational Trigonometry quadrances, Formulas I–VI), collinearity of E, F, H (FH = 1/2 EF, the Euler line), and Stewart's four-center compatibility law (pp. 107–114, Tab. II Fig. 5).
 :card_image: 0024.g5.svg
 :media_style: vector
 
 .. _euler-02-en:
 
-================================================================================
-Symmetric Polynomials, Six Mutual Quadrances & The Euler Line (§§ 10–18)
-================================================================================
+Sections 10–18
+==============
 
-.. rubric:: Leonhard Euler — *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 107–114)
+.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 107–114)
 
-.. contents:: Sections in This Chapter
+.. contents:: Sections
    :local:
    :depth: 2
    :backlinks: none
 
 .. _euler-en-s10:
 
-§ 10. Expression of the Six Squared Inter-Center Distances
-----------------------------------------------------------
+§ 10
+----
 
 Hence we shall now be able to define the distances among these four points, if indeed they are represented in the same figure; for by the Pythagorean theorem :just:`[I. 47] <euclid:i.47>` we shall have:
 
@@ -45,8 +45,8 @@ Now these intervals ought to be gathered for this reason: that if any three of t
 
 .. _euler-en-s11:
 
-§ 11. Symmetric Polynomials of the Three Sides and Heron's Identity
--------------------------------------------------------------------
+§ 11
+----
 
 Here, however, it must above all be observed that those distances among our four points must necessarily be so expressed that the three sides of the triangle enter equally into the expressions, since no prerogative whatever can be granted to any one side over the rest with respect to these distances. On account of which, intending to contemplate the sides of the triangle without any distinction, I set:
 
@@ -218,8 +218,8 @@ Since now we have :math:`\sum_{\text{sym}} a^3b = p^2q - 2q^2 - pr` and :math:`a
 
 .. _euler-en-s16:
 
-§ 16. V. Investigation of the Distance of Points F and H (Vectorial Euler Line Proof)
--------------------------------------------------------------------------------------
+§ 16. V. Investigation of the Distance of Points F and H
+--------------------------------------------------------
 
 For this case [between :g:`F <0024.g5:F>` and :g:`H <0024.g5:H>`] we have:
 
@@ -242,8 +242,8 @@ whence it is manifest that :math:`FH = \tfrac{1}{2}EF`, and therefore:
 
 .. _euler-en-s17:
 
-§ 17. VI. Investigation of the Distance of Points G and H (Euler's Incenter–Circumcenter Theorem)
--------------------------------------------------------------------------------------------------
+§ 17. VI. Investigation of the Distance of Points G and H
+---------------------------------------------------------
 
 For this last case [along segment :g:`GH <0024.g5:/ G H />`] we have:
 
@@ -267,8 +267,8 @@ whence upon performing the substitution we collect:
 
 .. _euler-en-s18:
 
-§ 18. Synopsis of the Six Quadrances, Discovery of the Euler Line & Stewart's Law
----------------------------------------------------------------------------------
+§ 18
+----
 
 Behold therefore under a single view the squares of these six intervals:
 
@@ -282,8 +282,8 @@ Behold therefore under a single view the squares of these six intervals:
    \text{VI.} \quad GH^2 &= \frac{r^2}{16\mathcal{A}^2} - \frac{r}{p},
 
 .. picture:: 0024.g5.svg
-   :alt: Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH
-   :caption: **Tab. II, Fig. 5 (§ 18):** The historic first published figure of the **Euler Line** — collinear centers :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :g:`EF <0024.g5:/ E F />` :math:`= 2` :g:`FH <0024.g5:/ F H />` alongside incenter :g:`G <0024.g5:G>`.
+   :alt: Tab. II, Fig. 5 — Collinear points E, F, H (EF = 2FH) and triangle EGH
+   :caption: **Tab. II, Fig. 5 (§ 18):** Collinear points :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :g:`EF <0024.g5:/ E F />` :math:`= 2` :g:`FH <0024.g5:/ F H />` alongside :g:`G <0024.g5:G>`.
 
 wherein (`Tab. II, Fig. 5`) it is evident that :math:`EH = \tfrac{3}{2}EF` and :math:`FH = \tfrac{1}{2}EF`, and thus the point :g:`H <0024.g5:H>` is determined of its own accord by the points :g:`E <0024.g5:E>` and :g:`F <0024.g5:F>`: namely, if the three points :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>` form a triangle :g:`EFG <0024.g5:< E F G >>`, then the fourth point :g:`H <0024.g5:H>` will be so situated on the straight line :g:`EF <0024.g5:/ E F />` produced that :g:`FH <0024.g5:/ F H />` :math:`= \tfrac{1}{2}` :g:`EF <0024.g5:/ E F />`, and therefore :g:`EH <0024.g5:/ E H />` :math:`= \tfrac{3}{2}` :g:`EF <0024.g5:/ E F />` [:term:`Euler Line <euler-line>`]. Moreover, from this there is deduced:
 

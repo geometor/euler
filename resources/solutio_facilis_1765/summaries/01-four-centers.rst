@@ -1,14 +1,13 @@
 :type: summary
-:title: Euler (1765) §§ 1–9 — Summary
+:title: Summary — Sections 1–9
 :layout: book
 
 .. _euler-01-summary:
 
-======================================================
-Summary — §§ 1–9: The Four Classical Centers
-======================================================
+Summary — Sections 1–9
+======================
 
-.. rubric:: Analytical Synopsis of §§ 1–9 (pp. 103–107)
+.. rubric:: The Four Triangle Centers & Orthogonal Coordinates (§§ 1–9, pp. 103–107)
 
 1. **Problem Statement (§§ 1–3)**: :person:`Euler <euler>` isolates the four classical concurrency centers of a non-equilateral plane triangle :math:`\triangle ABC` with side lengths :math:`BC = a`, :math:`AC = b`, :math:`AB = c`, and area :math:`\mathcal{A}`:
 
@@ -46,4 +45,4 @@ Summary — §§ 1–9: The Four Classical Centers
         - :math:`AS = \dfrac{c}{2}`
         - :math:`SH = \dfrac{c(a^2 + b^2 - c^2)}{8\mathcal{A}}`
 
-3. **Immediate Vectorial Consequence**: Even before computing squared distances in Chapter II (§§ 10–18), comparing :math:`(AP, PE)`, :math:`(AQ, QF)`, and :math:`(AS, SH)` already reveals :math:`AQ - AS = \frac{b^2 - a^2}{6c} = \frac{1}{3}(AP - AS)` and :math:`QF - SH = \frac{1}{3}(PE - SH)` via Heron's expansion :math:`16\mathcal{A}^2 = 2a^2b^2 + 2a^2c^2 + 2b^2c^2 - a^4 - b^4 - c^4`, foreshadowing the :term:`Euler Line <euler-line>` vector law :math:`\overrightarrow{HF} = \frac{1}{3}\overrightarrow{HE}`.
+3. **Immediate Vectorial Consequence**: Even before computing squared distances in §§ 10–18, comparing :math:`(AP, PE)`, :math:`(AQ, QF)`, and :math:`(AS, SH)` already reveals :math:`AQ - AS = \frac{b^2 - a^2}{6c} = \frac{1}{3}(AP - AS)` and :math:`QF - SH = \frac{1}{3}(PE - SH)` via Heron's expansion :math:`16\mathcal{A}^2 = 2a^2b^2 + 2a^2c^2 + 2b^2c^2 - a^4 - b^4 - c^4`, foreshadowing the :term:`Euler Line <euler-line>` vector law :math:`\overrightarrow{HF} = \frac{1}{3}\overrightarrow{HE}`.

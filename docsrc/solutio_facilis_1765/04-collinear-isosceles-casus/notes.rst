@@ -1,5 +1,6 @@
 :layout: book
 :type: notes
+:title: Notes — Sections 25–34
 :canonical_id: §§ 25–34 (Notes)
 :breadcrumb_title: Notes
 :order: 4
@@ -9,11 +10,10 @@
 
 .. _euler-04-notes:
 
-==================================================================================
-Critical & Symbolic Notes — §§ 25–34: Isosceles Locus, 60° Family & Trisection
-==================================================================================
+Notes — Sections 25–34
+======================
 
-.. rubric:: Foreshadowing X(5), the 60° Locus EG = GH, and Philological Audit of §§ 29–34
+.. rubric:: Collinear & Isosceles Cases — Foreshadowing X(5), the 60° Locus EG = GH & Philological Audit of §§ 29–34
 
 1. Euler's Half-Segment d = ½ EH (§ 29) and the Nine-Point Center X(5)
 ----------------------------------------------------------------------
@@ -39,44 +39,6 @@ In **§§ 32–33** (pp. 121–122), Euler discovers algebraically that whenever
 
   Comparing with :math:`\cos\alpha` in :math:`t = -\frac{2}{3}\sqrt{5}\cos\frac{\theta}{3}` gives :math:`\cos\alpha = \frac{\sqrt{71}}{5\sqrt{5}} = \sqrt{\frac{71}{125}}` (Euler's manuscript slipped :math:`5^3 = 125 \to 75`, and his angle :math:`11^\circ 32' 13'' = \arccos\sqrt{24/25}` corresponds to :math:`72/75`). With the exact :math:`\alpha = \arccos\sqrt{\frac{71}{125}} \approx 41^\circ 03' 16''`, Euler's trisection formulas :math:`a = \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cos(60^\circ - \frac{1}{3}\alpha) \approx 3.84713`, :math:`b = \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cos(60^\circ + \frac{1}{3}\alpha) \approx 3.06379`, :math:`c = \frac{1}{3}\sqrt{71} - \frac{2}{3}\sqrt{5}\cos\frac{1}{3}\alpha \approx 1.51523` satisfy :math:`a + b + c = \sqrt{71}`, :math:`ab + ac + bc = 22`, and :math:`abc = 2\sqrt{71}` to full precision!
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Leonhard Euler, *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Eneström **E325**), *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli: Typis Academiae Scientiarum, 1767), pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (Internet Archive ``novicommentariac11impe``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1767 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0016 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.png>`__
-     - 117
-     - —
-     - §§ 23–24 (Fig. 6) + mid-page unit-break to § 25 (Fig. 7, sig. P 3) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0016.notes.rst>`__)
-   * - `0017 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0017.png>`__
-     - 118
-     - —
-     - §§ 25–27 Double root forcing isosceles triangle (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0017.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0017.notes.rst>`__)
-   * - `0018 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0018.png>`__
-     - 119
-     - —
-     - §§ 27–28 Collinear order regimes (Fig. 8, Fig. 9) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0018.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0018.notes.rst>`__)
-   * - `0019 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0019.png>`__
-     - 120
-     - —
-     - §§ 28–30 Half-segment d = ½EH & symmetric (e, f, k) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0019.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0019.notes.rst>`__)
-   * - `0020 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0020.png>`__
-     - 121
-     - —
-     - §§ 30–32 Diorismos inequalities & 60° family e = f (sig. Q) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0020.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0020.notes.rst>`__)
-   * - `0021 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0021.png>`__
-     - 122
-     - —
-     - §§ 32–33 General 60° factored solution (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0021.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0021.notes.rst>`__)
-   * - `0022 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0022.png>`__
-     - 123
-     - —
-     - § 34 Casus irreducibilis & angle trisection (sig. Q 2) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0022.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0022.notes.rst>`__)
+   **Archival Provenance:** Folios ``0016``–``0022`` (pp. 117–123) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/euler/tree/main/resources/solutio_facilis_1765/folios>`_ · `Edit this unit <https://github.com/geometor/euler/tree/main/docsrc/solutio_facilis_1765/04-collinear-isosceles-casus>`_.

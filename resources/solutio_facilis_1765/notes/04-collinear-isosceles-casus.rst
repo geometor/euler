@@ -1,14 +1,13 @@
 :type: notes
-:title: Euler (1765) §§ 25–34 — Critical & Symbolic Notes
+:title: Notes — Sections 25–34
 :layout: book
 
 .. _euler-04-notes:
 
-==================================================================================
-Critical & Symbolic Notes — §§ 25–34: Isosceles Locus, 60° Family & Trisection
-==================================================================================
+Notes — Sections 25–34
+======================
 
-.. rubric:: Foreshadowing X(5), the 60° Locus EG = GH, and Philological Audit of §§ 29–34
+.. rubric:: Collinear & Isosceles Cases — Foreshadowing X(5), the 60° Locus EG = GH & Philological Audit of §§ 29–34
 
 1. Euler's Half-Segment d = ½ EH (§ 29) and the Nine-Point Center X(5)
 ----------------------------------------------------------------------

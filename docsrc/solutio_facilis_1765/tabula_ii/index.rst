@@ -1,34 +1,34 @@
 :layout: book
+:title: Plate II & Index
 :canonical_id: Tab. II & Index
-:breadcrumb_title: Tab. II
+:breadcrumb_title: Plate II
 :order: 5
 :folios: 0023, 0024
 :page: 571, Tab. II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the authentic 1767 printed Index Commentariorum (p. 571).
+:excerpt: Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the printed Index Commentariorum (p. 571).
 :card_image: 0024.g0.png
 :media_style: dark-plate
 
 .. _euler-tabula-ii-en:
 
-====================================================
-Tabula II (1767 Copperplate) & Index Commentariorum
-====================================================
+Plate II & Index
+================
 
 .. rubric:: *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI (1767), p. 571 & Tab. II, Fig. 1–9
 
-Archival Folding Copperplate (*Tabula II*)
-------------------------------------------
+Folding Copperplate (Plate II)
+------------------------------
 
-Euler's entire 1765/1767 memoir **E325** is accompanied by a single engraved folding copperplate bound at the back of *Novi Commentarii* Tom. XI (*Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II.*, folio ``0024``), containing nine geometric diagrams: the four triangle-center constructions (**Fig. 1–4**), the first published diagram of the **Euler Line** (**Fig. 5**), the obtuse :math:`(5, 6, 7)` benchmark configuration (**Fig. 6**), and the three collinear isosceles regimes (**Fig. 7–9**).
+Euler's entire 1765/1767 memoir **E325** is accompanied by a single engraved folding copperplate bound at the back of *Novi Commentarii* Tom. XI (*Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II.*, folio ``0024``), containing nine geometric diagrams: the four triangle-center constructions (**Fig. 1–4**), the collinear triad with the fourth center (**Fig. 5**), the :math:`(5, 6, 7)` example configuration (**Fig. 6**), and the three collinear isosceles cases (**Fig. 7–9**).
 
 .. picture:: 0024.g0.png
    :class: archival-plate
    :alt: Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.
    :caption: **Tabula II (Petropoli, 1767, Folio 0024).** Complete engraved folding plate (*Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II.*) inverted white-on-black for archival study.
 
-Calibrated Interactive Vector Figures (*Fig. 1–9*)
---------------------------------------------------
+Calibrated Vector Figures (Figs. 1–9)
+-------------------------------------
 
 Each of Euler's nine copperplate figures has been calibrated directly against folio ``0024`` as a 5-layer interactive ``.euclid-graphic`` vector diagram preserving Euler's exact 1767 vertex lettering:
 
@@ -49,12 +49,12 @@ Each of Euler's nine copperplate figures has been calibrated directly against fo
    :caption: **Fig. 4 (§§ 4, 9):** Triangle :g:`ABC <0024.g4:< A B C >>` with perpendicular bisectors :g:`SH <0024.g4:/ S H />`, :g:`TH <0024.g4:/ T H />`, :g:`VH <0024.g4:/ V H />` meeting at circumcenter :g:`H <0024.g4:H>`, circumradius :g:`AH <0024.g4:/ A H />`, and dashed altitudes :g:`AM <0024.g4:/ A M />`, :g:`CP <0024.g4:/ C P />`.
 
 .. picture:: 0024.g5.svg
-   :alt: Tab. II, Fig. 5 — The Euler Line EFH (EF = 2FH) and triangle EGH
-   :caption: **Fig. 5 (§§ 18, 20):** The first published figure of the **Euler Line** — collinear centers :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :math:`EF = 2FH` alongside incenter :g:`G <0024.g5:G>`.
+   :alt: Tab. II, Fig. 5 — Collinear points E, F, H (EF = 2FH) and triangle EGH
+   :caption: **Fig. 5 (§§ 18, 20):** Collinear points :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :math:`EF = 2FH` alongside incenter :g:`G <0024.g5:G>`.
 
 .. picture:: 0024.g6.svg
-   :alt: Tab. II, Fig. 6 — Euler's (5, 6, 7) benchmark triangle configuration EFGH
-   :caption: **Fig. 6 (§ 23):** Configuration of :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` for Euler's integer benchmark triangle :math:`(a, b, c) = (5, 6, 7)`.
+   :alt: Tab. II, Fig. 6 — Configuration of E, F, G, H for the (5, 6, 7) triangle
+   :caption: **Fig. 6 (§ 23):** Configuration of :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` for the integer example triangle :math:`(a, b, c) = (5, 6, 7)`.
 
 .. picture:: 0024.g7.svg
    :alt: Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H
@@ -68,8 +68,8 @@ Each of Euler's nine copperplate figures has been calibrated directly against fo
    :alt: Tab. II, Fig. 9 — Isosceles collinear ray O...H-F-G-E
    :caption: **Fig. 9 (§ 28):** Reversed isosceles collinear ordering from base midpoint :g:`O <0024.g9:O>` through :g:`H <0024.g9:H>`, :g:`F <0024.g9:F>`, :g:`G <0024.g9:G>`, :g:`E <0024.g9:E>` (:math:`a < c`).
 
-Authentic 1767 *Index Commentariorum — Mathematica* (p. 571)
-------------------------------------------------------------
+Index of Memoirs — Mathematics
+------------------------------
 
 At the close of *Novi Commentarii* Tom. XI (p. 571, sig. ``Cccc 2``, folio ``0023``), the St. Petersburg Academy registers all eight mathematical memoirs by :person:`Leonhard Euler <euler>` in this volume, listing **E325** fourth:
 

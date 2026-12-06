@@ -1,6 +1,7 @@
 :layout: book
 :type: la
 :language: la
+:title: §§ 19–24
 :canonical_id: §§ 19–24
 :breadcrumb_title: §§ 19–24
 :order: 3
@@ -10,8 +11,8 @@
 
 .. _euler-03-la:
 
-Pars III: Problema Inversum et Aequatio Cubica Laterum Trianguli (§§ 19–24)
-===========================================================================
+§§ 19–24
+========
 
 .. rst-class:: latin-source
 
