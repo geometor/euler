@@ -1,14 +1,13 @@
 :type: summary
-:title: Euler (1765) §§ 25–34 — Summary
+:title: Summary — Sections 25–34
 :layout: book
 
 .. _euler-04-summary:
 
-========================================================================
-Summary — §§ 25–34: Collinear Centers, 60° Family & Angle Trisection
-========================================================================
+Summary — Sections 25–34
+========================
 
-.. rubric:: Analytical Synopsis of §§ 25–34 (pp. 117–123)
+.. rubric:: Collinear & Isosceles Cases — Symmetric Parameterization, 60° Factored Family & Angle Trisection (§§ 25–34, pp. 117–123)
 
 1. **Isosceles Characterization of Euler-Line Collinearity (§§ 25–29)**:
    The incenter :math:`G = X(1)` lies on the :term:`Euler Line <euler-line>` :math:`EH` if and only if :math:`\triangle ABC` is **isosceles** (:math:`a = b`). Setting :math:`EH = 2d` around the midpoint of :math:`EH` (namely the **nine-point center** :math:`L = X(5)`!) and :math:`EG = d \mp e`:

@@ -1,5 +1,6 @@
 :layout: book
 :type: summary
+:title: Summary — Sections 19–24
 :canonical_id: §§ 19–24 (Summary)
 :breadcrumb_title: Summary
 :order: 3
@@ -9,11 +10,10 @@
 
 .. _euler-03-summary:
 
-=============================================================
-Summary — §§ 19–24: Inverse Reconstruction & Side Cubic
-=============================================================
+Summary — Sections 19–24
+========================
 
-.. rubric:: Analytical Synopsis of §§ 19–24 (pp. 114–118)
+.. rubric:: Reconstruction of the Triangle — Dimension-2 Invariants, Rational Elimination & the Side-Length Cubic (§§ 19–24, pp. 114–117)
 
 1. **Why the System Collapses to Rational Linear Equations (§§ 19–21)**:
    Introducing homogeneous dimension-2 invariants :math:`P = p^2`, :math:`Q = \frac{r}{p} = 2R_{\text{circ}}r_{\text{in}}`, and :math:`R = \frac{r^2}{4\mathcal{A}^2} = 4R_{\text{circ}}^2` turns Equations I, II, III of § 21 into:

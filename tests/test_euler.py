@@ -35,7 +35,7 @@ def _assert_zero_floats_in_model(model: object) -> None:
 
 def test_version_and_cli() -> None:
     """Verify semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert run([]) == 0
 
 

@@ -1,5 +1,6 @@
 :layout: book
 :type: notes
+:title: Notes — Sections 1–9
 :canonical_id: §§ 1–9 (Notes)
 :breadcrumb_title: Notes
 :order: 1
@@ -9,11 +10,10 @@
 
 .. _euler-01-notes:
 
-=========================================================================
-Critical & Symbolic Notes — §§ 1–9: The Four Classical Centers
-=========================================================================
+Notes — Sections 1–9
+====================
 
-.. rubric:: Philological Apparatus, 1767 Folio Errata & Symbolic Verification
+.. rubric:: The Four Triangle Centers — Philological Apparatus, 1767 Folio Errata & Exact Symbolic Verification
 
 1. Concurrency Foundations: Euclid, Ceva (1678) & Euler (1765)
 --------------------------------------------------------------
@@ -51,36 +51,6 @@ In :func:`geometor.euler.construct_euler_1765_centers`, placing :math:`A = (0, 0
    G = X(1) = (6,\; 4), \quad
    H = X(3) = \left(7,\; \frac{33}{8}\right).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Leonhard Euler, *Solutio facilis problematum quorumdam geometricorum difficillimorum* (Eneström **E325**), *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli: Typis Academiae Scientiarum, 1767), pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (Internet Archive ``novicommentariac11impe``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1767 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0002 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0002.png>`__
-     - 103
-     - ``0002.g1.png`` (headpiece)
-     - Memoir title, floral headpiece (0002.g1.png), §§ 1–2 (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0002.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0002.notes.rst>`__)
-   * - `0003 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0003.png>`__
-     - 104
-     - —
-     - §§ 2–4, marginal Tab. II Fig. 1–4, CN [sic; lege CP] (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0003.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0003.notes.rst>`__)
-   * - `0004 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0004.png>`__
-     - 105
-     - —
-     - §§ 4–6, sig. O, orthogonal coordinates & Heron area (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0004.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0004.notes.rst>`__)
-   * - `0005 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0005.png>`__
-     - 106
-     - —
-     - §§ 6–8, centroid F (bc [sic; lege 6c]) & incenter G (ex A [sic; lege B]) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0005.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0005.notes.rst>`__)
-   * - `0006 <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.png>`__
-     - 107
-     - —
-     - §§ 8–9 circumcenter H + mid-page unit-break to § 10 (sig. O 2) (`folio <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.rst>`__ · `notes <https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios/0006.notes.rst>`__)
+   **Archival Provenance:** Folios ``0002``–``0006`` (pp. 103–107) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/euler/tree/main/resources/solutio_facilis_1765/folios>`_ · `Edit this unit <https://github.com/geometor/euler/tree/main/docsrc/solutio_facilis_1765/01-four-centers>`_.

@@ -1,14 +1,13 @@
 :type: notes
-:title: Euler (1765) §§ 10–18 — Critical & Symbolic Notes
+:title: Notes — Sections 10–18
 :layout: book
 
 .. _euler-02-notes:
 
-=========================================================================
-Critical & Symbolic Notes — §§ 10–18: Six Quadrances & The Euler Line
-=========================================================================
+Notes — Sections 10–18
+======================
 
-.. rubric:: Folio Errata, Stewart's Theorem (1746) & Exact Symbolic Verification
+.. rubric:: Six Mutual Distances, Rational Trigonometry Quadrances & the Euler Line — Folio Errata, Stewart's Theorem (1746) & Exact Symbolic Verification
 
 1. Compositorial Errata on pp. 109–113 of the 1767 Edition
 ----------------------------------------------------------

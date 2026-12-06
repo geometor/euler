@@ -1,15 +1,13 @@
 :type: la
-:title: Euler (1765) §§ 19–24 — Latina (1767)
+:title: §§ 19–24
 :track_label: Latin
 :layout: book
-:folio: § 19
-:folios: § 19, § 19 (cont.), § 21 (cont.), § 23 (cont.)
+:folios: 0013, 0014, 0015, 0016
 
 .. _euler-03-la:
 
-===========================================================================
-Caput III: Problema Inuersum et Aequatio Cubica Laterum (§§ 19–24)
-===========================================================================
+§§ 19–24
+========
 
 .. rubric:: L. Eulerus — *Solutio facilis problematum quorumdam geometricorum difficillimorum* (*Novi Commentarii*, Tom. XI, MDCCLXVII, pp. 114–118)
 

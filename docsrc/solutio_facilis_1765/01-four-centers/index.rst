@@ -1,31 +1,31 @@
 :layout: book
+:title: Sections 1–9
 :canonical_id: §§ 1–9
 :breadcrumb_title: §§ 1–9
 :order: 1
 :folios: 0002, 0003, 0004, 0005, 0006
 :page: 103–107
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Enumeration of the four classical triangle concurrency centers — orthocenter E, centroid F, incenter G, and circumcenter H — formulation of the inverse problem, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4).
+:excerpt: The Four Triangle Centers — Enumeration of the orthocenter E, centroid F, incenter G, and circumcenter H, statement of the inverse determination problems, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4).
 :card_image: 0024.g1.svg
 :media_style: vector
 
 .. _euler-01-en:
 
-======================================================================
-The Four Classical Triangle Centers & Orthogonal Coordinates (§§ 1–9)
-======================================================================
+Sections 1–9
+============
 
-.. rubric:: Leonhard Euler — *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 103–107)
+.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 103–107)
 
-.. contents:: Sections in This Chapter
+.. contents:: Sections
    :local:
    :depth: 2
    :backlinks: none
 
 .. _euler-en-s1:
 
-§ 1. Enumeration of the Four Notable Points of Any Triangle
------------------------------------------------------------
+§ 1
+---
 
 In every triangle there are chiefly four points that are accustomed to be considered in Geometry:
 
@@ -36,8 +36,8 @@ In every triangle there are chiefly four points that are accustomed to be consid
 
 .. _euler-en-s2:
 
-§ 2. The Four Inverse Triangle-Determination Problems
------------------------------------------------------
+§ 2
+---
 
 From these four points, if any three whatever are given in position, it is evident that the triangle is determined therefrom, unless perchance those points coalesce into one—which happens in the equilateral triangle, in which case all equilateral triangles equally satisfy the problem.
 
@@ -45,15 +45,15 @@ Hence therefore four problems arise, according as each one of those four points 
 
 .. _euler-en-s3:
 
-§ 3. Strategic Choice of Unknowns and Promise of Mutual Properties
-------------------------------------------------------------------
+§ 3
+---
 
 That these problems, however, are most difficult to solve, anyone who attacks them will soon experience, since it can scarcely be perceived what sort of unknown quantities ought to be introduced into the calculation so as even to arrive at equations containing the solution. The whole business therefore reduces to a suitable choice of unknown quantities, wherein above all care must be taken lest we fall into most tedious and altogether inextricable calculations. Moreover, once all difficulties have been happily overcome, certain remarkable properties among those four points reveal themselves, the knowledge of which must be judged of no small importance in Geometry.
 
 .. _euler-en-s4:
 
-§ 4. Separation of the Four Diagrams (Tab. II, Fig. 1–4)
---------------------------------------------------------
+§ 4
+---
 
 Lest the figures be burdened by an excessive multitude of lines to be drawn in them, I exhibit the same triangle :g:`ABC <0024.g1:< A B C >>` four times (`Tab. II, Fig. 1, 2, 3, 4`):
 
@@ -64,8 +64,8 @@ Lest the figures be burdened by an excessive multitude of lines to be drawn in t
 
 .. _euler-en-s5:
 
-§ 5. Base Coordinates and Heron's Area Formula
-----------------------------------------------
+§ 5
+---
 
 So that I may define the position of these four points more easily and subsequently compare them with one another, from each of them upon the side :math:`AB` assumed as base I drop the perpendiculars :math:`EP`, :math:`FQ`, :math:`GR`, and :math:`HS`—of which indeed the first and the fourth already occur in the construction itself. Next I call the three sides of the triangle:
 

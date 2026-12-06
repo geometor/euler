@@ -1,14 +1,13 @@
 :type: notes
-:title: Euler (1765) §§ 19–24 — Critical & Symbolic Notes
+:title: Notes — Sections 19–24
 :layout: book
 
 .. _euler-03-notes:
 
-=========================================================================
-Critical & Symbolic Notes — §§ 19–24: Inverse Reconstruction Cubic
-=========================================================================
+Notes — Sections 19–24
+======================
 
-.. rubric:: Algebraic Mechanism of Q² Cancellation & 1767 Folio Notes
+.. rubric:: Reconstruction of the Triangle — Algebraic Mechanism of Q² Cancellation, 1767 Folio Notes & Constructibility
 
 1. Two Typographical Details in §§ 19–21 (pp. 114–116)
 ------------------------------------------------------
@@ -31,7 +30,7 @@ Whenever the incenter :math:`G` lies on the Euler line so that :math:`g = f - h`
 
    3(f - h)^2 + 6h^2 - 2f^2 = f^2 - 6fh + 9h^2 = (f - 3h)^2 \ge 0.
 
-Thus :math:`\mathcal{D}` vanishes only at the equilateral coalescence :math:`f = 3h` (where :math:`E, F, G, H` coincide), and for every non-equilateral collinear configuration :math:`P` factors up to the single quadratic radical :math:`\sqrt{3h(4f - 3h)}`, forcing a double root :math:`a = b` in Chapter IV (§§ 25–26).
+Thus :math:`\mathcal{D}` vanishes only at the equilateral coalescence :math:`f = 3h` (where :math:`E, F, G, H` coincide), and for every non-equilateral collinear configuration :math:`P` factors up to the single quadratic radical :math:`\sqrt{3h(4f - 3h)}`, forcing a double root :math:`a = b` in §§ 25–26.
 
 3. Constructibility Barrier: Why Compass and Straightedge Cannot Construct (A, B, C)
 ------------------------------------------------------------------------------------

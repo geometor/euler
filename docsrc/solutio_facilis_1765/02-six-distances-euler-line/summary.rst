@@ -1,5 +1,6 @@
 :layout: book
 :type: summary
+:title: Summary — Sections 10–18
 :canonical_id: §§ 10–18 (Summary)
 :breadcrumb_title: Summary
 :order: 2
@@ -9,11 +10,10 @@
 
 .. _euler-02-summary:
 
-=============================================================
-Summary — §§ 10–18: Six Mutual Quadrances & The Euler Line
-=============================================================
+Summary — Sections 10–18
+========================
 
-.. rubric:: Analytical Synopsis of §§ 10–18 (pp. 107–114)
+.. rubric:: Six Mutual Distances & the Collinear Line of Centers — Symmetric Polynomials, Quadrances & the Euler Line (§§ 10–18, pp. 107–114)
 
 1. **Symmetric Basis (§ 11)**: Because the mutual distances among :math:`E, F, G, H` cannot privilege any side of :math:`\triangle ABC`, :person:`Euler <euler>` introduces :math:`p = a+b+c`, :math:`q = ab+ac+bc`, :math:`r = abc`, rewriting Heron's formula as :math:`16\mathcal{A}^2 = -p^4 + 4p^2q - 8pr`. Since :math:`R_{\text{circ}} = \frac{abc}{4\mathcal{A}} = \frac{r}{4\mathcal{A}}` and :math:`r_{\text{in}} = \frac{2\mathcal{A}}{p}`, the ubiquitous quantity :math:`\frac{r^2}{16\mathcal{A}^2}` is simply :math:`R_{\text{circ}}^2`, and :math:`\frac{r}{p} = 2R_{\text{circ}}r_{\text{in}}`.
 
@@ -49,4 +49,4 @@ Summary — §§ 10–18: Six Mutual Quadrances & The Euler Line
 
    * **Euler's Incenter–Circumcenter Theorem (§ 17, VI)**: :math:`GH^2 = R^2 - 2Rr_{\text{in}}` (whence :math:`R \ge 2r_{\text{in}}` with equality iff equilateral).
    * **The Euler Line (§§ 16, 18)**: :math:`E, F, H` are collinear in every triangle with :math:`F` between :math:`E` and :math:`H` and :math:`EF : FH = 2 : 1` (:math:`EH = \frac{3}{2}EF`).
-   * **Stewart's Collinearity Constraint (§ 18)**: Because :math:`F` divides :math:`EH` in the ratio :math:`2 : 1`, the four centers satisfy :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, meaning the four inverse problems of § 2 Collapse into a **single** three-parameter problem!
+   * **Stewart's Collinearity Constraint (§ 18)**: Because :math:`F` divides :math:`EH` in the ratio :math:`2 : 1`, the four centers satisfy :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, meaning the four inverse problems of § 2 collapse into a **single** three-parameter problem!

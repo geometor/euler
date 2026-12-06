@@ -1,14 +1,13 @@
 :type: notes
-:title: Euler (1765) §§ 1–9 — Critical & Symbolic Notes
+:title: Notes — Sections 1–9
 :layout: book
 
 .. _euler-01-notes:
 
-=========================================================================
-Critical & Symbolic Notes — §§ 1–9: The Four Classical Centers
-=========================================================================
+Notes — Sections 1–9
+====================
 
-.. rubric:: Philological Apparatus, 1767 Folio Errata & Symbolic Verification
+.. rubric:: The Four Triangle Centers — Philological Apparatus, 1767 Folio Errata & Exact Symbolic Verification
 
 1. Concurrency Foundations: Euclid, Ceva (1678) & Euler (1765)
 --------------------------------------------------------------

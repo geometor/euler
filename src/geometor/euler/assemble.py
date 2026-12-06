@@ -11,7 +11,7 @@ on every ``publish assemble`` invocation:
   (GEOMETOR semantic English with ``:g:`` & ``euclid:`` InterSphinx wiring), ``la.rst``
   (de-paginated 1767 Latin compiled straight from ``folios/0002.rst``–``0024.rst`` with
   ``.. unit-break::`` splitting and cross-folio hyphenation healing), ``summary.rst``, and
-  ``notes.rst`` (with deterministic GitHub folio provenance tables).
+  ``notes.rst`` (with compact GitHub provenance colophon via ``render_provenance_colophon``).
 - All 9 calibrated ``Tab. II`` ``.euclid-graphic`` vector SVGs (``0024.g1.svg``–``0024.g9.svg``)
   and 3 inverted archival raster plates (``0001.g1.png``, ``0002.g1.png``, ``0024.g0.png``).
 """
@@ -34,6 +34,7 @@ try:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:
@@ -46,13 +47,11 @@ except ModuleNotFoundError:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "solutio_facilis_1765"
-GITHUB_BLOB_BASE = (
-    "https://github.com/geometor/euler/blob/main/resources/solutio_facilis_1765/folios"
-)
 UNIT_TRACKS = "English: index | Latin: la | Summary: summary | Notes: notes"
 ROOT_TRACKS = "English: index | Latin: title-la | Summary: summary"
 
@@ -181,83 +180,6 @@ def _partition_folios_by_unit(
     return by_unit
 
 
-def _summarize_folio_note(notes_path: Path, fallback: str = "") -> str:
-    if fallback:
-        return fallback
-    if not notes_path.is_file():
-        return "Visually verified 1767 St. Petersburg Academy folio scan."
-    txt = notes_path.read_text(encoding="utf-8", errors="ignore")
-    for ln in txt.splitlines():
-        s = ln.strip()
-        if (
-            not s
-            or s.startswith((":", "..", "=", "-", "~", "^", "+"))
-            or re.fullmatch(r"[=\-~^\"+#*]{3,}", s)
-        ):
-            continue
-        if s.startswith(("* ", "- ")):
-            s = s[2:].strip()
-        if len(s) >= 18 and not s.lower().startswith("folio "):
-            return s[:180]
-    return "Visually verified 1767 St. Petersburg Academy folio scan."
-
-
-def _render_provenance_table(
-    folios: list[str],
-    smap_folios: dict[str, Any],
-    folios_dir: Path,
-    figures: list[str],
-) -> str:
-    fig_note_0024 = ", ".join(f"``{f}``" for f in figures) if figures else "—"
-    lines = [
-        "Folio Audit Trail & Scholarly Provenance",
-        "----------------------------------------",
-        "",
-        (
-            "Primary source witness: Leonhard Euler, *Solutio facilis problematum quorumdam "
-            "geometricorum difficillimorum* (Eneström **E325**), *Novi Commentarii Academiae "
-            "Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli: "
-            "Typis Academiae Scientiarum, 1767), pp. 103–123, p. 571 *Index*, **Tab. II, "
-            "Fig. 1–9** (Internet Archive ``novicommentariac11impe``)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 10 24 54",
-        "",
-        "   * - Folio",
-        "     - 1767 p.",
-        "     - Calibrated Assets",
-        "     - Witness Notes & Archival Links",
-    ]
-    for fid in folios:
-        fmeta = smap_folios.get(fid, {})
-        pp = str(fmeta.get("printed_page") or "—")
-        if fid == "0002":
-            asset_cell = "``0002.g1.png`` (headpiece)"
-        elif fid == "0024":
-            asset_cell = f"``0024.g0.png``; {fig_note_0024}"
-        else:
-            asset_cell = "—"
-        note_summary = _summarize_folio_note(
-            folios_dir / f"{fid}.notes.rst",
-            fallback=str(fmeta.get("notes") or ""),
-        )
-        scan_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        lines.extend(
-            [
-                f"   * - `{fid} <{scan_url}>`__",
-                f"     - {pp}",
-                f"     - {asset_cell}",
-                f"     - {note_summary} (`folio <{rst_url}>`__ · `notes <{notes_url}>`__)",
-            ]
-        )
-    lines.append("")
-    return "\n".join(lines)
-
-
 def _render_title_la(folios_dir: Path, book_docsrc: Path, *, write: bool) -> list[str]:
     """Assemble ``docsrc/solutio_facilis_1765/title-la.rst`` with inverted 1767 vignette."""
     changed: list[str] = []
@@ -348,7 +270,7 @@ def assemble_edition(
         _, sbody = _split_source_meta_and_body(root_sum_src.read_text(encoding="utf-8"))
         rendered_rs = (
             ":type: summary\n"
-            ":title: Solutio facilis (1765) — Treatise Summary\n"
+            ":title: Summary — An Easy Solution of Certain Very Difficult Geometric Problems\n"
             ":layout: book\n"
             ":folios: 0001, 0002, 0023, 0024\n"
             f":tracks: {ROOT_TRACKS}\n\n"
@@ -368,7 +290,9 @@ def assemble_edition(
         order_val = int(umeta.get("order") or 1)
         canon_id = str(umeta.get("canonical_id") or ukey)
         crumb = str(umeta.get("breadcrumb_title") or canon_id)
-        title_la = str(umeta.get("title_la") or umeta.get("title_en") or ukey)
+        crumb_la = str(umeta.get("breadcrumb_title_la") or crumb)
+        title_en = str(umeta.get("title_en") or canon_id)
+        title_la = str(umeta.get("title_la") or title_en)
         pages_str = str(umeta.get("pages") or "")
         folios: list[str] = list(umeta.get("folios") or [])
         folios_csv = ", ".join(folios)
@@ -392,7 +316,7 @@ def assemble_edition(
                 if write:
                     stale_png.unlink()
 
-        # Sync inverted archival plates (0002.g1.png headpiece in Part I, 0024.g0.png in Tabula II)
+        # Sync inverted archival plates (0002.g1.png headpiece in §§ 1–9, 0024.g0.png in Tabula II)
         if ukey == "01-four-centers":
             plates = [*plates, "0002.g1.png"]
         for pl_name in dict.fromkeys(plates):
@@ -407,6 +331,7 @@ def assemble_edition(
             ex = excerpt or en_meta.get("excerpt") or ""
             fm_en = [
                 ":layout: book",
+                f":title: {title_en}",
                 f":canonical_id: {canon_id}",
                 f":breadcrumb_title: {crumb}",
                 f":order: {order_val}",
@@ -447,8 +372,9 @@ def assemble_edition(
                 ":layout: book",
                 ":type: la",
                 ":language: la",
+                f":title: {title_la}",
                 f":canonical_id: {canon_id}",
-                f":breadcrumb_title: {crumb}",
+                f":breadcrumb_title: {crumb_la}",
                 f":order: {order_val}",
             ]
             if folios_csv:
@@ -467,6 +393,7 @@ def assemble_edition(
             fm_sum = [
                 ":layout: book",
                 ":type: summary",
+                f":title: Summary — {title_en}",
                 f":canonical_id: {canon_id} (Summary)",
                 ":breadcrumb_title: Summary",
                 f":order: {order_val}",
@@ -480,18 +407,30 @@ def assemble_edition(
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=write):
                 changed_files.append("summary.rst")
 
-        # Track 4: Notes + deterministic GitHub folio provenance table -> notes.rst
+        # Track 4: Notes + compact GitHub provenance colophon -> notes.rst
         not_src = ed_dir / "notes" / f"{ukey}.rst"
+        not_title = f"Notes — {title_en}"
         if not_src.is_file():
             _, not_body = _split_source_meta_and_body(not_src.read_text(encoding="utf-8"))
         else:
-            not_title = f"{umeta.get('title_en', ukey)} — Notes"
             not_body = f"{not_title}\n{'=' * len(not_title)}"
-        not_body = re.split(r"\n+Folio Audit Trail & Scholarly Provenance\n-+", not_body)[0].strip()
-        prov_table = _render_provenance_table(folios, smap_folios, folios_dir, figures)
+        not_body = re.split(
+            r"\n+(?:Folio Audit Trail & Scholarly Provenance\n-+"
+            r"|\.\.\s+container::\s+provenance-colophon)",
+            not_body,
+        )[0].strip()
+        prov_colophon = render_provenance_colophon(
+            u_recs,
+            repo_root=root,
+            gh_org="geometor",
+            gh_repo="euler",
+            gh_branch="main",
+            unit_rel_docsrc=f"{EDITION_SLUG}/{ukey}",
+        )
         fm_not = [
             ":layout: book",
             ":type: notes",
+            f":title: {not_title}",
             f":canonical_id: {canon_id} (Notes)",
             ":breadcrumb_title: Notes",
             f":order: {order_val}",
@@ -501,7 +440,7 @@ def assemble_edition(
         if pages_str:
             fm_not.append(f":page: {pages_str}")
         fm_not.append(f":tracks: {UNIT_TRACKS}")
-        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_table
+        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_colophon
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=write):
             changed_files.append("notes.rst")
 

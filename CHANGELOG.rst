@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 24 1767 *Novi Commentarii* Tom. XI scans (``0001``–``0024``), removing invented ``Pars I–IV`` Latin divisions and modern anachronistic English headings (``Quadrances``, ``The Euler Line``) in favor of Euler's authentic continuous section ranges (``§§ 1–9``, ``§§ 10–18``, ``§§ 19–24``, ``§§ 25–34``, and ``Tabula II et Index Commentariorum`` / ``Plate II & Index``), moving all topical commentary cleanly into ``:excerpt:`` collection cards, ``summary.rst``, and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/euler/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, fixed pagination ``pp. 114–118`` → ``pp. 114–117`` and raw LaTeX in ``summaries/tabula_ii.rst``, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (112/112 badges resolved), ``pytest`` (12 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-01)
 ------------------
 
