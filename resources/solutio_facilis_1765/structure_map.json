@@ -10,30 +10,150 @@
   "content_folios": 24,
   "non_content_folios": 0,
   "folios": {
-    "0001": {"kind": "title_page", "printed_page": "Title", "unit": "title-la", "notes": "Novi Commentarii Tom. XI (1767) Title Page with copperplate vignette EN ADDIT FRUCTUS AETATE RECENTES (0001.g1.png)"},
-    "0002": {"kind": "body", "printed_page": "103", "unit": "solutio_facilis_1765/01-four-centers", "notes": "Memoir title, floral headpiece (0002.g1.png), §§ 1–2"},
-    "0003": {"kind": "body", "printed_page": "104", "unit": "solutio_facilis_1765/01-four-centers", "notes": "§§ 2–4, marginal Tab. II Fig. 1–4, CN [sic; lege CP]"},
-    "0004": {"kind": "body", "printed_page": "105", "unit": "solutio_facilis_1765/01-four-centers", "notes": "§§ 4–6, sig. O, orthogonal coordinates & Heron area"},
-    "0005": {"kind": "body", "printed_page": "106", "unit": "solutio_facilis_1765/01-four-centers", "notes": "§§ 6–8, centroid F (bc [sic; lege 6c]) & incenter G (ex A [sic; lege B])"},
-    "0006": {"kind": "body", "printed_page": "107", "unit": "solutio_facilis_1765/01-four-centers", "notes": "§§ 8–9 circumcenter H + mid-page unit-break to § 10 (sig. O 2)"},
-    "0007": {"kind": "body", "printed_page": "108", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§§ 10–11 elementary symmetric polynomials (p, q, r)"},
-    "0008": {"kind": "body", "printed_page": "109", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§ 12 distance EF² (sig. O 3)"},
-    "0009": {"kind": "body", "printed_page": "110", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§ 13 distance EG²"},
-    "0010": {"kind": "body", "printed_page": "111", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§§ 13–14 distance EH²"},
-    "0011": {"kind": "body", "printed_page": "112", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§§ 15–16 distances FG² and FH²"},
-    "0012": {"kind": "body", "printed_page": "113", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§§ 16–17 distance GH² = R² − 2Rr (sig. P)"},
-    "0013": {"kind": "body", "printed_page": "114", "unit": "solutio_facilis_1765/02-six-distances-euler-line", "notes": "§ 18 Euler Line & Stewart law + mid-page unit-break to § 19"},
-    "0014": {"kind": "body", "printed_page": "115", "unit": "solutio_facilis_1765/03-reconstruction-cubic", "notes": "§§ 19–21 Problem statement & invariants P, Q, R (sig. P 2)"},
-    "0015": {"kind": "body", "printed_page": "116", "unit": "solutio_facilis_1765/03-reconstruction-cubic", "notes": "§§ 21–23 Rational resolution, cubic & (5,6,7) benchmark"},
-    "0016": {"kind": "body", "printed_page": "117", "unit": "solutio_facilis_1765/03-reconstruction-cubic", "notes": "§§ 23–24 (Fig. 6) + mid-page unit-break to § 25 (Fig. 7, sig. P 3)"},
-    "0017": {"kind": "body", "printed_page": "118", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§§ 25–27 Double root forcing isosceles triangle"},
-    "0018": {"kind": "body", "printed_page": "119", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§§ 27–28 Collinear order regimes (Fig. 8, Fig. 9)"},
-    "0019": {"kind": "body", "printed_page": "120", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§§ 28–30 Half-segment d = ½EH & symmetric (e, f, k)"},
-    "0020": {"kind": "body", "printed_page": "121", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§§ 30–32 Diorismos inequalities & 60° family e = f (sig. Q)"},
-    "0021": {"kind": "body", "printed_page": "122", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§§ 32–33 General 60° factored solution"},
-    "0022": {"kind": "body", "printed_page": "123", "unit": "solutio_facilis_1765/04-collinear-isosceles-casus", "notes": "§ 34 Casus irreducibilis & angle trisection (sig. Q 2)"},
-    "0023": {"kind": "body", "printed_page": "571", "unit": "solutio_facilis_1765/tabula_ii", "notes": "Authentic 1767 Index Commentariorum — Mathematica (sig. Cccc 2)"},
-    "0024": {"kind": "plate", "printed_page": "Tab. II", "unit": "solutio_facilis_1765/tabula_ii", "notes": "Full folding copperplate Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II. (Fig. 1–9)"}
+    "0001": {
+      "kind": "title_page",
+      "printed_page": "Title",
+      "unit": "title-la",
+      "notes": "Novi Commentarii Tom. XI (1767) Title Page with copperplate vignette EN ADDIT FRUCTUS AETATE RECENTES (0001.g1.png)"
+    },
+    "0002": {
+      "kind": "body",
+      "printed_page": "103",
+      "unit": "solutio_facilis_1765/01-four-centers",
+      "notes": "Memoir title, floral headpiece (0002.g1.png), §§ 1–2"
+    },
+    "0003": {
+      "kind": "body",
+      "printed_page": "104",
+      "unit": "solutio_facilis_1765/01-four-centers",
+      "notes": "§§ 2–4, marginal Tab. II Fig. 1–4, CN [sic; lege CP]"
+    },
+    "0004": {
+      "kind": "body",
+      "printed_page": "105",
+      "unit": "solutio_facilis_1765/01-four-centers",
+      "notes": "§§ 4–6, sig. O, orthogonal coordinates & Heron area"
+    },
+    "0005": {
+      "kind": "body",
+      "printed_page": "106",
+      "unit": "solutio_facilis_1765/01-four-centers",
+      "notes": "§§ 6–8, centroid F (bc [sic; lege 6c]) & incenter G (ex A [sic; lege B])"
+    },
+    "0006": {
+      "kind": "body",
+      "printed_page": "107",
+      "unit": "solutio_facilis_1765/01-four-centers",
+      "notes": "§§ 8–9 circumcenter H + mid-page unit-break to § 10 (sig. O 2)"
+    },
+    "0007": {
+      "kind": "body",
+      "printed_page": "108",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§§ 10–11 elementary symmetric polynomials (p, q, r)"
+    },
+    "0008": {
+      "kind": "body",
+      "printed_page": "109",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§ 12 distance EF² (sig. O 3)"
+    },
+    "0009": {
+      "kind": "body",
+      "printed_page": "110",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§ 13 distance EG²"
+    },
+    "0010": {
+      "kind": "body",
+      "printed_page": "111",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§§ 13–14 distance EH²"
+    },
+    "0011": {
+      "kind": "body",
+      "printed_page": "112",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§§ 15–16 distances FG² and FH²"
+    },
+    "0012": {
+      "kind": "body",
+      "printed_page": "113",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§§ 16–17 distance GH² = R² − 2Rr (sig. P)"
+    },
+    "0013": {
+      "kind": "body",
+      "printed_page": "114",
+      "unit": "solutio_facilis_1765/02-six-distances-euler-line",
+      "notes": "§ 18 Euler Line & Stewart law + mid-page unit-break to § 19"
+    },
+    "0014": {
+      "kind": "body",
+      "printed_page": "115",
+      "unit": "solutio_facilis_1765/03-reconstruction-cubic",
+      "notes": "§§ 19–21 Problem statement & invariants P, Q, R (sig. P 2)"
+    },
+    "0015": {
+      "kind": "body",
+      "printed_page": "116",
+      "unit": "solutio_facilis_1765/03-reconstruction-cubic",
+      "notes": "§§ 21–23 Rational resolution, cubic & (5,6,7) benchmark"
+    },
+    "0016": {
+      "kind": "body",
+      "printed_page": "117",
+      "unit": "solutio_facilis_1765/03-reconstruction-cubic",
+      "notes": "§§ 23–24 (Fig. 6) + mid-page unit-break to § 25 (Fig. 7, sig. P 3)"
+    },
+    "0017": {
+      "kind": "body",
+      "printed_page": "118",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§§ 25–27 Double root forcing isosceles triangle"
+    },
+    "0018": {
+      "kind": "body",
+      "printed_page": "119",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§§ 27–28 Collinear order regimes (Fig. 8, Fig. 9)"
+    },
+    "0019": {
+      "kind": "body",
+      "printed_page": "120",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§§ 28–30 Half-segment d = ½EH & symmetric (e, f, k)"
+    },
+    "0020": {
+      "kind": "body",
+      "printed_page": "121",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§§ 30–32 Diorismos inequalities & 60° family e = f (sig. Q)"
+    },
+    "0021": {
+      "kind": "body",
+      "printed_page": "122",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§§ 32–33 General 60° factored solution"
+    },
+    "0022": {
+      "kind": "body",
+      "printed_page": "123",
+      "unit": "solutio_facilis_1765/04-collinear-isosceles-casus",
+      "notes": "§ 34 Casus irreducibilis & angle trisection (sig. Q 2)"
+    },
+    "0023": {
+      "kind": "body",
+      "printed_page": "571",
+      "unit": "solutio_facilis_1765/tabula_ii",
+      "notes": "Authentic 1767 Index Commentariorum — Mathematica (sig. Cccc 2)"
+    },
+    "0024": {
+      "kind": "plate",
+      "printed_page": "Tab. II",
+      "unit": "solutio_facilis_1765/tabula_ii",
+      "notes": "Full folding copperplate Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II. (Fig. 1–9)"
+    }
   },
   "collections": [
     {
@@ -58,7 +178,10 @@
       "excerpt": "Euler's 1765/1767 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical centers, and solving the inverse reconstruction problem via symmetric polynomials.",
       "card_image": "solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
       "media_style": "vector",
-      "anchors": ["solutio_facilis_1765-index", "euler-1765-index"],
+      "anchors": [
+        "solutio_facilis_1765-index",
+        "euler-1765-index"
+      ],
       "rubric": "*Solutio facilis problematum quorumdam geometricorum difficillimorum* — :person:`Leonhard Euler <euler>` (1765 / 1767, Eneström **E325**)",
       "title_page_lines": [
         "**Author:** :person:`Leonhard Euler <euler>`",
@@ -71,14 +194,17 @@
           "„Tum vero omnibus difficultatibus feliciter superatis insignes quaedam affectiones inter illa quatuor puncta se prodent, quarum cognitio in Geometria haud leuis momenti est censenda.“",
           "“Moreover, once all difficulties have been happily overcome, certain remarkable properties among those four points reveal themselves, the knowledge of which must be judged of no small importance in Geometry.”"
         ],
-        "attribution": ":person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104, folio ``0003``)"
+        "attribution": ":person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104)"
       },
       "separator_before_collection": true,
       "collection_heading": "Sections & Plate II",
-      "collection": {"sort": "order"},
+      "collection": {
+        "sort": "order"
+      },
       "extra_blocks": [
         ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary"
-      ]
+      ],
+      "intro": ".. picture:: 0001.g1.png\n   :class: archival-plate\n   :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).\n   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) inverted white-on-black for the Nocturnal Codex."
     }
   ],
   "units": [
@@ -90,11 +216,24 @@
       "title_en": "Sections 1–9",
       "title_la": "§§ 1–9",
       "pages": "103–107",
-      "folios": ["0002", "0003", "0004", "0005", "0006"],
-      "figures": ["0024.g1.svg", "0024.g2.svg", "0024.g3.svg", "0024.g4.svg"],
+      "folios": [
+        "0002",
+        "0003",
+        "0004",
+        "0005",
+        "0006"
+      ],
+      "figures": [
+        "0024.g1.svg",
+        "0024.g2.svg",
+        "0024.g3.svg",
+        "0024.g4.svg"
+      ],
       "card_image": "0024.g1.svg",
       "media_style": "vector",
-      "anchors_la": ["euler-01-la"],
+      "anchors_la": [
+        "euler-01-la"
+      ],
       "excerpt": "The Four Triangle Centers — Enumeration of the orthocenter E, centroid F, incenter G, and circumcenter H, statement of the inverse determination problems, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4)."
     },
     {
@@ -105,11 +244,24 @@
       "title_en": "Sections 10–18",
       "title_la": "§§ 10–18",
       "pages": "107–114",
-      "folios": ["0006", "0007", "0008", "0009", "0010", "0011", "0012", "0013"],
-      "figures": ["0024.g5.svg"],
+      "folios": [
+        "0006",
+        "0007",
+        "0008",
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013"
+      ],
+      "figures": [
+        "0024.g5.svg"
+      ],
       "card_image": "0024.g5.svg",
       "media_style": "vector",
-      "anchors_la": ["euler-02-la"],
+      "anchors_la": [
+        "euler-02-la"
+      ],
       "excerpt": "Six Mutual Distances & the Collinear Line of Centers — Elementary symmetric polynomials (p, q, r), closed-form derivation of all six squared inter-center distances (Rational Trigonometry quadrances, Formulas I–VI), collinearity of E, F, H (FH = 1/2 EF, the Euler line), and Stewart's four-center compatibility law (pp. 107–114, Tab. II Fig. 5)."
     },
     {
@@ -120,11 +272,21 @@
       "title_en": "Sections 19–24",
       "title_la": "§§ 19–24",
       "pages": "114–117",
-      "folios": ["0013", "0014", "0015", "0016"],
-      "figures": ["0024.g5.svg", "0024.g6.svg"],
+      "folios": [
+        "0013",
+        "0014",
+        "0015",
+        "0016"
+      ],
+      "figures": [
+        "0024.g5.svg",
+        "0024.g6.svg"
+      ],
       "card_image": "0024.g6.svg",
       "media_style": "vector",
-      "anchors_la": ["euler-03-la"],
+      "anchors_la": [
+        "euler-03-la"
+      ],
       "excerpt": "Reconstruction of the Triangle — Reduction of the inverse problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6)."
     },
     {
@@ -135,11 +297,25 @@
       "title_en": "Sections 25–34",
       "title_la": "§§ 25–34",
       "pages": "117–123",
-      "folios": ["0016", "0017", "0018", "0019", "0020", "0021", "0022"],
-      "figures": ["0024.g7.svg", "0024.g8.svg", "0024.g9.svg"],
+      "folios": [
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022"
+      ],
+      "figures": [
+        "0024.g7.svg",
+        "0024.g8.svg",
+        "0024.g9.svg"
+      ],
       "card_image": "0024.g7.svg",
       "media_style": "vector",
-      "anchors_la": ["euler-04-la"],
+      "anchors_la": [
+        "euler-04-la"
+      ],
       "excerpt": "Collinear & Isosceles Cases — Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9)."
     },
     {
@@ -151,12 +327,29 @@
       "title_en": "Plate II & Index",
       "title_la": "Tabula II et Index Commentariorum",
       "pages": "571, Tab. II",
-      "folios": ["0023", "0024"],
-      "figures": ["0024.g1.svg", "0024.g2.svg", "0024.g3.svg", "0024.g4.svg", "0024.g5.svg", "0024.g6.svg", "0024.g7.svg", "0024.g8.svg", "0024.g9.svg"],
-      "archival_plates": ["0024.g0.png"],
+      "folios": [
+        "0023",
+        "0024"
+      ],
+      "figures": [
+        "0024.g1.svg",
+        "0024.g2.svg",
+        "0024.g3.svg",
+        "0024.g4.svg",
+        "0024.g5.svg",
+        "0024.g6.svg",
+        "0024.g7.svg",
+        "0024.g8.svg",
+        "0024.g9.svg"
+      ],
+      "archival_plates": [
+        "0024.g0.png"
+      ],
       "card_image": "0024.g0.png",
       "media_style": "dark-plate",
-      "anchors_la": ["euler-tabula-ii-la"],
+      "anchors_la": [
+        "euler-tabula-ii-la"
+      ],
       "excerpt": "Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the printed Index Commentariorum (p. 571)."
     }
   ]

@@ -223,8 +223,8 @@ def _render_title_la(folios_dir: Path, book_docsrc: Path, *, write: bool) -> lis
         "   :class: archival-plate\n"
         "   :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS "
         "AETATE RECENTES from Novi Commentarii Tom. XI (1767).\n"
-        "   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page, "
-        "Folio 0001).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) "
+        "   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page).** "
+        "Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) "
         "inverted white-on-black for the Nocturnal Codex.\n"
     )
     if _write_if_changed(book_docsrc / "title-la.rst", content, write=write):
@@ -368,6 +368,34 @@ def assemble_edition(
                 emit_inline_folios=False,
             )
             _, la_body = _split_source_meta_and_body(raw_la)
+            # Sync calibrated 1767 Tab. II SVG diagrams alongside matching Latin paragraphs (§§ 6-9, 18, 20, 23, 25, 28)
+            fig_section_map = {
+                "0024.g1.svg": r"\*\*6\.\*\*",
+                "0024.g2.svg": r"\*\*7\.\*\*",
+                "0024.g3.svg": r"\*\*8\.\*\*",
+                "0024.g4.svg": r"\*\*9\.\*\*",
+                "0024.g5.svg": r"\*\*(?:18|20)\.\*\*",
+                "0024.g6.svg": r"\*\*23\.\*\*",
+                "0024.g7.svg": r"\*\*25\.\*\*",
+                "0024.g8.svg": r"\*\*28\.\*\*",
+                "0024.g9.svg": r"\*\*28\.\*\*",
+            }
+            if en_src.is_file():
+                for m_pic in re.finditer(r"(\.\.\s+picture::\s+(0024\.g\d+\.svg)(?:\n[ \t]+:[^\n]+)*)", en_body):
+                    pic_blk, svg_fn = m_pic.group(1), m_pic.group(2)
+                    if svg_fn in la_body:
+                        continue
+                    pat = fig_section_map.get(svg_fn)
+                    if pat and re.search(pat, la_body):
+                        la_body = re.sub(
+                            f"(^{pat})",
+                            pic_blk + "\n\n\\1",
+                            la_body,
+                            count=1,
+                            flags=re.M,
+                        )
+                    else:
+                        la_body = la_body.rstrip() + "\n\n" + pic_blk
             fm_la = [
                 ":layout: book",
                 ":type: la",

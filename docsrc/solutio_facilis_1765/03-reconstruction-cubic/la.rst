@@ -129,3 +129,11 @@ et aequatio cubica hinc oritur :
    z^3 - 18zz + 107z - 210 = 0
 
 cuius tres radices manifesto sunt :math:`5, 6, 7` quae sunt ipsa tria latera trianguli satisfacientis.
+
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — The four points E, F, G, H with E, F, H on a straight line
+   :caption: **Tab. II, Fig. 5 (§ 20):** Given the positions of :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>`, :g:`H <0024.g5:H>` linked by segments :g:`GH <0024.g5:/ G H />` :math:`= f`, :g:`FH <0024.g5:/ F H />` :math:`= g`, :g:`FG <0024.g5:/ F G />` :math:`= h`, to construct the triangle.
+
+.. picture:: 0024.g6.svg
+   :alt: Tab. II, Fig. 6 — Configuration of E, F, G, H for triangle (5, 6, 7)
+   :caption: **Tab. II, Fig. 6 (§ 23):** Configuration of :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` for the triangle :math:`(a, b, c) = (5, 6, 7)`.

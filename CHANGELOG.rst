@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.2 (2026-12-08)
+------------------
+
+- **fixed**: Scrubbed residual reading-track folio leaks in ``resources/solutio_facilis_1765/`` (``structure_map.json``, ``en/tabula_ii.rst``), removed redundant inline rubric/heading leads, and verified zero-diff ``publish assemble --check`` and clean HTML + EPUB 3.
+
 0.2.1 (2026-12-06)
 ------------------
 

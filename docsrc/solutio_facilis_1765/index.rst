@@ -40,7 +40,12 @@ An Easy Solution of Certain Very Difficult Geometric Problems
 
    “Moreover, once all difficulties have been happily overcome, certain remarkable properties among those four points reveal themselves, the knowledge of which must be judged of no small importance in Geometry.”
 
-   — :person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104, folio ``0003``)
+   — :person:`Leonhard Euler <euler>`, :cite:`*Solutio facilis* <euler_1765>`, § 3 (p. 104)
+
+.. picture:: 0001.g1.png
+   :class: archival-plate
+   :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).
+   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) inverted white-on-black for the Nocturnal Codex.
 
 ----
 
