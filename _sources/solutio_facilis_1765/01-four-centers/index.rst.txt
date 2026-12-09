@@ -17,6 +17,11 @@ Sections 1–9
 
 .. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 103–107)
 
+.. picture:: 0002.g1.png
+   :class: archival-plate
+   :alt: Decorative typographic floral headpiece ornament on p. 103
+   :caption: Typographic floral headpiece ornament opening Euler's *Solutio facilis* (p. 103, 1767).
+
 .. contents:: Sections
    :local:
    :depth: 2

@@ -35,4 +35,4 @@ Solutio facilis problematum quorumdam geometricorum difficillimorum
 .. picture:: 0001.g1.png
    :class: archival-plate
    :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).
-   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page, Folio 0001).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) inverted white-on-black for the Nocturnal Codex.
+   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) inverted white-on-black for the Nocturnal Codex.

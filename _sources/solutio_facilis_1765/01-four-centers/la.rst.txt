@@ -60,6 +60,10 @@ Hinc igitur situm cuiusque horum quatuor punctorum respectu basis :math:`AB` seo
 
 .. rubric:: I. *Pro intersectione perpendiculorum* E.
 
+.. picture:: 0024.g1.svg
+   :alt: Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E
+   :caption: **Tab. II, Fig. 1 (§§ 4–6):** Triangle :g:`ABC <0024.g1:< A B C >>` with altitudes :g:`AM <0024.g1:/ A M />`, :g:`BN <0024.g1:/ B N />`, :g:`CP <0024.g1:/ C P />` intersecting at orthocenter :g:`E <0024.g1:E>`.
+
 **6.** Primo ex elementis constat fore:
 
 .. math::
@@ -82,6 +86,10 @@ Quocirca situs puncti :math:`E` respectu basis :math:`AB` ita definitur vt sit
 
 .. rubric:: II. *Pro centro grauitatis* F.
 
+.. picture:: 0024.g2.svg
+   :alt: Tab. II, Fig. 2 — Triangle ABC with medians Aa, Bb, Cc intersecting at centroid F, ordinate FQ, and dashed altitude CP
+   :caption: **Tab. II, Fig. 2 (§§ 4, 7):** Medians :g:`Aa <0024.g2:/ A a />`, :g:`Bb <0024.g2:/ B b />`, :g:`Cc <0024.g2:/ C c />` meeting at centroid :g:`F <0024.g2:F>`, perpendicular :g:`FQ <0024.g2:/ F Q />`, and dashed altitude :g:`CP <0024.g2:/ C P />`.
+
 **7.** Demisso ex angulo :math:`C` in basin :math:`AB` perpendiculo :math:`CP` habemus vt ante :math:`AP = \frac{cc + bb - aa}{2c}` et :math:`CP = \frac{2A}{c}`.
 
 Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et :math:`cQ = \frac{1}{3}cP`. Cum autem sit :math:`Ac = \frac{1}{2}c` erit :math:`cP = \frac{bb - aa}{2c}` ideoque :math:`cQ = \frac{bb - aa}{bc}` [*sic*; lege :math:`6c`], et consequenter :math:`AQ = \frac{3cc + bb - aa}{bc}` [*sic*; lege :math:`6c`]. Quam ob rem situs puncti :math:`F` respectu basis :math:`AB` ita definitur, vt sit:
@@ -92,6 +100,10 @@ Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et
 
 .. rubric:: III. *Pro centro circuli inscripti* G.
 
+.. picture:: 0024.g3.svg
+   :alt: Tab. II, Fig. 3 — Triangle ABC with internal angle bisectors Aα, Bβ, Cγ meeting at incenter G and inradius GR
+   :caption: **Tab. II, Fig. 3 (§§ 4, 8):** Angle bisectors :g:`Aα <0024.g3:/ A alpha />`, :g:`Bβ <0024.g3:/ B beta />`, :g:`Cγ <0024.g3:/ C gamma />` meeting at incenter :g:`G <0024.g3:G>`, with perpendicular :g:`GR <0024.g3:/ G R />` onto base :g:`AB <0024.g3:/ A B />`.
+
 **8.** Cum :math:`GR` sit radius circuli inscripti, erit :math:`\frac{1}{2}GR(a + b + c)` area trianguli :math:`= A` vnde fit :math:`GR = \frac{2A}{a + b + c}`. Tum vero posito segmento :math:`AR = x`, si ab :math:`AC` ex :math:`A` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :math:`C` distat interuallo :math:`= b - x`. Deinde ob :math:`BR = c - x` si a latere :math:`BC` ex :math:`A` [*sic*; lege :math:`B`] aequale interuallum :math:`c - x` rescindatur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :math:`G` respectu basis :math:`AB` ita definitur vt sit:
 
 .. math::
@@ -99,6 +111,10 @@ Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et
    AR = \frac{c + b - a}{2} \quad \text{et} \quad RG = \frac{2A}{a + b + c}.
 
 .. rubric:: IV. *Pro centro circuli circumscripti* H.
+
+.. picture:: 0024.g4.svg
+   :alt: Tab. II, Fig. 4 — Triangle ABC with perpendicular bisectors SH, TH, VH meeting at circumcenter H, circumradius AH, and dashed altitudes AM, CP
+   :caption: **Tab. II, Fig. 4 (§§ 4, 9):** Perpendicular bisectors :g:`SH <0024.g4:/ S H />`, :g:`TH <0024.g4:/ T H />`, :g:`VH <0024.g4:/ V H />` meeting at circumcenter :g:`H <0024.g4:H>`, with circumradius :g:`AH <0024.g4:/ A H />` and dashed altitudes :g:`AM <0024.g4:/ A M />`, :g:`CP <0024.g4:/ C P />`.
 
 **9.** Hic quidem statim est ex constructione :math:`AS = \frac{1}{2}c`. Tum vero ex :math:`A` in :math:`BC` ducto perpendiculo :math:`AM`, erit :math:`AM = \frac{2A}{a}` et :math:`CM = \frac{aa + bb - cc}{2a}`. Iuncta autem recta :math:`AH` ex natura circuli liquet fore angulum :math:`AHS` aequalem angulo :math:`ACB`, ideoque triangulum :math:`AHS` simile erit triangulo :math:`ACM` vnde fit;
 

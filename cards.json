@@ -207,7 +207,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/euler/changelog.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Publication-Grade Title & Track-Language Parity: Verified all 24 1767 Novi Commentarii Tom. XI scans (0001–0024), removing invented Pars I–IV Latin divisions and modern anachronistic English headings (Quadrances, The Euler Line) in favor…",
+      "description": "fixed: Scrubbed residual reading-track folio leaks in resources/solutio_facilis_1765/ (structure_map.json, en/tabula_ii.rst), removed redundant inline rubric/heading leads, and verified zero-diff publish assemble --check and clean HTML +…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
@@ -479,6 +479,26 @@
         "categories": [
           "codex",
           "polish"
+        ]
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Heading Hygiene & Resource-Root Folio Cleanup (v0.2.2)",
+      "url": "https://geometor.github.io/euler/log/26.342-193000/",
+      "kicker": "GEOMETOR • euler",
+      "description": "fixed: Scrubbed residual reading-track folio leaks in resources/solutio_facilis_1765/ (structure_map.json, en/tabula_ii.rst), removed redundant inline rubric/heading leads, and verified zero-diff publish assemble --check and clean HTML +…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Heading Hygiene & Resource-Root Folio Cleanup (v0.2.2)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.2.2"
         ]
       }
     },
@@ -999,7 +1019,7 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
-      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
+      "image_alt": "Decorative typographic floral headpiece ornament on p. 103",
       "media_style": "vector",
       "facets": {
         "languages": [
@@ -1031,6 +1051,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0002.g1_300w_e8ca2b9e.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_thumb_66b0b211f3.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 77,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_hero_9e26661d23.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 77,
       "image_alt": "Decorative typographic floral headpiece ornament on p. 103",
       "facets": {
         "languages": [
@@ -1052,8 +1078,14 @@
       "description": "In § 1 (p. 103), Euler takes for granted the concurrency of all four cevian and perpendicular families. Historically:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
-      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0002.g1_300w_e8ca2b9e.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_thumb_66b0b211f3.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 77,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_hero_9e26661d23.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 77,
+      "image_alt": "Decorative typographic floral headpiece ornament on p. 103",
       "facets": {
         "languages": [
           "English",
@@ -1074,8 +1106,14 @@
       "description": "Problem Statement (§§ 1–3): Euler isolates the four classical concurrency centers of a non-equilateral plane triangle \\triangle ABC with side lengths BC = a, AC = b, AB = c, and area \\mathcal{A}:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0024.g1.svg",
-      "image_alt": "Tab. II, Fig. 1 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter E",
+      "image": "https://geometor.github.io/euler/solutio_facilis_1765/01-four-centers/0002.g1_300w_e8ca2b9e.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_thumb_66b0b211f3.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 77,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0002_g1_300w_e8ca2b9e_hero_9e26661d23.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 77,
+      "image_alt": "Decorative typographic floral headpiece ornament on p. 103",
       "facets": {
         "languages": [
           "English",
@@ -1391,7 +1429,7 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
-      "image_alt": "An Easy Solution of Certain Very Difficult Geometric Problems",
+      "image_alt": "Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).",
       "media_style": "vector",
       "facets": {
         "author": "Leonhard Euler",
@@ -1422,6 +1460,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/0001.g1_300w_798febad.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0001_g1_300w_798febad_thumb_b0b418eca0.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 140,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0001_g1_300w_798febad_hero_25e574814f.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 140,
       "image_alt": "Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).",
       "facets": {
         "languages": [
@@ -1444,6 +1488,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0.png",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0024_g0_thumb_3d54031d30.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 571,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0024_g0_hero_35899a1193.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1141,
       "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
       "media_style": "dark-plate",
       "facets": {
@@ -1467,6 +1517,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_thumb_8ab8a581b4.webp",
+      "image_thumb_width": 252,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_hero_6474e32154.webp",
+      "image_hero_width": 252,
+      "image_hero_height": 300,
       "image_alt": "Nov. Comm. Acad. Sc. Petr. Tom. XI. Tab. II. copperplate sheet (Fig. 1–Fig. 9)",
       "facets": {
         "languages": [
@@ -1489,6 +1545,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_thumb_8ab8a581b4.webp",
+      "image_thumb_width": 252,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_hero_6474e32154.webp",
+      "image_hero_width": 252,
+      "image_hero_height": 300,
       "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
       "facets": {
         "languages": [
@@ -1511,6 +1573,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/tabula_ii/0024.g0_300w_5ce4be78.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_thumb_8ab8a581b4.webp",
+      "image_thumb_width": 252,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0024_g0_300w_5ce4be78_hero_6474e32154.webp",
+      "image_hero_width": 252,
+      "image_hero_height": 300,
       "image_alt": "Full 1767 copperplate folding sheet Tabula II (Figs. 1–9) from Leonhard Euler's Solutio facilis (E325), inverted for the Nocturnal Codex.",
       "facets": {
         "languages": [
@@ -1534,6 +1602,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image": "https://geometor.github.io/euler/solutio_facilis_1765/0001.g1_300w_798febad.webp",
+      "image_thumb": "https://geometor.github.io/euler/_thumbs/0001_g1_300w_798febad_thumb_b0b418eca0.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 140,
+      "image_hero": "https://geometor.github.io/euler/_thumbs/0001_g1_300w_798febad_hero_25e574814f.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 140,
       "image_alt": "Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).",
       "facets": {
         "author": "Leonhardus Euler",

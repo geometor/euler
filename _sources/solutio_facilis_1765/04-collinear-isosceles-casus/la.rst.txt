@@ -192,3 +192,15 @@ quae sunt :math:`y = \frac{3(kk - 2ff) \pm k\sqrt{3(4ff - kk)}}{2}` sicque tria 
    \end{aligned}
 
 vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 36''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.
+
+.. picture:: 0024.g7.svg
+   :alt: Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H
+   :caption: **Tab. II, Fig. 7 (§ 25):** All four centers :g:`E <0024.g7:E>`, :g:`G <0024.g7:G>`, :g:`F <0024.g7:F>`, :g:`H <0024.g7:H>` lying along a single straight line :g:`EH <0024.g7:/ E H />`.
+
+.. picture:: 0024.g8.svg
+   :alt: Tab. II, Fig. 8 — Isosceles collinear ray O...E-G-F-H when a > c
+   :caption: **Tab. II, Fig. 8 (§§ 28–29):** Collinear ordering :g:`O <0024.g8:O>` :math:`\cdots` :g:`E <0024.g8:E>` – :g:`G <0024.g8:G>` – :g:`F <0024.g8:F>` – :g:`H <0024.g8:H>` when :math:`a > c`.
+
+.. picture:: 0024.g9.svg
+   :alt: Tab. II, Fig. 9 — Isosceles collinear ray O...H-F-G-E when a < c
+   :caption: **Tab. II, Fig. 9 (§§ 28–29):** Reversed collinear ordering :g:`O <0024.g9:O>` :math:`\cdots` :g:`H <0024.g9:H>` – :g:`F <0024.g9:F>` – :g:`G <0024.g9:G>` – :g:`E <0024.g9:E>` when :math:`a < c`.

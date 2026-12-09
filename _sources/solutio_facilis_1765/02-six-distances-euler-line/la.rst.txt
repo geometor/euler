@@ -306,3 +306,7 @@ vnde facta substitutione colligitur
    \end{aligned}
 
 [*in marg.:* Tab. II. Fig. 5.] vbi euidens est, esse :math:`EH = \frac{3}{2}EF` et :math:`FH = \frac{1}{2}EF`, sicque punctum :math:`H` per puncta :math:`E, F` sponte determinatur, scilicet si tria puncta :math:`E, F, G` forment triangulum :math:`EFG` tum quartum punctum :math:`H` ita in recta :math:`EF` producta erit situm vt sit :math:`FH = \frac{1}{2}EF` ideoque :math:`EH = \frac{3}{2}EF`. Hinc vero deducitur :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, quod cum valoribus inventis apprime congruit.
+
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — Collinear points E, F, H (EF = 2FH) and triangle EGH
+   :caption: **Tab. II, Fig. 5 (§ 18):** Collinear points :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` with :g:`EF <0024.g5:/ E F />` :math:`= 2` :g:`FH <0024.g5:/ F H />` alongside :g:`G <0024.g5:G>`.
