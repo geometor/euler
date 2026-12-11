@@ -9,7 +9,7 @@
 Sections 19–24
 ==============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 114–117)
+.. rubric:: *Problema inversum et resolutio per aequationem cubicam* (1767, pp. 114–117)
 
 .. contents:: Sections
    :local:

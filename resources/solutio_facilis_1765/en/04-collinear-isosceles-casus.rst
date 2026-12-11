@@ -9,7 +9,7 @@
 Sections 25–34
 ==============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 117–123)
+.. rubric:: *Casus quo quatuor puncta in directum sunt sita et casus irreducibilis* (1767, pp. 117–123)
 
 .. contents:: Sections
    :local:
@@ -105,14 +105,14 @@ whence, because the feet :math:`P, Q, R, S` coincide at the midpoint of the base
 
 Here it is fitting to contemplate two cases according as :math:`a > c` or :math:`a < c`, for if :math:`a = c`, i.e. an equilateral triangle, all four points coalesce into one:
 
-* **I. If** :math:`a > c`: the points will be arranged as `Tab. II, Fig. 8` shows, where :math:`HF = \tfrac{1}{3}EH` or :math:`EF = \tfrac{2}{3}EH` and :math:`EG < \tfrac{1}{2}EH`; and in this case the midpoint :math:`O` of the base falls on the straight line :math:`HE` produced beyond :math:`E`, so that :math:`OE = \frac{c^2}{2\sqrt{4a^2 - c^2}}`.
-* **II. If** :math:`a < c`: the points will be arranged as `Fig. 9` shows, where again :math:`HF = \tfrac{1}{3}EH` or :math:`EF = \tfrac{2}{3}EH`, whereas :math:`EG > \tfrac{1}{2}EH`. In this case, however, the midpoint :math:`O` of the base falls on the straight line :math:`EH` produced beyond :math:`H`, so that
+* **I. If** :math:`a > c`: the points will be arranged as `Tab. II, Fig. 8` shows, where :g:`HF <0024.g8:/ F H />` :math:`= \tfrac{1}{3}` :g:`EH <0024.g8:/ E H />` or :g:`EF <0024.g8:/ E F />` :math:`= \tfrac{2}{3}` :g:`EH <0024.g8:/ E H />` and :g:`EG <0024.g8:/ E G />` :math:`< \tfrac{1}{2}` :g:`EH <0024.g8:/ E H />`; and in this case the midpoint :g:`O <0024.g8:O>` of the base falls on the straight line :g:`HE <0024.g8:/ E H />` produced beyond :g:`E <0024.g8:E>`, so that :math:`OE = \frac{c^2}{2\sqrt{4a^2 - c^2}}`.
+* **II. If** :math:`a < c`: the points will be arranged as `Fig. 9` shows, where again :g:`HF <0024.g9:/ H F />` :math:`= \tfrac{1}{3}` :g:`EH <0024.g9:/ H E />` or :g:`EF <0024.g9:/ F E />` :math:`= \tfrac{2}{3}` :g:`EH <0024.g9:/ H E />`, whereas :g:`EG <0024.g9:/ G E />` :math:`> \tfrac{1}{2}` :g:`EH <0024.g9:/ H E />`. In this case, however, the midpoint :g:`O <0024.g9:O>` of the base falls on the straight line :g:`EH <0024.g9:/ H E />` produced beyond :g:`H <0024.g9:H>`, so that
 
 .. math::
 
    HO = \frac{2a^2 - c^2}{2\sqrt{4a^2 - c^2}},
 
-whence if :math:`2a^2 < c^2` [an obtuse isosceles triangle], the point :math:`O` even falls between :math:`H` and :math:`E`.
+whence if :math:`2a^2 < c^2` [an obtuse isosceles triangle], the point :g:`O <0024.g9:O>` even falls between :g:`H <0024.g9:H>` and :g:`E <0024.g9:E>`.
 
 .. _euler-en-s29:
 
@@ -121,7 +121,7 @@ whence if :math:`2a^2 < c^2` [an obtuse isosceles triangle], the point :math:`O`
 
 Given therefore on a straight line the three points :math:`E, G`, and :math:`H` such that :math:`G` is situated between the extremes :math:`E` and :math:`H`, one must inspect whether :math:`EG < \tfrac{1}{2}EH` or :math:`EG > \tfrac{1}{2}EH`:
 
-* **In the former case**, where :math:`EG < \tfrac{1}{2}EH` (`Tab. II, Fig. 8`), let :math:`EH = 2d` and :math:`EG = d - e`; hence there is found:
+* **In the former case**, where :g:`EG <0024.g8:/ E G />` :math:`< \tfrac{1}{2}` :g:`EH <0024.g8:/ E H />` (`Tab. II, Fig. 8`), let :g:`EH <0024.g8:/ E H />` :math:`= 2d` and :g:`EG <0024.g8:/ E G />` :math:`= d - e`; hence there is found:
 
   .. math::
 
@@ -129,7 +129,7 @@ Given therefore on a straight line the three points :math:`E, G`, and :math:`H` 
      c = \frac{d - e}{2e}\sqrt{(d + 3e)(3d + e)}, \qquad
      OE = \frac{(d - e)^2}{4e}.
 
-* **In the latter case**, where :math:`EG > \tfrac{1}{2}EH` (`Fig. 9`), let :math:`EH = 2d` and :math:`EG = d + e`; hence there is collected:
+* **In the latter case**, where :g:`EG <0024.g9:/ G E />` :math:`> \tfrac{1}{2}` :g:`EH <0024.g9:/ H E />` (`Fig. 9`), let :g:`EH <0024.g9:/ H E />` :math:`= 2d` and :g:`EG <0024.g9:/ G E />` :math:`= d + e`; hence there is collected:
 
   .. math::
 
@@ -173,9 +173,9 @@ and the roots of the equation :math:`z^3 - pz^2 + qz - r = 0` give the sides of 
 
 .. math::
 
-   y^3 - y^2 + \frac{(2e^4 + f^4 + k^4 - 6e^2f^2 - 3e^2k^2 + 2f^2k^2)y - f^2(k^2 - 2e^2 - f^2)(2e^2 + 2f^2 - k^2)/( \dots )}{P} = 0
+   y^3 - y^2 + \frac{(2e^4 + f^4 + k^4 - 6e^2f^2 - 3e^2k^2 + 2f^2k^2)y - f^2(k^2 - 2e^2 - f^2)}{4e^4 + 11f^4 + 3k^4 - 12e^2f^2 - 8e^2k^2 + 2f^2k^2} = 0
 
-[written in the folio with common denominator :math:`4e^4 + 11f^4 + 3k^4 - 12e^2f^2 - 8e^2k^2 + 2f^2k^2`].
+[printed with :math:`+ 3e^2k^2` for :math:`- 3e^2k^2` in the 1767 folio].
 
 .. _euler-en-s31:
 

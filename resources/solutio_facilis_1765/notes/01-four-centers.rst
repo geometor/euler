@@ -36,11 +36,12 @@ Direct visual inspection of the 1767 *Novi Commentarii* page scans reveals three
 3. Exact Rational Verification on the Canonical (15, 13, 14) Triangle
 ---------------------------------------------------------------------
 
-In :func:`geometor.euler.construct_euler_1765_centers`, placing :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)` gives integer side lengths :math:`a = 15`, :math:`b = 13`, :math:`c = 14` and integer area :math:`\mathcal{A} = 84`. Evaluating Euler's four coordinate pairs from §§ 6–9 yields exact rational points with zero radicals:
+In :func:`geometor.euler.construct_euler_1765_centers`, placing :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)` gives integer side lengths :math:`a = 15`, :math:`b = 13`, :math:`c = 14` and integer area :math:`\mathcal{A} = 84`. Evaluating Euler's four coordinate pairs from §§ 6–9 yields exact rational points with zero radicals, alongside the nine-point center :math:`N = X(5) = \operatorname{mid}(E, H)`:
 
 .. math::
 
    E = X(4) = \left(5,\; \frac{15}{4}\right), \quad
    F = X(2) = \left(\frac{19}{3},\; 4\right), \quad
    G = X(1) = (6,\; 4), \quad
-   H = X(3) = \left(7,\; \frac{33}{8}\right).
+   H = X(3) = \left(7,\; \frac{33}{8}\right), \quad
+   N = X(5) = \left(6,\; \frac{63}{16}\right).

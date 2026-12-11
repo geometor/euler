@@ -13,4 +13,4 @@
    b &= \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cdot\cos.\left(60^\circ + \frac{1}{3}\alpha\right)
    \end{aligned}
 
-vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 36''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.
+vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 30''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.

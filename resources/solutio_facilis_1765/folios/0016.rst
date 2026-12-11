@@ -8,6 +8,10 @@
 
    EF^2 = \frac{155}{72}; \quad EG^2 = \frac{11}{8}; \quad EH^2 = \frac{155}{32}; \quad FG^2 = \frac{1}{9}; \quad FH^2 = \frac{155}{288}; \quad GH^2 = \frac{35}{32}
 
+.. picture:: 0024.g6.svg
+   :alt: Tab. II, Fig. 6 — Situs quatuor punctorum E, F, G, H pro exemplo a = 5, b = 6, c = 7
+   :caption: **Tab. II, Fig. 6 (§ 23):** Situs quatuor punctorum :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` pro triangulo :math:`(a, b, c) = (5, 6, 7)`.
+
 [*in marg.:* Tab. II. Fig. 6.] vnde situs horum punctorum talis prodit vti in fig. 6. repraesentatur. Cum igitur habeamus :
 
 .. math::
@@ -39,6 +43,10 @@ cuius tres radices manifesto sunt :math:`5, 6, 7` quae sunt ipsa tria latera tri
 .. unit-break:: solutio_facilis_1765/04-collinear-isosceles-casus
 
 .. rubric:: Casus quo quatuor puncta in directum sunt sita.
+
+.. picture:: 0024.g7.svg
+   :alt: Tab. II, Fig. 7 — Casus quo quatuor puncta E, G, F, H in directum sunt sita
+   :caption: **Tab. II, Fig. 7 (§ 25):** Quatuor centra :g:`E <0024.g7:E>`, :g:`G <0024.g7:G>`, :g:`F <0024.g7:F>`, :g:`H <0024.g7:H>` in eadem recta :g:`EH <0024.g7:/ E H />` posita.
 
 25\. [*in marg.:* Fig. 7.] Hoc ergo casu cum sit :
 

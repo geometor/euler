@@ -34,6 +34,9 @@ import sympy.geometry as spg
 from geometor.model import (
     Model,
     ProofAssertionError,
+    cross_ratio,
+    is_harmonic,
+    line_spread,
     proposition,
     quadrance,
     zero_test,
@@ -122,9 +125,15 @@ class EulerCentersResult:
     x2_centroid_F: spg.Point
     x3_circumcenter_H: spg.Point
     x4_orthocenter_E: spg.Point
+    x5_nine_point_N: spg.Point
     euler_line: spg.Line
     circumcircle: spg.Circle
     incircle: spg.Circle
+    nine_point_circle: spg.Circle
+    altitude_feet: tuple[spg.Point, spg.Point, spg.Point]
+    side_midpoints: tuple[spg.Point, spg.Point, spg.Point]
+    euler_midpoints: tuple[spg.Point, spg.Point, spg.Point]
+    harmonic_cross_ratio: sp.Expr
 
 
 def solve_euler_reconstruction_cubic(
@@ -347,6 +356,22 @@ def prove_euler_1765_identities() -> EulerIdentitiesReport:
     gs_jb_sq = _dist_sq(x_f, y_f, x_jb, y_jb)
     gs_jc_sq = _dist_sq(x_f, y_f, x_jc, y_jc)
 
+    # Euler § 25 collinear/isosceles denominator square factorization
+    f_sym, h_sym, k_sym = sp.symbols("f h k", positive=True)
+    res_sec25_collinear_sq = sp.expand(
+        3 * (f_sym - h_sym) ** 2 + 6 * h_sym**2 - 2 * f_sym**2 - (f_sym - 3 * h_sym) ** 2
+    )
+
+    # Euler § 32–33 60-degree family (EG = GH = f): c^2 = a^2 + b^2 - a*b
+    a_60 = (k_sym**2 - 2 * f_sym**2) * sp.sqrt(3) / (
+        2 * sp.sqrt(4 * f_sym**2 - k_sym**2)
+    ) + k_sym / 2
+    b_60 = (k_sym**2 - 2 * f_sym**2) * sp.sqrt(3) / (
+        2 * sp.sqrt(4 * f_sym**2 - k_sym**2)
+    ) - k_sym / 2
+    c_60 = f_sym**2 * sp.sqrt(3) / sp.sqrt(4 * f_sym**2 - k_sym**2)
+    res_sec33_angle60 = sp.cancel(a_60**2 + b_60**2 - a_60 * b_60 - c_60**2)
+
     symbolic_residuals: dict[str, sp.Expr] = {
         "euler_sec10_heron_pqr": res_heron_sym,
         "euler_sec16_collinear_x": res_euler_line_x,
@@ -362,6 +387,8 @@ def prove_euler_1765_identities() -> EulerIdentitiesReport:
         "euler_sec18_stewart_4GH2_2EG2": sp.cancel(
             4 * gh_sq_coord + 2 * eg_sq_coord - (3 * ef_sq_coord + 6 * fg_sq_coord)
         ),
+        "euler_sec25_collinear_denom_sq": res_sec25_collinear_sq,
+        "euler_sec33_60deg_law_of_cosines": res_sec33_angle60,
         "feuerbach_sec05_exradii_4R": res_fb_sec5_exradii_sum,
         "feuerbach_sec28_sum_radii_sq": res_fb_sec28_radii_sq,
         "feuerbach_sec49_KS_inc": sp.cancel(
@@ -588,6 +615,25 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         x3_h, x4_e, ID="euler_line", classes=["euler_line", "result"], intersect=False, by="E325.16"
     )
 
+    # 6. Altitude feet, Euler midpoints, nine-point center X(5), and nine-point circle
+    ha = construct_altitude_foot(model, pt_a, pt_b, pt_c, ID="Ha", classes=["altitude_foot"])
+    hb = construct_altitude_foot(model, pt_b, pt_c, pt_a, ID="Hb", classes=["altitude_foot"])
+    hc = construct_altitude_foot(model, pt_c, pt_a, pt_b, ID="Hc", classes=["altitude_foot"])
+    ea = construct_midpoint(model, pt_a, x4_e, ID="Ea", classes=["euler_midpoint"])
+    eb = construct_midpoint(model, pt_b, x4_e, ID="Eb", classes=["euler_midpoint"])
+    ec = construct_midpoint(model, pt_c, x4_e, ID="Ec", classes=["euler_midpoint"])
+    x5_n = construct_midpoint(
+        model, x4_e, x3_h, ID="X5", classes=["center", "nine_point", "result"]
+    )
+    nine_point_circle = model.construct_circle(
+        x5_n,
+        mc,
+        ID="nine_point_circle",
+        classes=["nine_point_circle", "result"],
+        intersect=False,
+        by="Feuerbach.26",
+    )
+
     # Act III: Deductive Verification
     model.assert_incident(x4_e, alt_c, by="E325.2", label="Three altitudes concur at E = X(4)")
     model.assert_incident(x2_f, med_c, by="E325.3", label="Three medians concur at F = X(2)")
@@ -609,6 +655,24 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         label="Orthocenter E, centroid F, circumcenter H are collinear",
     )
     model.assert_incident(x2_f, euler_line, by="E325.16")
+    model.assert_incident(
+        x5_n,
+        euler_line,
+        by="Feuerbach.54",
+        label="Nine-point center X(5) lies on the Euler line",
+    )
+
+    for np_pt in (ma, mb, mc, ha, hb, hc, ea, eb, ec):
+        model.assert_incident(np_pt, nine_point_circle, by="Feuerbach.26")
+
+    if not zero_test(line_spread(alt_c, line_ab) - sp.Integer(1)):
+        raise ProofAssertionError("Altitude spread s(alt_C, AB) != 1.")
+    if not zero_test(line_spread(pbis_ab, line_ab) - sp.Integer(1)):
+        raise ProofAssertionError("Perpendicular bisector spread s(pbis_c, AB) != 1.")
+
+    cr_euler = cross_ratio(x4_e, x2_f, x5_n, x3_h)
+    if not is_harmonic(x4_e, x2_f, x5_n, x3_h) or not zero_test(cr_euler + sp.Integer(1)):
+        raise ProofAssertionError(f"Euler harmonic range (X4, X2; X5, X3) = -1 failed: {cr_euler}")
 
     # Verify Euler's exact metric invariants on the constructed points
     q_ef = quadrance(x4_e, x2_f)
@@ -619,6 +683,8 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
     q_gh = quadrance(x1_g, x3_h)
     q_r_circ = quadrance(x3_h, pt_a)
     q_r_inc = quadrance(x1_g, inc_foot)
+    q_r9 = quadrance(x5_n, mc)
+    q_ng = quadrance(x5_n, x1_g)
 
     if not zero_test(q_ef - 4 * q_fh):
         raise ProofAssertionError(f"Euler ratio EF^2 = 4*FH^2 failed: {q_ef} != {4 * q_fh}")
@@ -628,6 +694,10 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         raise ProofAssertionError(
             "Euler-Stewart relation 4*GH^2 + 2*EG^2 = 3*EF^2 + 6*FG^2 failed."
         )
+    if not zero_test(4 * q_r9 - q_r_circ):
+        raise ProofAssertionError("Nine-point radius identity 4*R_9^2 = R^2 failed.")
+    if not zero_test((q_r9 + q_r_inc - q_ng) ** 2 - 4 * q_r9 * q_r_inc):
+        raise ProofAssertionError("Feuerbach tangency quadrance Q(N, G) = (R/2 - r)^2 failed.")
 
     # Euler's Theorem (§ 18 VI): GH^2 = R^2 - 2*R*r  <=>  (R^2 - GH^2)^2 == 4 * R^2 * r^2
     if not zero_test((q_r_circ - q_gh) ** 2 - 4 * q_r_circ * q_r_inc):
@@ -639,15 +709,17 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         x2_f,
         x3_h,
         x4_e,
+        x5_n,
         euler_line,
         circumcircle,
         incircle,
+        nine_point_circle,
         line_bc,
         line_ca,
         line_ab,
         kind="qed",
         by="Euler.E325",
-        label="Euler's four centers and collinearity theorem demonstrated",
+        label="Euler's four centers, nine-point circle, and harmonic Euler line demonstrated",
     )
 
     return EulerCentersResult(
@@ -658,7 +730,13 @@ def construct_euler_1765_centers(model: Model | None = None) -> EulerCentersResu
         x2_centroid_F=x2_f,
         x3_circumcenter_H=x3_h,
         x4_orthocenter_E=x4_e,
+        x5_nine_point_N=x5_n,
         euler_line=euler_line,
         circumcircle=circumcircle,
         incircle=incircle,
+        nine_point_circle=nine_point_circle,
+        altitude_feet=(ha, hb, hc),
+        side_midpoints=(ma, mb, mc),
+        euler_midpoints=(ea, eb, ec),
+        harmonic_cross_ratio=cr_euler,
     )

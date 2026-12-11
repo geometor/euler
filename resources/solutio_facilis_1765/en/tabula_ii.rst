@@ -6,7 +6,7 @@
 Plate II & Index
 ================
 
-.. rubric:: *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI (1767), p. 571 & Tab. II, Fig. 1–9
+.. rubric:: *Nov. Comm. Acad. Sc. Petr. Tom. XI* (1767), p. 571 & Tab. II, Fig. 1–9
 
 Folding Copperplate (Plate II)
 ------------------------------

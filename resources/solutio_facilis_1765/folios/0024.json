@@ -33,7 +33,7 @@
       "svg": "0024.g1.svg",
       "svg_file": "0024.g1.svg",
       "overlap_pct": 100.0,
-      "caption": "Fig. 1. — Triangle ABC with altitudes AM, BN, CP meeting at orthocenter E (§ 3)"
+      "caption": "Fig. 1. — Triangle ABC with altitudes AM, BN, CP meeting at orthocenter E (§§ 4, 6)"
     },
     {
       "id": "g2",
@@ -48,7 +48,7 @@
       "svg": "0024.g2.svg",
       "svg_file": "0024.g2.svg",
       "overlap_pct": 99.19,
-      "caption": "Fig. 2. — Triangle ABC with medians Aa, Bb, Cc meeting at centroid F, perpendicular FQ, and dashed altitude CP (§ 4)"
+      "caption": "Fig. 2. — Triangle ABC with medians Aa, Bb, Cc meeting at centroid F, perpendicular FQ, and dashed altitude CP (§§ 4, 7)"
     },
     {
       "id": "g3",
@@ -63,7 +63,7 @@
       "svg": "0024.g3.svg",
       "svg_file": "0024.g3.svg",
       "overlap_pct": 99.7,
-      "caption": "Fig. 3. — Triangle ABC with angle bisectors Aα, Bβ, Cγ meeting at incenter G and perpendicular GR (§ 5)"
+      "caption": "Fig. 3. — Triangle ABC with angle bisectors Aα, Bβ, Cγ meeting at incenter G and perpendicular GR (§§ 4, 8)"
     },
     {
       "id": "g4",
@@ -78,7 +78,7 @@
       "svg": "0024.g4.svg",
       "svg_file": "0024.g4.svg",
       "overlap_pct": 99.76,
-      "caption": "Fig. 4. — Triangle ABC with circumradius AH, perpendicular bisectors SH, TH, VH meeting at circumcenter H, and dashed altitudes AM, CP (§ 6)"
+      "caption": "Fig. 4. — Triangle ABC with circumradius AH, perpendicular bisectors SH, TH, VH meeting at circumcenter H, and dashed altitudes AM, CP (§§ 4, 9)"
     },
     {
       "id": "g5",

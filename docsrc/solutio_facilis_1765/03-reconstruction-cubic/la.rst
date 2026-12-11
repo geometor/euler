@@ -2,6 +2,7 @@
 :type: la
 :language: la
 :title: §§ 19–24
+:subtitle: Problema Inversum et Aequatio Cubica Laterum
 :canonical_id: §§ 19–24
 :breadcrumb_title: §§ 19–24
 :order: 3
@@ -39,9 +40,13 @@ ita vt :math:`P, Q, R` sint quantitates duas dimensiones involuentes. Quoniam ig
 
 .. rubric:: Problema.
 
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — Quatuor puncta E, F, G, H cum segmentis GH = f, FH = g, FG = h
+   :caption: **Tab. II, Fig. 5 (§ 20):** Datis positione punctis :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>`, :g:`H <0024.g5:H>` cum segmentis :g:`GH <0024.g5:/ G H />` :math:`= f`, :g:`FH <0024.g5:/ F H />` :math:`= g`, :g:`FG <0024.g5:/ F G />` :math:`= h`, triangulum construere.
+
 .. enunciation::
 
-   [*in marg.:* Tab. II. Fig. 5.] *Datis positione his quatuor punctis in quolibet triangulo assignabilibus 1°. Intersectione perpendicularium ex singulis angulis in latera opposita ductarum* :math:`E`, *2°. Centro grauitatis* :math:`F`, *3°. Centro circuli inscripti* :math:`G` *et 4° centro circuli circumscripti* :math:`H`; *construere triangulum.*
+   [*in marg.:* Tab. II. Fig. 5.] *Datis positione his quatuor punctis in quolibet triangulo assignabilibus 1°. Intersectione perpendicularium ex singulis angulis in latera opposita ductarum* :g:`E <0024.g5:E>`, *2°. Centro grauitatis* :g:`F <0024.g5:F>`, *3°. Centro circuli inscripti* :g:`G <0024.g5:G>` *et 4° centro circuli circumscripti* :g:`H <0024.g5:H>`; *construere triangulum.*
 
 Quod problema ex hactenus erutis horum punctorum affectionibus satis concinne resoluere licebit.
 
@@ -102,6 +107,10 @@ cuius tres radices dabunt tria latera trianguli quaesiti , quo pacto eius constr
 
    EF^2 = \frac{155}{72}; \quad EG^2 = \frac{11}{8}; \quad EH^2 = \frac{155}{32}; \quad FG^2 = \frac{1}{9}; \quad FH^2 = \frac{155}{288}; \quad GH^2 = \frac{35}{32}
 
+.. picture:: 0024.g6.svg
+   :alt: Tab. II, Fig. 6 — Situs quatuor punctorum E, F, G, H pro exemplo a = 5, b = 6, c = 7
+   :caption: **Tab. II, Fig. 6 (§ 23):** Situs quatuor punctorum :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` pro triangulo :math:`(a, b, c) = (5, 6, 7)`.
+
 [*in marg.:* Tab. II. Fig. 6.] vnde situs horum punctorum talis prodit vti in fig. 6. repraesentatur. Cum igitur habeamus :
 
 .. math::
@@ -129,11 +138,3 @@ et aequatio cubica hinc oritur :
    z^3 - 18zz + 107z - 210 = 0
 
 cuius tres radices manifesto sunt :math:`5, 6, 7` quae sunt ipsa tria latera trianguli satisfacientis.
-
-.. picture:: 0024.g5.svg
-   :alt: Tab. II, Fig. 5 — The four points E, F, G, H with E, F, H on a straight line
-   :caption: **Tab. II, Fig. 5 (§ 20):** Given the positions of :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>`, :g:`H <0024.g5:H>` linked by segments :g:`GH <0024.g5:/ G H />` :math:`= f`, :g:`FH <0024.g5:/ F H />` :math:`= g`, :g:`FG <0024.g5:/ F G />` :math:`= h`, to construct the triangle.
-
-.. picture:: 0024.g6.svg
-   :alt: Tab. II, Fig. 6 — Configuration of E, F, G, H for triangle (5, 6, 7)
-   :caption: **Tab. II, Fig. 6 (§ 23):** Configuration of :g:`E <0024.g6:E>`, :g:`F <0024.g6:F>`, :g:`G <0024.g6:G>`, :g:`H <0024.g6:H>` for the triangle :math:`(a, b, c) = (5, 6, 7)`.

@@ -11,7 +11,7 @@ vnde similitudo triangulorum :math:`ABM` et :math:`AEP` praebet
 
 hincque fit :math:`EP = \frac{(cc + bb - aa)(aa + cc - bb)}{8cA}`.
 
-Quocirca situs puncti :math:`E` respectu basis :math:`AB` ita definitur vt sit
+Quocirca situs puncti :g:`E <0024.g1:E>` respectu basis :g:`AB <0024.g1:/ A B />` ita definitur vt sit
 
 .. math::
 
@@ -19,9 +19,13 @@ Quocirca situs puncti :math:`E` respectu basis :math:`AB` ita definitur vt sit
 
 .. rubric:: II. *Pro centro grauitatis* F.
 
-**7.** Demisso ex angulo :math:`C` in basin :math:`AB` perpendiculo :math:`CP` habemus vt ante :math:`AP = \frac{cc + bb - aa}{2c}` et :math:`CP = \frac{2A}{c}`.
+.. picture:: 0024.g2.svg
+   :alt: Tab. II, Fig. 2 — Triangulum ABC cum rectis mediis Aa, Bb, Cc in centro grauitatis F concurrentibus, perpendiculari FQ et altitudine CP
+   :caption: **Tab. II, Fig. 2 (§§ 4, 7):** Rectae mediae :g:`Aa <0024.g2:/ A a />`, :g:`Bb <0024.g2:/ B b />`, :g:`Cc <0024.g2:/ C c />` in centro grauitatis :g:`F <0024.g2:F>` concurrentes, perpendiculum :g:`FQ <0024.g2:/ F Q />` et altitudo :g:`CP <0024.g2:/ C P />`.
 
-Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et :math:`cQ = \frac{1}{3}cP`. Cum autem sit :math:`Ac = \frac{1}{2}c` erit :math:`cP = \frac{bb - aa}{2c}` ideoque :math:`cQ = \frac{bb - aa}{bc}` [*sic*; lege :math:`6c`], et consequenter :math:`AQ = \frac{3cc + bb - aa}{bc}` [*sic*; lege :math:`6c`]. Quam ob rem situs puncti :math:`F` respectu basis :math:`AB` ita definitur, vt sit:
+**7.** Demisso ex angulo :g:`C <0024.g2:C>` in basin :g:`AB <0024.g2:/ A B />` perpendiculo :g:`CP <0024.g2:/ C P />` habemus vt ante :math:`AP = \frac{cc + bb - aa}{2c}` et :math:`CP = \frac{2A}{c}`.
+
+Iam vero ex elementis constat esse :g:`FQ <0024.g2:/ F Q />` :math:`= \frac{1}{3}` :g:`CP <0024.g2:/ C P />` :math:`= \frac{2A}{3c}` et :math:`cQ = \frac{1}{3}cP` [vbi :g:`c <0024.g2:c>` basis :g:`AB <0024.g2:/ A B />` medium tenet, ita vt :eq:`Ac = Bc <0024.g2:/ A c / = 0024.g2:/ B c />`]. Cum autem sit :g:`Ac <0024.g2:/ A c />` :math:`= \frac{1}{2}c` erit :math:`cP = \frac{bb - aa}{2c}` ideoque :math:`cQ = \frac{bb - aa}{bc}` [*sic*; lege :math:`6c`], et consequenter :math:`AQ = \frac{3cc + bb - aa}{bc}` [*sic*; lege :math:`6c`]. Quam ob rem situs puncti :g:`F <0024.g2:F>` respectu basis :g:`AB <0024.g2:/ A B />` ita definitur, vt sit:
 
 .. math::
 
@@ -29,4 +33,8 @@ Iam vero ex elementis constat esse :math:`FQ = \frac{1}{3}CP = \frac{2A}{3c}` et
 
 .. rubric:: III. *Pro centro circuli inscripti* G.
 
-**8.** Cum :math:`GR` sit radius circuli inscripti, erit :math:`\frac{1}{2}GR(a + b + c)` area trianguli :math:`= A` vnde fit :math:`GR = \frac{2A}{a + b + c}`. Tum vero posito segmento :math:`AR = x`, si ab :math:`AC` ex :math:`A` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :math:`C` distat interuallo :math:`= b - x`. Deinde ob :math:`BR = c - x` si a latere :math:`BC` ex :math:`A` [*sic*; lege :math:`B`] aequale interuallum :math:`c - x` rescin-
+.. picture:: 0024.g3.svg
+   :alt: Tab. II, Fig. 3 — Triangulum ABC cum bisectoribus angulorum Aα, Bβ, Cγ in centro circuli inscripti G concurrentibus et perpendiculari GR
+   :caption: **Tab. II, Fig. 3 (§§ 4, 8):** Rectae :g:`Aα <0024.g3:/ A alpha />`, :g:`Bβ <0024.g3:/ B beta />`, :g:`Cγ <0024.g3:/ C gamma />` in centro circuli inscripti :g:`G <0024.g3:G>` concurrentes et perpendiculum :g:`GR <0024.g3:/ G R />` in basin :g:`AB <0024.g3:/ A B />`.
+
+**8.** Cum :g:`GR <0024.g3:/ G R />` sit radius circuli inscripti, erit :math:`\frac{1}{2}GR(a + b + c)` area trianguli :math:`= A` vnde fit :math:`GR = \frac{2A}{a + b + c}`. Tum vero posito segmento :g:`AR <0024.g3:/ A R />` :math:`= x`, si ab :g:`AC <0024.g3:/ A C />` ex :g:`A <0024.g3:A>` par portio rescindatur, habebitur ibi punctum contactus, a quo proinde punctum :g:`C <0024.g3:C>` distat interuallo :math:`= b - x`. Deinde ob :g:`BR <0024.g3:/ B R />` :math:`= c - x` si a latere :g:`BC <0024.g3:/ B C />` ex :math:`A` [*sic*; lege :g:`B <0024.g3:B>`] aequale interuallum :math:`c - x` rescin-

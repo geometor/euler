@@ -1,0 +1,88 @@
+topic: EULER_LINE
+title: Euler E325 — The Euler Line & Nine-Point Circle
+folio: St. Petersburg 1765/1767 (E325, §§ 1–35)
+enunciation: In any triangle ABC, the orthocenter E (X_4), centroid F (X_2), and circumcenter H (X_3) are collinear in the ratio EF : FH = 2 : 1, while the nine-point center N (X_5) completes the harmonic range (X_4, X_2; X_5, X_3) = -1.
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO | svg: euler_1765_centers.svg | weight: auto]
+active: A, B, C, a, b, c
+head: E325 Benchmark Triangle | Exact Rational (15, 13, 14)
+row: Vertices | A = (0, 0) | B = (14, 0) | C = (5, 12):gold
+row: Sides | a = 15 | b = 13 | c = 14:teal
+row: Symmetric | p = 42 | q = 587 | r = 2730:orchid
+say: [sfx:reveal] In 1765, Leonhard Euler placed all four classical triangle centers into one rational coordinate system. On the benchmark triangle with sides fifteen, thirteen, and fourteen, every center lies on exact rational coordinates.
+
+=== four_centers ===
+[bell:construction]
+
+[screen: CONSTRUCT | svg: euler_1765_centers.svg]
+active: alt_A, alt_B, alt_C, Ha, Hb, Hc, X4
+head: Center I — Orthocenter E = X4 | Intersection of Altitudes
+row: Feet | Ha = (224/25, 168/25) | Hb = (350/169, 840/169) | Hc = (5, 0):muted
+row: Orthocenter | E = X4 = (5, 15/4):gold
+just: CONSTRUCT | E325 § 3 | Three altitudes meet at X4
+say: [sfx:line] Erecting the three perpendicular altitudes from A, B, and C, we intersect them at the orthocenter, Euler's point E—cataloged today as X4—at five comma fifteen quarters.
+
+[screen: CONSTRUCT | svg: euler_1765_centers.svg]
+active: med_A, med_B, med_C, Ma, Mb, Mc, X2
+head: Center II — Centroid F = X2 | Intersection of Medians
+row: Midpoints | Ma = (19/2, 6) | Mb = (5/2, 6) | Mc = (7, 0):muted
+row: Centroid | F = X2 = (19/3, 4):green
+just: CONSTRUCT | E325 § 5 | Medians trisect at X2
+say: [sfx:line] Connecting each vertex to the opposite side midpoint Ma, Mb, Mc yields the centroid, Euler's point F—or X2—at nineteen thirds comma four.
+
+[screen: CONSTRUCT | svg: euler_1765_centers.svg]
+active: circumcircle, X3, Ma, Mb, Mc
+head: Center III — Circumcenter H = X3 | Perpendicular Bisectors
+row: Circumcenter | H = X3 = (7, 33/8):blue
+row: Circumradius | R = 65/8:teal
+just: CONSTRUCT | E325 § 4 | Perpendicular bisectors meet at X3
+say: [sfx:circle] Intersecting the perpendicular bisectors gives the circumcenter, Euler's point H—or X3—at seven comma thirty-three eighths, with circumradius sixty-five eighths.
+
+[screen: CONSTRUCT | svg: euler_1765_centers.svg]
+active: incircle, X1, Tc
+head: Center IV — Incenter G = X1 | Angle Bisectors
+row: Incenter | G = X1 = (6, 4):orchid
+row: Inradius | r = 4 | Q(X3, X1) = 65/64 = R(R - 2r):pink
+just: CONSTRUCT | E325 § 2 | Angle bisectors meet at X1
+say: [sfx:circle] Finally, the internal angle bisectors meet at the incenter, Euler's point G—or X1—at six comma four, with inradius four.
+
+=== euler_line ===
+[bell:theorem]
+
+[screen: ASSERT | svg: euler_1765_centers.svg | punchline: true]
+active: euler_line, X4, X2, X3
+head: The Euler Line (§§ 16–18) | Four Collinear Relations
+row: Collinear | E (X4) — F (X2) — H (X3):gold
+row: Ratio | EF : FH = 2 : 1 | EF^2 = 265/144 | FH^2 = 265/576:gold
+row: Stewart Law | 4 GH^2 + 2 EG^2 = 3 EF^2 + 6 FG^2 = 99/16:teal
+just: THEOREM | E325 § 18 | Collinearity and 2 : 1 trisection
+say: [sfx:match] Remarkable! The orthocenter E, centroid F, and circumcenter H always lie on a single line—now the Euler line—with distance EF twice FH, and every squared distance among the four centers governed by Euler's six symmetric laws.
+
+=== nine_point_harmonic ===
+[bell:theorem]
+
+[screen: PROVE | svg: euler_1765_centers.svg | punchline: true]
+active: nine_point_circle, X5, Ma, Mb, Mc, Ha, Hb, Hc, Ea, Eb, Ec
+coincide: X4, X2, X5, X3
+head: Nine-Point Circle & Harmonic Euler Line | Feuerbach 1822 Companion
+row: Center N = X5 | (6, 63/16) | R_9 = 65/16 = R/2:gold
+row: Harmonic Range | Cross-Ratio (X4, X2; X5, X3) = -1:green
+row: Feuerbach | Q(X5, X1) = (R/2 - r)^2 = 1/256:pink
+just: PROVE | CONSTRUCTIVE | Nine points concyclic on (X5, R/2)
+say: [sfx:reveal] Bisecting segment X4 X3 places the nine-point center X5 at six comma sixty-three sixteenths, turning X4, X2, X5, X3 into a harmonic range of cross-ratio minus one—and passing one circle of radius sixty-five sixteenths through all nine feet, midpoints, and Euler midpoints, tangent internally to the incircle.
+
+=== review ===
+[review: auto | pace: 0.85]
+
+=== outro ===
+[bell:qed]
+
+[screen: OUTRO | svg: euler_1765_centers.svg | weight: 3.6]
+active: euler_line, nine_point_circle, X1, X2, X3, X4, X5
+head: E325 Complete | Exact Symbolic Geometry
+text: From {Leonhard Euler's 1765 Memoir:gold} to {GEOMETOR Model:teal} — pure exactness over Q.
+say: [sfx:qed] All centers, distances, and nine-point concyclicity verified symbolically over the rationals.

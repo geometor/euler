@@ -55,8 +55,8 @@ The four circles tangent to all three extended sidelines of :math:`\triangle ABC
 
 .. _term-orthic-triangle:
 
-Orthic Triangle (*Fußpunktdreieck* :math:`\triangle MNP`)
----------------------------------------------------------
+Orthic Triangle (*Fußpunktdreieck* △MNP)
+----------------------------------------
 
 * **Tradition:** Fagnano (1775); Feuerbach (*Zweiter Abschnitt*, §§ 19–26, 1822)
 * **Formulation:** Pedal triangle of the orthocenter ``X(4)``
@@ -65,8 +65,8 @@ The triangle formed by the feet of the three altitudes of :math:`\triangle ABC`.
 
 .. _term-feuerbach-triangle:
 
-Feuerbach Triangle (:math:`\triangle Fe_a Fe_b Fe_c`)
------------------------------------------------------
+Feuerbach Triangle (*Excircle Tangency Triangle*)
+-------------------------------------------------
 
 * **Tradition:** Feuerbach (§ 57, 1822); Modern Triangle Geometry
 * **Formulation:** Triangle of external nine-point / excircle tangency points
@@ -85,8 +85,8 @@ Polynomial metric invariant over :math:`\mathbb{Q}(a, b, c)` free of square-root
 
 .. _term-harmonic-range:
 
-Harmonic Range (:math:`(X_4, X_2; X_5, X_3) = -1`)
---------------------------------------------------
+Harmonic Range ((X4, X2; X5, X3) = −1)
+--------------------------------------
 
 * **Tradition:** Pappus (Book VII); Projective Geometry
 * **Formulation:** Collinear quadruple with cross-ratio :math:`-1`
@@ -105,8 +105,8 @@ In Euler's inverse triangle reconstruction :math:`z^3 - pz^2 + qz - r = 0`, when
 
 .. _term-symmetric-polynomials:
 
-Elementary Symmetric Polynomials :math:`(p, q, r)`
---------------------------------------------------
+Elementary Symmetric Polynomials (p, q, r)
+------------------------------------------
 
 * **Tradition:** Euler (E325 § 10, p. 107)
 * **Formulation:** :math:`p = a + b + c`, :math:`q = ab + ac + bc`, :math:`r = abc`

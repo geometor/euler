@@ -166,7 +166,7 @@
       "breadcrumb_title": "Easy Solution",
       "title": "An Easy Solution of Certain Very Difficult Geometric Problems",
       "book_title": "An Easy Solution of Certain Very Difficult Geometric Problems",
-      "book_subtitle": "Solutio facilis problematum quorumdam geometricorum difficillimorum (1765 / 1767)",
+      "book_subtitle": "Solutio facilis problematum quorumdam geometricorum difficillimorum",
       "author": "Leonhard Euler",
       "publisher": "Typis Academiae Scientiarum Imperialis Petropolitanae",
       "location": "Petropoli",
@@ -175,7 +175,7 @@
       "folios": "0001, 0002",
       "kicker": "St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 24 Folios · 9 Original Tab. II Vector Figures",
       "description": "Leonhard Euler's complete 34-section 1765/1767 memoir discovering the Euler line, deriving all six squared inter-center distances, and solving the inverse triangle reconstruction problem.",
-      "excerpt": "Euler's 1765/1767 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical centers, and solving the inverse reconstruction problem via symmetric polynomials.",
+      "excerpt": "Given any three of the four classical points of a triangle—orthocenter, centroid, incenter, and circumcenter—I determine the triangle itself and uncover the remarkable properties linking them.",
       "card_image": "solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg",
       "media_style": "vector",
       "anchors": [
@@ -187,7 +187,7 @@
         "**Author:** :person:`Leonhard Euler <euler>`",
         "**First Edition (Latin, 1767):** *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV, Petropoli: Typis Academiae Scientiarum, MDCCLXVII, pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (*Opera Omnia*, Ser. I, Vol. 26, pp. 139–157).",
         "**Archival Witness:** 24 high-resolution scans (`0001`–`0024`) from Internet Archive ``novicommentariac11impe``, with all 9 original copperplate diagrams calibrated as interactive ``.euclid-graphic`` vector figures.",
-        "**Synchronized 4-Track Codex:** *English · Latin (1767) · Summary · Notes*, paired with exact symbolic verification in :mod:`geometor.euler`."
+        "**Synchronized 4-Track Codex:** *English · Latin (1767) · Summary · Notes*, paired with exact symbolic verification in ``geometor.euler``."
       ],
       "epigraph": {
         "quotes": [
@@ -215,6 +215,8 @@
       "breadcrumb_title": "§§ 1–9",
       "title_en": "Sections 1–9",
       "title_la": "§§ 1–9",
+      "subtitle_en": "The Four Centers of a Triangle and Their Coordinates",
+      "subtitle_la": "Quatuor Puncta Trianguli et Situs Respectu Basis",
       "pages": "103–107",
       "folios": [
         "0002",
@@ -234,7 +236,7 @@
       "anchors_la": [
         "euler-01-la"
       ],
-      "excerpt": "The Four Triangle Centers — Enumeration of the orthocenter E, centroid F, incenter G, and circumcenter H, statement of the inverse determination problems, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4)."
+      "excerpt": "From the four points of a triangle—orthocenter E, center of gravity F, incenter G, and circumcenter H—any three determine the triangle; I first define the position of each with respect to the base AB."
     },
     {
       "unit": "02-six-distances-euler-line",
@@ -243,6 +245,8 @@
       "breadcrumb_title": "§§ 10–18",
       "title_en": "Sections 10–18",
       "title_la": "§§ 10–18",
+      "subtitle_en": "The Six Mutual Distances and the Line of Three Centers",
+      "subtitle_la": "Sex Distantiae Mutuae et Recta Trium Punctorum",
       "pages": "107–114",
       "folios": [
         "0006",
@@ -262,7 +266,7 @@
       "anchors_la": [
         "euler-02-la"
       ],
-      "excerpt": "Six Mutual Distances & the Collinear Line of Centers — Elementary symmetric polynomials (p, q, r), closed-form derivation of all six squared inter-center distances (Rational Trigonometry quadrances, Formulas I–VI), collinearity of E, F, H (FH = 1/2 EF, the Euler line), and Stewart's four-center compatibility law (pp. 107–114, Tab. II Fig. 5)."
+      "excerpt": "Expressing all six mutual squared distances symmetrically in p = a + b + c, q = ab + ac + bc, and r = abc, I show that E, F, and H always lie on a straight line with FH = 1/2 EF and satisfy 4GH² + 2EG² = 3EF² + 6FG²."
     },
     {
       "unit": "03-reconstruction-cubic",
@@ -271,6 +275,8 @@
       "breadcrumb_title": "§§ 19–24",
       "title_en": "Sections 19–24",
       "title_la": "§§ 19–24",
+      "subtitle_en": "Reconstructing the Triangle and the Side-Length Cubic",
+      "subtitle_la": "Problema Inversum et Aequatio Cubica Laterum",
       "pages": "114–117",
       "folios": [
         "0013",
@@ -287,7 +293,7 @@
       "anchors_la": [
         "euler-03-la"
       ],
-      "excerpt": "Reconstruction of the Triangle — Reduction of the inverse problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6)."
+      "excerpt": "Reducing the six intervals to the two-dimensional invariants P, Q, and R eliminates Q² identically, yielding a cubic equation z³ − pz² + qz − r = 0 whose three roots are the sides of the sought triangle."
     },
     {
       "unit": "04-collinear-isosceles-casus",
@@ -296,6 +302,8 @@
       "breadcrumb_title": "§§ 25–34",
       "title_en": "Sections 25–34",
       "title_la": "§§ 25–34",
+      "subtitle_en": "Collinear Centers, Isosceles Cases, and Angle Trisection",
+      "subtitle_la": "Casus Quatuor Punctorum in Directum et Trisectio Anguli",
       "pages": "117–123",
       "folios": [
         "0016",
@@ -316,7 +324,7 @@
       "anchors_la": [
         "euler-04-la"
       ],
-      "excerpt": "Collinear & Isosceles Cases — Degenerate collinearity of all four centers forcing an isosceles triangle, classification of positional regimes, symmetric parameterization by (EG, GH, EH), the 60° factored family, and angle trisection in the casus irreducibilis (pp. 117–123, Tab. II Fig. 7–9)."
+      "excerpt": "When all four points lie on one straight line the triangle is necessarily isosceles; more generally, the problem factors for EG = GH and otherwise resolves expeditiously through the trisection of an angle."
     },
     {
       "unit": "tabula_ii",
@@ -326,6 +334,8 @@
       "breadcrumb_title_la": "Tab. II",
       "title_en": "Plate II & Index",
       "title_la": "Tabula II et Index Commentariorum",
+      "subtitle_en": "Copperplate Figures 1–9 and the Academy Index",
+      "subtitle_la": "Lamina Aenea (Fig. 1–9) et Index Commentariorum",
       "pages": "571, Tab. II",
       "folios": [
         "0023",
@@ -350,7 +360,7 @@
       "anchors_la": [
         "euler-tabula-ii-la"
       ],
-      "excerpt": "Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the printed Index Commentariorum (p. 571)."
+      "excerpt": "The nine geometric figures engraved on Plate II together with the Academy Index entry recording this memoir among the mathematical papers of Tomus XI."
     }
   ]
 }

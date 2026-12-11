@@ -293,6 +293,8 @@ def assemble_edition(
         crumb_la = str(umeta.get("breadcrumb_title_la") or crumb)
         title_en = str(umeta.get("title_en") or canon_id)
         title_la = str(umeta.get("title_la") or title_en)
+        subtitle_en = str(umeta.get("subtitle_en") or "")
+        subtitle_la = str(umeta.get("subtitle_la") or "")
         pages_str = str(umeta.get("pages") or "")
         folios: list[str] = list(umeta.get("folios") or [])
         folios_csv = ", ".join(folios)
@@ -323,6 +325,12 @@ def assemble_edition(
             if _invert_plate_if_changed(folios_dir / pl_name, unit_dir / pl_name, write=write):
                 changed_files.append(pl_name)
 
+        # Sync constructive companion SVG into Unit 2 Notes
+        if ukey == "02-six-distances-euler-line":
+            comp_src = ed_dir / "companions" / "euler_1765_centers.svg"
+            if _copy_if_changed(comp_src, unit_dir / "euler_1765_centers.svg", write=write):
+                changed_files.append("euler_1765_centers.svg")
+
         # Track 1: Primary English (GEOMETOR semantic translation) -> index.rst
         en_src = ed_dir / "en" / f"{ukey}.rst"
         if en_src.is_file():
@@ -332,10 +340,14 @@ def assemble_edition(
             fm_en = [
                 ":layout: book",
                 f":title: {title_en}",
+            ]
+            if subtitle_en:
+                fm_en.append(f":subtitle: {subtitle_en}")
+            fm_en.extend([
                 f":canonical_id: {canon_id}",
                 f":breadcrumb_title: {crumb}",
                 f":order: {order_val}",
-            ]
+            ])
             if folios_csv:
                 fm_en.append(f":folios: {folios_csv}")
             if pages_str:
@@ -358,6 +370,7 @@ def assemble_edition(
                 u_recs,
                 edition_slug="",
                 heading=title_la,
+                subtitle=subtitle_la,
                 canonical_id=canon_id,
                 order=order_val,
                 track_type="la",
@@ -368,43 +381,19 @@ def assemble_edition(
                 emit_inline_folios=False,
             )
             _, la_body = _split_source_meta_and_body(raw_la)
-            # Sync calibrated 1767 Tab. II SVG diagrams alongside matching Latin paragraphs (§§ 6-9, 18, 20, 23, 25, 28)
-            fig_section_map = {
-                "0024.g1.svg": r"\*\*6\.\*\*",
-                "0024.g2.svg": r"\*\*7\.\*\*",
-                "0024.g3.svg": r"\*\*8\.\*\*",
-                "0024.g4.svg": r"\*\*9\.\*\*",
-                "0024.g5.svg": r"\*\*(?:18|20)\.\*\*",
-                "0024.g6.svg": r"\*\*23\.\*\*",
-                "0024.g7.svg": r"\*\*25\.\*\*",
-                "0024.g8.svg": r"\*\*28\.\*\*",
-                "0024.g9.svg": r"\*\*28\.\*\*",
-            }
-            if en_src.is_file():
-                for m_pic in re.finditer(r"(\.\.\s+picture::\s+(0024\.g\d+\.svg)(?:\n[ \t]+:[^\n]+)*)", en_body):
-                    pic_blk, svg_fn = m_pic.group(1), m_pic.group(2)
-                    if svg_fn in la_body:
-                        continue
-                    pat = fig_section_map.get(svg_fn)
-                    if pat and re.search(pat, la_body):
-                        la_body = re.sub(
-                            f"(^{pat})",
-                            pic_blk + "\n\n\\1",
-                            la_body,
-                            count=1,
-                            flags=re.M,
-                        )
-                    else:
-                        la_body = la_body.rstrip() + "\n\n" + pic_blk
             fm_la = [
                 ":layout: book",
                 ":type: la",
                 ":language: la",
                 f":title: {title_la}",
+            ]
+            if subtitle_la:
+                fm_la.append(f":subtitle: {subtitle_la}")
+            fm_la.extend([
                 f":canonical_id: {canon_id}",
                 f":breadcrumb_title: {crumb_la}",
                 f":order: {order_val}",
-            ]
+            ])
             if folios_csv:
                 fm_la.append(f":folios: {folios_csv}")
             if pages_str:

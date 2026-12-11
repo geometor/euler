@@ -5,7 +5,7 @@
 
 .. rubric:: II. *Inuestigatio distantiae punctorum* E *et* G.
 
-**13.** Hic habemus:
+**13.** Hic habemus [per segmentum :g:`EG <0024.g5:/ E G />`]:
 
 .. math::
 

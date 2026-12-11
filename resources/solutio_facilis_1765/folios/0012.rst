@@ -14,7 +14,7 @@ vnde manifestum est fore :math:`FH = \frac{1}{2}EF` ideoque :math:`FH^2 = \frac{
 
 .. rubric:: VI. *Inuestigatio distantiae punctorum* G *et* H.
 
-**17.** Pro hoc casu postremo habetur:
+**17.** Pro hoc casu postremo habetur [per segmentum :g:`GH <0024.g5:/ G H />`]:
 
 .. math::
 

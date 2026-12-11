@@ -21,9 +21,13 @@ que :math:`4AA = \frac{PQQ}{R}` et interualla nostra ita exprimentur :
 
 .. rubric:: Problema.
 
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — Quatuor puncta E, F, G, H cum segmentis GH = f, FH = g, FG = h
+   :caption: **Tab. II, Fig. 5 (§ 20):** Datis positione punctis :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>`, :g:`H <0024.g5:H>` cum segmentis :g:`GH <0024.g5:/ G H />` :math:`= f`, :g:`FH <0024.g5:/ F H />` :math:`= g`, :g:`FG <0024.g5:/ F G />` :math:`= h`, triangulum construere.
+
 .. enunciation::
 
-   [*in marg.:* Tab. II. Fig. 5.] *Datis positione his quatuor punctis in quolibet triangulo assignabilibus 1°. Intersectione perpendicularium ex singulis angulis in latera opposita ductarum* :math:`E`, *2°. Centro grauitatis* :math:`F`, *3°. Centro circuli inscripti* :math:`G` *et 4° centro circuli circumscripti* :math:`H`; *construere triangulum.*
+   [*in marg.:* Tab. II. Fig. 5.] *Datis positione his quatuor punctis in quolibet triangulo assignabilibus 1°. Intersectione perpendicularium ex singulis angulis in latera opposita ductarum* :g:`E <0024.g5:E>`, *2°. Centro grauitatis* :g:`F <0024.g5:F>`, *3°. Centro circuli inscripti* :g:`G <0024.g5:G>` *et 4° centro circuli circumscripti* :g:`H <0024.g5:H>`; *construere triangulum.*
 
 Quod problema ex hactenus erutis horum punctorum affectionibus satis concinne resoluere licebit.
 

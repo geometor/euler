@@ -16,7 +16,11 @@
    \text{VI.} \quad & GH^2 = \frac{rr}{16AA} - \frac{r}{p}
    \end{aligned}
 
-[*in marg.:* Tab. II. Fig. 5.] vbi euidens est, esse :math:`EH = \frac{3}{2}EF` et :math:`FH = \frac{1}{2}EF`, sicque punctum :math:`H` per puncta :math:`E, F` sponte determinatur, scilicet si tria puncta :math:`E, F, G` forment triangulum :math:`EFG` tum quartum punctum :math:`H` ita in recta :math:`EF` producta erit situm vt sit :math:`FH = \frac{1}{2}EF` ideoque :math:`EH = \frac{3}{2}EF`. Hinc vero deducitur :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, quod cum valoribus inventis apprime congruit.
+.. picture:: 0024.g5.svg
+   :alt: Tab. II, Fig. 5 — Puncta E, F, H in directum sita (EF = 2FH) et triangulum EGH
+   :caption: **Tab. II, Fig. 5 (§ 18):** Puncta :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`H <0024.g5:H>` in recta :g:`EH <0024.g5:/ E H />` sita (:math:`EF = 2FH`) vna cum centro circuli inscripti :g:`G <0024.g5:G>`.
+
+[*in marg.:* Tab. II. Fig. 5.] vbi euidens est, esse :math:`EH = \frac{3}{2}EF` et :math:`FH = \frac{1}{2}EF`, sicque punctum :g:`H <0024.g5:H>` per puncta :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>` sponte determinatur, scilicet si tria puncta :g:`E <0024.g5:E>`, :g:`F <0024.g5:F>`, :g:`G <0024.g5:G>` forment triangulum :g:`EFG <0024.g5:< E F G >>` tum quartum punctum :g:`H <0024.g5:H>` ita in recta :g:`EF <0024.g5:/ E F />` producta erit situm vt sit :g:`FH <0024.g5:/ F H />` :math:`= \frac{1}{2}` :g:`EF <0024.g5:/ E F />` ideoque :g:`EH <0024.g5:/ E H />` :math:`= \frac{3}{2}` :g:`EF <0024.g5:/ E F />`. Hinc vero deducitur :math:`4GH^2 + 2EG^2 = 3EF^2 + 6FG^2`, quod cum valoribus inventis apprime congruit.
 
 .. unit-break:: solutio_facilis_1765/03-reconstruction-cubic
 

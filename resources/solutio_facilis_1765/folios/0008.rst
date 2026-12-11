@@ -6,7 +6,7 @@
 
 .. rubric:: I. *Inuestigatio distantiae punctorum* E *et* F.
 
-**12.** Hic primo habemus:
+**12.** Hic primo habemus [inter :g:`E <0024.g5:E>` et :g:`F <0024.g5:F>`]:
 
 .. math::
 

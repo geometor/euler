@@ -5,7 +5,7 @@
 
 .. rubric:: IV. *Inuestigatio distantiae punctorum* F *et* G.
 
-**15.** Ex formulis supra inuentis habemus hic:
+**15.** Ex formulis supra inuentis habemus hic [per segmentum :g:`FG <0024.g5:/ F G />`]:
 
 .. math::
 
@@ -43,7 +43,7 @@ expressio inuenta hanc induit formam:
 
 .. rubric:: V. *Inuestigatio distantiae punctorum* F *et* H.
 
-**16.** Pro hoc casu habemus:
+**16.** Pro hoc casu habemus [inter :g:`F <0024.g5:F>` et :g:`H <0024.g5:H>`]:
 
 .. math::
 

@@ -7,7 +7,7 @@
 
 29\. Datis ergo in recta punctis tribus :math:`E, G` et :math:`H`, ita vt :math:`G` intra extrema :math:`E` et :math:`H` sit situm, videndum est vtrum sit :math:`EG < \frac{1}{2}EH` an :math:`EG > \frac{1}{2}EH`.
 
-[*in marg.:* Tab. II. Fig. 8.] Priori casu quo :math:`EG < \frac{1}{2}EH` solutio ita se habet. Sit :math:`EH = 2d` et :math:`EG = d - e`, hincque reperitur
+[*in marg.:* Tab. II. Fig. 8.] Priori casu quo :g:`EG <0024.g8:/ E G />` :math:`< \frac{1}{2}` :g:`EH <0024.g8:/ E H />` solutio ita se habet. Sit :g:`EH <0024.g8:/ E H />` :math:`= 2d` et :g:`EG <0024.g8:/ E G />` :math:`= d - e`, hincque reperitur
 
 .. math::
 
@@ -16,7 +16,7 @@
    c &= \frac{d - e}{2e}\sqrt{(d + 3e)(3d + e)}, \quad \text{et} \quad OE = \frac{(d - e)^2}{4e}.
    \end{aligned}
 
-[*in marg.:* Fig. 9.] Posteriori casu :math:`EG > \frac{1}{2}EH` solutio erit haec : sit :math:`EH = 2d` et :math:`EG = d + e`, hincque colligitur
+[*in marg.:* Fig. 9.] Posteriori casu :g:`EG <0024.g9:/ G E />` :math:`> \frac{1}{2}` :g:`EH <0024.g9:/ H E />` solutio erit haec : sit :g:`EH <0024.g9:/ H E />` :math:`= 2d` et :g:`EG <0024.g9:/ G E />` :math:`= d + e`, hincque colligitur
 
 .. math::
 

@@ -4,7 +4,7 @@
 :unit: solutio_facilis_1765/01-four-centers
 :signature: O 2
 
-datur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :math:`G` respectu basis :math:`AB` ita definitur vt sit:
+datur, ibi hoc latus a circulo tangetur, vnde punctum :g:`C <0024.g3:C>` ab isto puncto distabit interuallo :math:`= a - c + x`, quod cum ex circuli natura illi :math:`b - x` sit aequale, erit :math:`x = \frac{c + b - a}{2}`. Quare hoc punctum :g:`G <0024.g3:G>` respectu basis :g:`AB <0024.g3:/ A B />` ita definitur vt sit:
 
 .. math::
 
@@ -12,7 +12,11 @@ datur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto d
 
 .. rubric:: IV. *Pro centro circuli circumscripti* H.
 
-**9.** Hic quidem statim est ex constructione :math:`AS = \frac{1}{2}c`. Tum vero ex :math:`A` in :math:`BC` ducto perpendiculo :math:`AM`, erit :math:`AM = \frac{2A}{a}` et :math:`CM = \frac{aa + bb - cc}{2a}`. Iuncta autem recta :math:`AH` ex natura circuli liquet fore angulum :math:`AHS` aequalem angulo :math:`ACB`, ideoque triangulum :math:`AHS` simile erit triangulo :math:`ACM` vnde fit;
+.. picture:: 0024.g4.svg
+   :alt: Tab. II, Fig. 4 — Triangulum ABC cum perpendicularibus mediis SH, TH, VH in centro circuli circumscripti H concurrentibus et altitudinibus AM, CP
+   :caption: **Tab. II, Fig. 4 (§§ 4, 9):** Perpendiculares mediae :g:`SH <0024.g4:/ S H />`, :g:`TH <0024.g4:/ T H />`, :g:`VH <0024.g4:/ V H />` in centro circuli circumscripti :g:`H <0024.g4:H>` concurrentes, cum radio :g:`AH <0024.g4:/ A H />` et altitudinibus :g:`AM <0024.g4:/ A M />`, :g:`CP <0024.g4:/ C P />`.
+
+**9.** Hic quidem statim est ex constructione :g:`AS <0024.g4:/ A S />` :math:`= \frac{1}{2}c` [:eq:`AS = BS <0024.g4:/ A S / = 0024.g4:/ B S />`]. Tum vero ex :g:`A <0024.g4:A>` in :g:`BC <0024.g4:/ B C />` ducto perpendiculo :g:`AM <0024.g4:/ A M />`, erit :math:`AM = \frac{2A}{a}` et :math:`CM = \frac{aa + bb - cc}{2a}`. Iuncta autem recta :g:`AH <0024.g4:/ A H />` ex natura circuli liquet fore angulum :math:`AHS` aequalem angulo :math:`ACB`, ideoque triangulum :math:`AHS` simile erit triangulo :math:`ACM` vnde fit;
 
 .. math::
 
@@ -20,7 +24,7 @@ datur, ibi hoc latus a circulo tangetur, vnde punctum :math:`C` ab isto puncto d
 
 sicque colligitur :math:`HS = \frac{c(aa + bb - cc)}{8A}`.
 
-Quare situs puncti :math:`H` respectu basis :math:`AB` ita definitur vt sit:
+Quare situs puncti :g:`H <0024.g4:H>` respectu basis :g:`AB <0024.g4:/ A B />` ita definitur vt sit:
 
 .. math::
 

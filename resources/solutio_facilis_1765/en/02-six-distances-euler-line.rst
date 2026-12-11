@@ -9,7 +9,7 @@
 Sections 10–18
 ==============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 107–114)
+.. rubric:: *De distantiis mutuis sex et recta per E, F, H transeunte* (1767, pp. 107–114)
 
 .. contents:: Sections
    :local:
@@ -114,7 +114,7 @@ which expression may be reduced [using :math:`16\mathcal{A}^2 = -p^4 + 4p^2q - 8
 § 13. II. Investigation of the Distance of Points E and G
 ---------------------------------------------------------
 
-Here we have [ along segment :g:`EG <0024.g5:/ E G />` ]:
+Here we have [along segment :g:`EG <0024.g5:/ E G />`]:
 
 .. math::
 

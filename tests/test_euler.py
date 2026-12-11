@@ -35,7 +35,7 @@ def _assert_zero_floats_in_model(model: object) -> None:
 
 def test_version_and_cli() -> None:
     """Verify semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.2.1"
+    assert __version__ == "0.2.2"
     assert run([]) == 0
 
 
@@ -88,7 +88,7 @@ def test_euler_cubic_reconstruction_567_and_heronian() -> None:
 
 
 def test_construct_euler_1765_centers_exact_rational() -> None:
-    """Euler's four centers land on exact rational coordinates with zero floats."""
+    """Euler's four centers and nine-point center land on exact rational coordinates."""
     res = construct_euler_1765_centers()
     _assert_zero_floats_in_model(res.model)
 
@@ -102,3 +102,11 @@ def test_construct_euler_1765_centers_exact_rational() -> None:
         sp.Integer(5),
         sp.Rational(15, 4),
     )
+    assert (res.x5_nine_point_N.x, res.x5_nine_point_N.y) == (
+        sp.Integer(6),
+        sp.Rational(63, 16),
+    )
+    assert res.harmonic_cross_ratio == sp.Integer(-1)
+    assert len(res.altitude_feet) == 3
+    assert len(res.side_midpoints) == 3
+    assert len(res.euler_midpoints) == 3

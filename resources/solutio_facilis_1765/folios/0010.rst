@@ -17,7 +17,7 @@ sicque haec distantia ita definitur vt sit:
 
 .. rubric:: III. *Inuestigatio distantiae punctorum* E *et* H.
 
-**14.** Cum hic sit:
+**14.** Cum hic sit [inter :g:`E <0024.g5:E>` et :g:`H <0024.g5:H>`]:
 
 .. math::
 

@@ -64,13 +64,11 @@
     }
     .geom-label {
       fill: var(--geom-label, #1c1917);
-      font-family: "Cormorant Garamond", "EB Garamond", "STIX Two Text", Georgia, serif;
+      font-family: "Fira Sans Condensed", "Fira Sans", "Liberation Sans", sans-serif;
       font-size: 20px;
-      font-weight: 500;
+      font-weight: 700;
+      font-style: normal;
       user-select: none;
-    }
-    .geom-label.italic {
-      font-style: italic;
     }
     .geom-active, .geom-highlight {
       stroke: var(--geom-accent, #d97706) !important;
@@ -170,13 +168,13 @@
     <circle class="geom-point" fill="#1c1917" stroke="#fafaf9" stroke-width="1.1" data-id="R" data-ref="R" cx="410.69" cy="514.74" r="2.6"/>
   </g>
   <g class="layer-labels" data-layer="labels" id="labels">
-    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="A" data-ref="A" x="45.08" y="525.77" text-anchor="end">A</text>
-    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="B" data-ref="B" x="639.51" y="517.65" text-anchor="start">B</text>
-    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="C" data-ref="C" x="448.32" y="23.03" text-anchor="middle">C</text>
-    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="alpha" data-ref="alpha" data-aliases="α" x="558.05" y="289.18" text-anchor="start">α</text>
-    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="beta" data-ref="beta" data-aliases="β" x="249.91" y="257.76" text-anchor="end">β</text>
-    <text class="geom-label italic" fill="#1c1917" font-family="Georgia, serif" font-size="20" font-style="italic" data-id="gamma" data-ref="gamma" data-aliases="γ" x="373.67" y="537.18" text-anchor="end">γ</text>
-    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="G" data-ref="G" x="413.02" y="344.24" text-anchor="start">G</text>
-    <text class="geom-label" fill="#1c1917" font-family="Georgia, serif" font-size="20" data-id="R" data-ref="R" x="414.69" y="536.74" text-anchor="start">R</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="A" data-ref="A" x="45.08" y="525.77" text-anchor="end">A</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="B" data-ref="B" x="639.51" y="517.65" text-anchor="start">B</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="C" data-ref="C" x="448.32" y="23.03" text-anchor="middle">C</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="alpha" data-ref="alpha" data-aliases="α" x="558.05" y="289.18" text-anchor="start">α</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="beta" data-ref="beta" data-aliases="β" x="255.00" y="257.76" text-anchor="end">β</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="gamma" data-ref="gamma" data-aliases="γ" x="376.50" y="537.18" text-anchor="end">γ</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="G" data-ref="G" x="413.02" y="344.24" text-anchor="start">G</text>
+    <text class="geom-label" fill="#1c1917" font-family="'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif" font-size="20" font-weight="700" font-style="normal" data-id="R" data-ref="R" x="414.69" y="536.74" text-anchor="start">R</text>
   </g>
 </svg>

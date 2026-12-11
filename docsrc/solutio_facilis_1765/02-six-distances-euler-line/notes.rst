@@ -62,6 +62,18 @@ On our canonical triangle :math:`(a, b, c) = (15, 13, 14)` with :math:`p = 42, q
 
 satisfying :math:`4\left(\frac{65}{64}\right) + 2\left(\frac{17}{16}\right) = \frac{99}{16} = 3\left(\frac{265}{144}\right) + 6\left(\frac{1}{9}\right)` identically.
 
+5. Constructive Companion: Four Centers, Harmonic Euler Line & Nine-Point Circle
+--------------------------------------------------------------------------------
+
+In :func:`geometor.euler.construct_euler_1765_centers` (pure compass-and-straightedge over :math:`\mathbb{Q}` on :math:`A=(0,0), B=(14,0), C=(5,12)`), the exact construction confirms:
+
+.. picture:: euler_1765_centers.svg
+   :alt: Exact symbolic construction of Euler's four classical centers X(1)–X(4), nine-point center X(5), circumcircle, incircle, nine-point circle, and the Euler line on the (15, 13, 14) triangle.
+   :caption: **Constructive Companion (geometor.model).** Exact compass-and-straightedge model on :math:`(15, 13, 14)`: :g:`X1 <euler_1765_centers:X1>` (:math:`G`), :g:`X2 <euler_1765_centers:X2>` (:math:`F`), :g:`X3 <euler_1765_centers:X3>` (:math:`H`), :g:`X4 <euler_1765_centers:X4>` (:math:`E`), :g:`X5 <euler_1765_centers:X5>` (:math:`N`), the Euler line, circumcircle, incircle, and nine-point circle through :math:`M_a, M_b, M_c, H_a, H_b, H_c, E_a, E_b, E_c`.
+
+* **Harmonic Euler Line**: :math:`(X_4, X_2; X_5, X_3) = -1` (verified via :func:`~geometor.model.cross_ratio` and :func:`~geometor.model.is_harmonic`), with :math:`EF : FH = 2 : 1` and :math:`X_5 = (6, \tfrac{63}{16})` bisecting :math:`X_4 X_3`.
+* **Nine-Point Concyclicity & Feuerbach Tangency**: All nine points :math:`(M_a, M_b, M_c, H_a, H_b, H_c, E_a, E_b, E_c)` lie exactly on circle :math:`(X_5, R/2)` (:math:`R_9 = \tfrac{65}{16}`), and :math:`Q(X_5, X_1) = (\tfrac{65}{16} - 4)^2 = \tfrac{1}{256} = (\tfrac{1}{2}R - r)^2`.
+
 .. container:: provenance-colophon
 
    **Archival Provenance:** Folios ``0006``–``0013`` (pp. 107–114) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/euler/tree/main/resources/solutio_facilis_1765/folios>`_ · `Edit this unit <https://github.com/geometor/euler/tree/main/docsrc/solutio_facilis_1765/02-six-distances-euler-line>`_.

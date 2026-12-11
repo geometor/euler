@@ -6,7 +6,7 @@
 :breadcrumb_title: Easy Solution
 :title: An Easy Solution of Certain Very Difficult Geometric Problems
 :book_title: An Easy Solution of Certain Very Difficult Geometric Problems
-:book_subtitle: Solutio facilis problematum quorumdam geometricorum difficillimorum (1765 / 1767)
+:book_subtitle: Solutio facilis problematum quorumdam geometricorum difficillimorum
 :author: Leonhard Euler
 :publisher: Typis Academiae Scientiarum Imperialis Petropolitanae
 :location: Petropoli
@@ -15,7 +15,7 @@
 :folios: 0001, 0002
 :kicker: St. Petersburg Academy Memoir (E325) · 1765 / 1767 · 24 Folios · 9 Original Tab. II Vector Figures
 :description: Leonhard Euler's complete 34-section 1765/1767 memoir discovering the Euler line, deriving all six squared inter-center distances, and solving the inverse triangle reconstruction problem.
-:excerpt: Euler's 1765/1767 St. Petersburg memoir discovering the Euler line connecting the orthocenter, centroid, and circumcenter of every triangle, deriving the six mutual quadrances among the four classical centers, and solving the inverse reconstruction problem via symmetric polynomials.
+:excerpt: Given any three of the four classical points of a triangle—orthocenter, centroid, incenter, and circumcenter—I determine the triangle itself and uncover the remarkable properties linking them.
 :card_image: solutio_facilis_1765/02-six-distances-euler-line/0024.g5.svg
 :media_style: vector
 
@@ -32,7 +32,7 @@ An Easy Solution of Certain Very Difficult Geometric Problems
    | **Author:** :person:`Leonhard Euler <euler>`
    | **First Edition (Latin, 1767):** *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV, Petropoli: Typis Academiae Scientiarum, MDCCLXVII, pp. 103–123, p. 571 *Index*, **Tab. II, Fig. 1–9** (*Opera Omnia*, Ser. I, Vol. 26, pp. 139–157).
    | **Archival Witness:** 24 high-resolution scans (`0001`–`0024`) from Internet Archive ``novicommentariac11impe``, with all 9 original copperplate diagrams calibrated as interactive ``.euclid-graphic`` vector figures.
-   | **Synchronized 4-Track Codex:** *English · Latin (1767) · Summary · Notes*, paired with exact symbolic verification in :mod:`geometor.euler`.
+   | **Synchronized 4-Track Codex:** *English · Latin (1767) · Summary · Notes*, paired with exact symbolic verification in ``geometor.euler``.
 
 .. epigraph::
 
