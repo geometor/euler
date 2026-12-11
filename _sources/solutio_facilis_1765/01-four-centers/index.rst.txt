@@ -1,12 +1,13 @@
 :layout: book
 :title: Sections 1–9
+:subtitle: The Four Centers of a Triangle and Their Coordinates
 :canonical_id: §§ 1–9
 :breadcrumb_title: §§ 1–9
 :order: 1
 :folios: 0002, 0003, 0004, 0005, 0006
 :page: 103–107
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: The Four Triangle Centers — Enumeration of the orthocenter E, centroid F, incenter G, and circumcenter H, statement of the inverse determination problems, and rational orthogonal coordinates on base AB = c (pp. 103–107, Tab. II Fig. 1–4).
+:excerpt: From the four points of a triangle—orthocenter E, center of gravity F, incenter G, and circumcenter H—any three determine the triangle; I first define the position of each with respect to the base AB.
 :card_image: 0024.g1.svg
 :media_style: vector
 
@@ -15,7 +16,7 @@
 Sections 1–9
 ============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 103–107)
+.. rubric:: *De quatuor punctis trianguli eorumque situ respectu basis* (1767, pp. 103–107)
 
 .. picture:: 0002.g1.png
    :class: archival-plate
@@ -72,7 +73,7 @@ Lest the figures be burdened by an excessive multitude of lines to be drawn in t
 § 5
 ---
 
-So that I may define the position of these four points more easily and subsequently compare them with one another, from each of them upon the side :math:`AB` assumed as base I drop the perpendiculars :math:`EP`, :math:`FQ`, :math:`GR`, and :math:`HS`—of which indeed the first and the fourth already occur in the construction itself. Next I call the three sides of the triangle:
+So that I may define the position of these four points more easily and subsequently compare them with one another, from each of them upon the side :g:`AB <0024.g1:/ A B />` assumed as base I drop the perpendiculars :g:`EP <0024.g1:/ E P />`, :g:`FQ <0024.g2:/ F Q />`, :g:`GR <0024.g3:/ G R />`, and :g:`HS <0024.g4:/ S H />`—of which indeed the first and the fourth already occur in the construction itself. Next I call the three sides of the triangle:
 
 .. math::
 
@@ -134,7 +135,7 @@ Wherefore the position of point :g:`E <0024.g1:E>` with respect to the base :g:`
    :alt: Tab. II, Fig. 2 — Triangle ABC with medians Aa, Bb, Cc intersecting at centroid F, ordinate FQ, and dashed altitude CP
    :caption: **Tab. II, Fig. 2 (§§ 4, 7):** Medians :g:`Aa <0024.g2:/ A a />`, :g:`Bb <0024.g2:/ B b />`, :g:`Cc <0024.g2:/ C c />` meeting at centroid :g:`F <0024.g2:F>`, perpendicular :g:`FQ <0024.g2:/ F Q />`, and dashed altitude :g:`CP <0024.g2:/ C P />`.
 
-Having dropped from angle :g:`C <0024.g2:C>` upon the base :g:`AB <0024.g2:/ A B />` the perpendicular :g:`CP <0024.g2:/ C P />` (`Tab. II, Fig. 2`), we have as before :math:`AP = \frac{c^2 + b^2 - a^2}{2c}` and :math:`CP = \frac{2\mathcal{A}}{c}`. Now from the elements of statics and geometry it is established that :math:`FQ = \tfrac{1}{3}CP = \frac{2\mathcal{A}}{3c}` and :math:`cQ = \tfrac{1}{3}cP` [where :g:`c <0024.g2:c>` denotes the midpoint of base :g:`AB <0024.g2:/ A B />`]. Since however :math:`Ac = \tfrac{1}{2}c`, we shall have :math:`cP = \frac{b^2 - a^2}{2c}`, and therefore :math:`cQ = \frac{b^2 - a^2}{6c}` [printed :math:`bc` in the 1767 folio], and consequently :math:`AQ = \frac{3c^2 + b^2 - a^2}{6c}`. On account of which the position of point :g:`F <0024.g2:F>` with respect to the base :g:`AB <0024.g2:/ A B />` is so defined that:
+Having dropped from angle :g:`C <0024.g2:C>` upon the base :g:`AB <0024.g2:/ A B />` the perpendicular :g:`CP <0024.g2:/ C P />` (`Tab. II, Fig. 2`), we have as before :math:`AP = \frac{c^2 + b^2 - a^2}{2c}` and :math:`CP = \frac{2\mathcal{A}}{c}`. Now from the elements of statics and geometry it is established that :g:`FQ <0024.g2:/ F Q />` :math:`= \tfrac{1}{3}` :g:`CP <0024.g2:/ C P />` :math:`= \frac{2\mathcal{A}}{3c}` and :math:`cQ = \tfrac{1}{3}cP` [where :g:`c <0024.g2:c>` denotes the midpoint of base :g:`AB <0024.g2:/ A B />`, so that :eq:`Ac = Bc <0024.g2:/ A c / = 0024.g2:/ B c />`]. Since however :g:`Ac <0024.g2:/ A c />` :math:`= \tfrac{1}{2}c`, we shall have :math:`cP = \frac{b^2 - a^2}{2c}`, and therefore :math:`cQ = \frac{b^2 - a^2}{6c}` [printed :math:`bc` in the 1767 folio], and consequently :math:`AQ = \frac{3c^2 + b^2 - a^2}{6c}`. On account of which the position of point :g:`F <0024.g2:F>` with respect to the base :g:`AB <0024.g2:/ A B />` is so defined that:
 
 .. math::
 
@@ -164,7 +165,7 @@ Since :g:`GR <0024.g3:/ G R />` (`Fig. 3`) is the radius of the inscribed circle
    :alt: Tab. II, Fig. 4 — Triangle ABC with perpendicular bisectors SH, TH, VH meeting at circumcenter H, circumradius AH, and dashed altitudes AM, CP
    :caption: **Tab. II, Fig. 4 (§§ 4, 9):** Perpendicular bisectors :g:`SH <0024.g4:/ S H />`, :g:`TH <0024.g4:/ T H />`, :g:`VH <0024.g4:/ V H />` meeting at circumcenter :g:`H <0024.g4:H>`, with circumradius :g:`AH <0024.g4:/ A H />` and dashed altitudes :g:`AM <0024.g4:/ A M />`, :g:`CP <0024.g4:/ C P />`.
 
-Here indeed (`Tab. II, Fig. 4`) we have immediately from the construction :g:`AS <0024.g4:/ A S />` :math:`= \tfrac{1}{2}c`. Next, having drawn from :g:`A <0024.g4:A>` upon :g:`BC <0024.g4:/ B C />` the perpendicular :g:`AM <0024.g4:/ A M />`, we shall have :math:`AM = \frac{2\mathcal{A}}{a}` and :math:`CM = \frac{a^2 + b^2 - c^2}{2a}`. Having joined the straight line :g:`AH <0024.g4:/ A H />`, however, from the nature of the circle :just:`[III. 20] <euclid:iii.20>` it is clear that angle :math:`AHS` will be equal to angle :math:`ACB`, and therefore triangle :math:`AHS` will be similar to triangle :math:`ACM` :just:`[VI. 4] <euclid:vi.4>`, whence we obtain:
+Here indeed (`Tab. II, Fig. 4`) we have immediately from the construction :g:`AS <0024.g4:/ A S />` :math:`= \tfrac{1}{2}c` [:eq:`AS = BS <0024.g4:/ A S / = 0024.g4:/ B S />`]. Next, having drawn from :g:`A <0024.g4:A>` upon :g:`BC <0024.g4:/ B C />` the perpendicular :g:`AM <0024.g4:/ A M />`, we shall have :math:`AM = \frac{2\mathcal{A}}{a}` and :math:`CM = \frac{a^2 + b^2 - c^2}{2a}`. Having joined the straight line :g:`AH <0024.g4:/ A H />`, however, from the nature of the circle :just:`[III. 20] <euclid:iii.20>` it is clear that angle :math:`AHS` will be equal to angle :math:`ACB`, and therefore triangle :math:`AHS` will be similar to triangle :math:`ACM` :just:`[VI. 4] <euclid:vi.4>`, whence we obtain:
 
 .. math::
 

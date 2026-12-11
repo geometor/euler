@@ -1,12 +1,13 @@
 :layout: book
 :title: Sections 10–18
+:subtitle: The Six Mutual Distances and the Line of Three Centers
 :canonical_id: §§ 10–18
 :breadcrumb_title: §§ 10–18
 :order: 2
 :folios: 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013
 :page: 107–114
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Six Mutual Distances & the Collinear Line of Centers — Elementary symmetric polynomials (p, q, r), closed-form derivation of all six squared inter-center distances (Rational Trigonometry quadrances, Formulas I–VI), collinearity of E, F, H (FH = 1/2 EF, the Euler line), and Stewart's four-center compatibility law (pp. 107–114, Tab. II Fig. 5).
+:excerpt: Expressing all six mutual squared distances symmetrically in p = a + b + c, q = ab + ac + bc, and r = abc, I show that E, F, and H always lie on a straight line with FH = 1/2 EF and satisfy 4GH² + 2EG² = 3EF² + 6FG².
 :card_image: 0024.g5.svg
 :media_style: vector
 
@@ -15,7 +16,7 @@
 Sections 10–18
 ==============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 107–114)
+.. rubric:: *De distantiis mutuis sex et recta per E, F, H transeunte* (1767, pp. 107–114)
 
 .. contents:: Sections
    :local:
@@ -120,7 +121,7 @@ which expression may be reduced [using :math:`16\mathcal{A}^2 = -p^4 + 4p^2q - 8
 § 13. II. Investigation of the Distance of Points E and G
 ---------------------------------------------------------
 
-Here we have [ along segment :g:`EG <0024.g5:/ E G />` ]:
+Here we have [along segment :g:`EG <0024.g5:/ E G />`]:
 
 .. math::
 

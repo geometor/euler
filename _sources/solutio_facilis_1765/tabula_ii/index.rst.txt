@@ -1,12 +1,13 @@
 :layout: book
 :title: Plate II & Index
+:subtitle: Copperplate Figures 1–9 and the Academy Index
 :canonical_id: Tab. II & Index
 :breadcrumb_title: Plate II
 :order: 5
 :folios: 0023, 0024
 :page: 571, Tab. II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Complete inverted 1767 folding copperplate Tabula II (Figs. 1–9), all nine calibrated interactive vector diagrams, and the printed Index Commentariorum (p. 571).
+:excerpt: The nine geometric figures engraved on Plate II together with the Academy Index entry recording this memoir among the mathematical papers of Tomus XI.
 :card_image: 0024.g0.png
 :media_style: dark-plate
 
@@ -15,7 +16,7 @@
 Plate II & Index
 ================
 
-.. rubric:: *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI (1767), p. 571 & Tab. II, Fig. 1–9
+.. rubric:: *Nov. Comm. Acad. Sc. Petr. Tom. XI* (1767), p. 571 & Tab. II, Fig. 1–9
 
 Folding Copperplate (Plate II)
 ------------------------------

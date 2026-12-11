@@ -232,6 +232,10 @@ Module Contents
       :type:  sympy.geometry.Point
 
 
+   .. py:attribute:: x5_nine_point_N
+      :type:  sympy.geometry.Point
+
+
    .. py:attribute:: euler_line
       :type:  sympy.geometry.Line
 
@@ -242,6 +246,26 @@ Module Contents
 
    .. py:attribute:: incircle
       :type:  sympy.geometry.Circle
+
+
+   .. py:attribute:: nine_point_circle
+      :type:  sympy.geometry.Circle
+
+
+   .. py:attribute:: altitude_feet
+      :type:  tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+
+   .. py:attribute:: side_midpoints
+      :type:  tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+
+   .. py:attribute:: euler_midpoints
+      :type:  tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+
+   .. py:attribute:: harmonic_cross_ratio
+      :type:  sympy.Expr
 
 
 .. py:function:: solve_euler_reconstruction_cubic(ef_sq: sympy.Rational, fg_sq: sympy.Rational, gh_sq: sympy.Rational, eg_sq: sympy.Rational | None = None) -> tuple[sympy.Rational, sympy.Rational, sympy.Rational, sympy.Expr, tuple[sympy.Rational, ...]]

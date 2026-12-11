@@ -1,12 +1,13 @@
 :layout: book
 :title: Sections 19–24
+:subtitle: Reconstructing the Triangle and the Side-Length Cubic
 :canonical_id: §§ 19–24
 :breadcrumb_title: §§ 19–24
 :order: 3
 :folios: 0013, 0014, 0015, 0016
 :page: 114–117
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Reconstruction of the Triangle — Reduction of the inverse problem to dimension-2 invariants P, Q, R, rational elimination of Q², Viète's side-length cubic z³ − pz² + qz − r = 0, and Euler's integer benchmark triangle (5, 6, 7) (pp. 114–117, Tab. II Fig. 5–6).
+:excerpt: Reducing the six intervals to the two-dimensional invariants P, Q, and R eliminates Q² identically, yielding a cubic equation z³ − pz² + qz − r = 0 whose three roots are the sides of the sought triangle.
 :card_image: 0024.g6.svg
 :media_style: vector
 
@@ -15,7 +16,7 @@
 Sections 19–24
 ==============
 
-.. rubric:: *An Easy Solution of Certain Very Difficult Geometric Problems* (1765/1767, pp. 114–117)
+.. rubric:: *Problema inversum et resolutio per aequationem cubicam* (1767, pp. 114–117)
 
 .. contents:: Sections
    :local:

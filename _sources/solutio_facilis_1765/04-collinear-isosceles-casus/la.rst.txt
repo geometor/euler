@@ -2,6 +2,7 @@
 :type: la
 :language: la
 :title: §§ 25–34
+:subtitle: Casus Quatuor Punctorum in Directum et Trisectio Anguli
 :canonical_id: §§ 25–34
 :breadcrumb_title: §§ 25–34
 :order: 4
@@ -17,6 +18,10 @@
 .. rst-class:: latin-source
 
 .. rubric:: Casus quo quatuor puncta in directum sunt sita.
+
+.. picture:: 0024.g7.svg
+   :alt: Tab. II, Fig. 7 — Casus quo quatuor puncta E, G, F, H in directum sunt sita
+   :caption: **Tab. II, Fig. 7 (§ 25):** Quatuor centra :g:`E <0024.g7:E>`, :g:`G <0024.g7:G>`, :g:`F <0024.g7:F>`, :g:`H <0024.g7:H>` in eadem recta :g:`EH <0024.g7:/ E H />` posita.
 
 25\. [*in marg.:* Fig. 7.] Hoc ergo casu cum sit :
 
@@ -87,13 +92,21 @@ vnde ob puncta :math:`P, Q, R, S` coincidentia in basis puncto medio, quod sit :
 
 28\. Hic duos casus contemplari conuenit prout fuerit vel :math:`a > c` vel :math:`a < c`, nam si :math:`a = c`, seu triangulum aequilaterum, omnia quatuor puncta in vnum coalescunt ;
 
-I\. Si :math:`a > c` puncta erunt disposita vti fig. 8. [*in marg.:* Tab. II. Fig. 8.] refert , vbi est :math:`HF = \frac{1}{3}EH` seu :math:`EF = \frac{2}{3}EH` et :math:`EG < \frac{1}{2}EH` hocque casu punctum basis medium :math:`O` in recta :math:`HE` producta vltra :math:`E` cadit: vt sit :math:`OE = \frac{cc}{2\sqrt{(4aa - cc)}}`.
+.. picture:: 0024.g8.svg
+   :alt: Tab. II, Fig. 8 — Dispositio punctorum O, E, G, F, H pro triangulo isoscele a > c
+   :caption: **Tab. II, Fig. 8 (§§ 28–29):** Ordo punctorum :g:`O <0024.g8:O>` :math:`\cdots` :g:`E <0024.g8:E>` – :g:`G <0024.g8:G>` – :g:`F <0024.g8:F>` – :g:`H <0024.g8:H>` vbi :math:`a > c`.
 
-II\. Si :math:`a < c`, puncta erunt disposita vti fig. 9. [*in marg.:* Fig. 9.] refert , vbi est iterum :math:`HF = \frac{1}{3}EH` seu :math:`EF = \frac{2}{3}EH` at :math:`EG > \frac{1}{2}EH` Hoc autem casu punctum basis medium :math:`O` in recta :math:`EH` producta vltra :math:`H` cadit; vt sit :math:`HO = \frac{2aa - cc}{2\sqrt{(4aa - cc)}}`, vnde si :math:`2aa < cc` punctum :math:`O` adeo intra :math:`H` et :math:`E` cadit.
+.. picture:: 0024.g9.svg
+   :alt: Tab. II, Fig. 9 — Dispositio punctorum O, H, F, G, E pro triangulo isoscele a < c
+   :caption: **Tab. II, Fig. 9 (§§ 28–29):** Ordo inuersus punctorum :g:`O <0024.g9:O>` :math:`\cdots` :g:`H <0024.g9:H>` – :g:`F <0024.g9:F>` – :g:`G <0024.g9:G>` – :g:`E <0024.g9:E>` vbi :math:`a < c`.
+
+I\. Si :math:`a > c` puncta erunt disposita vti fig. 8. [*in marg.:* Tab. II. Fig. 8.] refert , vbi est :g:`HF <0024.g8:/ F H />` :math:`= \frac{1}{3}` :g:`EH <0024.g8:/ E H />` seu :g:`EF <0024.g8:/ E F />` :math:`= \frac{2}{3}` :g:`EH <0024.g8:/ E H />` et :g:`EG <0024.g8:/ E G />` :math:`< \frac{1}{2}` :g:`EH <0024.g8:/ E H />` hocque casu punctum basis medium :g:`O <0024.g8:O>` in recta :g:`HE <0024.g8:/ E H />` producta vltra :g:`E <0024.g8:E>` cadit: vt sit :math:`OE = \frac{cc}{2\sqrt{(4aa - cc)}}`.
+
+II\. Si :math:`a < c`, puncta erunt disposita vti fig. 9. [*in marg.:* Fig. 9.] refert , vbi est iterum :g:`HF <0024.g9:/ H F />` :math:`= \frac{1}{3}` :g:`EH <0024.g9:/ H E />` seu :g:`EF <0024.g9:/ F E />` :math:`= \frac{2}{3}` :g:`EH <0024.g9:/ H E />` at :g:`EG <0024.g9:/ G E />` :math:`> \frac{1}{2}` :g:`EH <0024.g9:/ H E />` Hoc autem casu punctum basis medium :g:`O <0024.g9:O>` in recta :g:`EH <0024.g9:/ H E />` producta vltra :g:`H <0024.g9:H>` cadit; vt sit :math:`HO = \frac{2aa - cc}{2\sqrt{(4aa - cc)}}`, vnde si :math:`2aa < cc` punctum :math:`O` adeo intra :math:`H` et :math:`E` cadit.
 
 29\. Datis ergo in recta punctis tribus :math:`E, G` et :math:`H`, ita vt :math:`G` intra extrema :math:`E` et :math:`H` sit situm, videndum est vtrum sit :math:`EG < \frac{1}{2}EH` an :math:`EG > \frac{1}{2}EH`.
 
-[*in marg.:* Tab. II. Fig. 8.] Priori casu quo :math:`EG < \frac{1}{2}EH` solutio ita se habet. Sit :math:`EH = 2d` et :math:`EG = d - e`, hincque reperitur
+[*in marg.:* Tab. II. Fig. 8.] Priori casu quo :g:`EG <0024.g8:/ E G />` :math:`< \frac{1}{2}` :g:`EH <0024.g8:/ E H />` solutio ita se habet. Sit :g:`EH <0024.g8:/ E H />` :math:`= 2d` et :g:`EG <0024.g8:/ E G />` :math:`= d - e`, hincque reperitur
 
 .. math::
 
@@ -102,7 +115,7 @@ II\. Si :math:`a < c`, puncta erunt disposita vti fig. 9. [*in marg.:* Fig. 9.] 
    c &= \frac{d - e}{2e}\sqrt{(d + 3e)(3d + e)}, \quad \text{et} \quad OE = \frac{(d - e)^2}{4e}.
    \end{aligned}
 
-[*in marg.:* Fig. 9.] Posteriori casu :math:`EG > \frac{1}{2}EH` solutio erit haec : sit :math:`EH = 2d` et :math:`EG = d + e`, hincque colligitur
+[*in marg.:* Fig. 9.] Posteriori casu :g:`EG <0024.g9:/ G E />` :math:`> \frac{1}{2}` :g:`EH <0024.g9:/ H E />` solutio erit haec : sit :g:`EH <0024.g9:/ H E />` :math:`= 2d` et :g:`EG <0024.g9:/ G E />` :math:`= d + e`, hincque colligitur
 
 .. math::
 
@@ -136,7 +149,7 @@ et aequationis :math:`z^3 - pzz + qz - r = 0` radices dant latera trianguli quae
 
 alioquin problema nullam admitteret solutionem.
 
-32\. *Exempl.* Sit :math:`ee = ff` erit :math:`R = \frac{4f^4}{4ff - kk}`; :math:`Q = \frac{ff(kk - 3ff)}{4ff - kk}` et :math:`P = \frac{27f^4}{4ff - kk} - 6ff - 3kk = \frac{3(kk - ff)^2}{4ff - kk}`; atque :math:`\frac{QQ}{R} = \frac{(kk - 3ff)^2}{4(4ff - kk)}` ideoque :math:`p = \frac{(kk - ff)\sqrt{3}}{\sqrt{(4ff - kk)}}`; :math:`q = \frac{k^4 - ffkk - 3f^4}{4ff - kk}`; et :math:`r = \frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{4(ff - kk)\sqrt{(4ff - kk)}}` [*sic*; lege :math:`\frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{(4ff - kk)\sqrt{(4ff - kk)}}`] sit iam :math:`ee = ff = 2` et :math:`kk = 7`; fietque
+32\. *Exempl.* Sit :math:`ee = ff` erit :math:`R = \frac{4f^4}{4ff - kk}`; :math:`Q = \frac{ff(kk - 3ff)}{4ff - kk}` et :math:`P = \frac{27f^4}{4ff - kk} - 6ff - 3kk = \frac{3(kk - ff)^2}{4ff - kk}`; atque :math:`\frac{QQ}{R} = \frac{(kk - 3ff)^2}{4(4ff - kk)}` ideoque :math:`p = \frac{(kk - ff)\sqrt{3}}{\sqrt{(4ff - kk)}}`; :math:`q = \frac{k^4 - ffkk - 3f^4}{4ff - kk}`; et :math:`r = \frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{4(4ff - kk)\sqrt{(4ff - kk)}}` [*sic*; lege :math:`\frac{ff(kk - 3ff)(kk - ff)\sqrt{3}}{(4ff - kk)\sqrt{(4ff - kk)}}`] sit iam :math:`ee = ff = 2` et :math:`kk = 7`; fietque
 
 .. math::
 
@@ -191,16 +204,4 @@ quae sunt :math:`y = \frac{3(kk - 2ff) \pm k\sqrt{3(4ff - kk)}}{2}` sicque tria 
    b &= \frac{1}{3}\sqrt{71} + \frac{2}{3}\sqrt{5}\cdot\cos.\left(60^\circ + \frac{1}{3}\alpha\right)
    \end{aligned}
 
-vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 36''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.
-
-.. picture:: 0024.g7.svg
-   :alt: Tab. II, Fig. 7 — Collinear isosceles configuration E-G-F-H
-   :caption: **Tab. II, Fig. 7 (§ 25):** All four centers :g:`E <0024.g7:E>`, :g:`G <0024.g7:G>`, :g:`F <0024.g7:F>`, :g:`H <0024.g7:H>` lying along a single straight line :g:`EH <0024.g7:/ E H />`.
-
-.. picture:: 0024.g8.svg
-   :alt: Tab. II, Fig. 8 — Isosceles collinear ray O...E-G-F-H when a > c
-   :caption: **Tab. II, Fig. 8 (§§ 28–29):** Collinear ordering :g:`O <0024.g8:O>` :math:`\cdots` :g:`E <0024.g8:E>` – :g:`G <0024.g8:G>` – :g:`F <0024.g8:F>` – :g:`H <0024.g8:H>` when :math:`a > c`.
-
-.. picture:: 0024.g9.svg
-   :alt: Tab. II, Fig. 9 — Isosceles collinear ray O...H-F-G-E when a < c
-   :caption: **Tab. II, Fig. 9 (§§ 28–29):** Reversed collinear ordering :g:`O <0024.g9:O>` :math:`\cdots` :g:`H <0024.g9:H>` – :g:`F <0024.g9:F>` – :g:`G <0024.g9:G>` – :g:`E <0024.g9:E>` when :math:`a < c`.
+vbi est proxime :math:`\alpha = 11^\circ.\, 32'.\, 13''` [*sic*; lege :math:`41^\circ.\, 5'.\, 30''`] sicque per anguli trisectionem problema semper satis expedite resoluetur.
