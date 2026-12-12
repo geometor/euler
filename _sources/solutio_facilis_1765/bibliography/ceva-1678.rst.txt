@@ -1,0 +1,27 @@
+:type: reference
+:assembled: true
+:layout: book
+:year: 1678
+:year_label: 1678
+:author: Giovanni Ceva
+:place: Milan
+:publisher: Ludovico Monza
+:card_ref: ceva:de_lineis_rectis/index
+:kinds: Authorial Reference
+:citation_key: ceva_1678
+:description: Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio. Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler's coordinate treatment of E, F, and G in §§ 4–9.
+
+.. _solutio_facilis_1765-cite-ceva-1678:
+
+Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio
+=================================================================================
+
+**Author:** Giovanni Ceva  
+**Citation Key:** ``ceva_1678``  
+**Publication / Locus:** Mediolani: Ex Typographia Ludovici Montiae, 1678 (Props. IX–XXII on concurrency of medians, altitudes, and angle bisectors)
+
+Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler's coordinate treatment of E, F, and G in §§ 4–9.
+
+.. citation-formats::
+
+.. backlinks::

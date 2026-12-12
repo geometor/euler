@@ -1,19 +1,23 @@
 :type: person
+:assembled: true
 :death_year: 1783
 :death_label: 1783
-:lifespan: 1707 – 1783
+:lifespan: 1707–1783
+:card_ref: euler:solutio_facilis_1765/index
 :site_url: https://geometor.github.io/euler/
 :github_url: https://github.com/geometor/euler
-:excerpt: Swiss Mathematician & Natural Philosopher
+:excerpt: Swiss mathematician and natural philosopher; author of Solutio facilis (E325, 1765/1767) establishing the Euler line and the six center distances.
 
 .. _person-euler:
 
 Leonhard Euler
 ==============
 
-*Swiss Mathematician & Natural Philosopher*
+*Swiss mathematician and natural philosopher; author of Solutio facilis (E325, 1765/1767) establishing the Euler line and the six center distances.*
 
-Author of *Solutio facilis problematum quorumdam geometricorum difficillimorum* (E325, 1765/1767), which inaugurated algebraic triangle-center geometry by computing all six mutual squared distances among the four classical centers, proving the collinearity of the Euler line, and reducing the inverse four-center problem to a cubic in the side lengths.
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/people/euler>`
 
 * **GEOMETOR Website**: `Leonhard Euler <https://geometor.github.io/euler/>`_
 * **GitHub Repository**: `https://github.com/geometor/euler <https://github.com/geometor/euler>`_
+
+.. backlinks::

@@ -1,0 +1,26 @@
+:type: reference
+:assembled: true
+:layout: book
+:year: 1797
+:year_label: 1797
+:author: Nicolaus Fuß
+:place: St. Petersburg
+:publisher: Imperial Academy of Sciences
+:kinds: Subsequent Lineage
+:citation_key: fuss_1797
+:description: Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet. Direct St. Petersburg continuation of Euler's triangle distance formula OI² = R² − 2Rr (E325 § 18) to bicentric quadrilaterals and higher polygons.
+
+.. _solutio_facilis_1765-cite-fuss-1797:
+
+Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet
+===============================================================================================
+
+**Author:** Nicolaus Fuß  
+**Citation Key:** ``fuss_1797``  
+**Publication / Locus:** Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125
+
+Direct St. Petersburg continuation of Euler's triangle distance formula OI² = R² − 2Rr (E325 § 18) to bicentric quadrilaterals and higher polygons.
+
+.. citation-formats::
+
+.. backlinks::

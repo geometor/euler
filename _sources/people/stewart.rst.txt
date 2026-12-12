@@ -1,14 +1,17 @@
 :type: person
+:assembled: true
 :death_year: 1785
 :death_label: 1785
-:lifespan: 1717 – 1785
-:excerpt: Scottish Geometer
+:lifespan: 1717–1785
+:excerpt: Scottish mathematician; published Stewart's cevian quadrance identity (1746) and geometric loci extended by Euler in § 18.
 
 .. _person-stewart:
 
 Matthew Stewart
 ===============
 
-*Scottish Geometer*
+*Scottish mathematician; published Stewart's cevian quadrance identity (1746) and geometric loci extended by Euler in § 18.*
 
-Successor to Colin Maclaurin at Edinburgh; published in *Some General Theorems of Considerable Use in the Higher Parts of Mathematics* (1746) the collinear cevian quadrance identity that governs Euler's § 18 and Feuerbach's § 60.
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/people/stewart>`
+
+.. backlinks::

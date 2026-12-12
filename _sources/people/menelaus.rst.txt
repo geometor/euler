@@ -1,19 +1,21 @@
 :type: person
+:assembled: true
 :death_year: 140
-:death_label: 140
-:lifespan: c. 70 – 140 CE
+:death_label: 140 CE
+:lifespan: c. 70–140 CE
+:card_ref: menelaus:sphaerica/index
 :site_url: https://geometor.github.io/menelaus/
-:github_url: https://github.com/geometor/menelaus
-:excerpt: Greco-Roman Mathematician & Astronomer
+:excerpt: Author of the Sphaerica; discoverer of the transversal collinearity criterion dual to Ceva's theorem.
 
 .. _person-menelaus:
 
 Menelaus of Alexandria
 ======================
 
-*Greco-Roman Mathematician & Astronomer*
+*Author of the Sphaerica; discoverer of the transversal collinearity criterion dual to Ceva's theorem.*
 
-Author of the *Sphaerica*, establishing the transversal collinearity criterion dual to Ceva's concurrency theorem.
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/people/menelaus>`
 
 * **GEOMETOR Website**: `Menelaus of Alexandria <https://geometor.github.io/menelaus/>`_
-* **GitHub Repository**: `https://github.com/geometor/menelaus <https://github.com/geometor/menelaus>`_
+
+.. backlinks::

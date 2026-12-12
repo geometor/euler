@@ -4,7 +4,7 @@
 :citation_key: fuss_1797
 :description: Citation Key: fuss_1797 Publication / Locus: Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125. Context: Cited alongside Euler's E325 by Feuerbach in § 49 (p. 34) on…
 
-.. _cite-fuss-1797:
+.. _source-fuss-1797:
 
 Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)
 ===============================================================================================

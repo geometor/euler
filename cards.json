@@ -27,69 +27,68 @@
       "id": "bibliography/ceva-1678",
       "docname": "bibliography/ceva-1678",
       "type": "reference",
-      "title": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "title": "Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio",
       "url": "https://geometor.github.io/euler/bibliography/ceva-1678.html",
+      "subtitle": "De lineis rectis se invicem secantibus statica constructio",
       "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: ceva_1678 Publication / Locus: Mediolani: Ex Typographia Ludovici Montiae, 1678. Context: Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the…",
+      "description": "Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio. Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler’s coordinate treatment of E, F, and G in §§…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "image": "https://geometor.github.io/ceva/de_lineis_rectis/liber_primus/prop_02/0103.g5.svg",
+      "image_alt": "On Straight Lines Mutually Intersecting",
       "facets": {
+        "author": "Giovanni Ceva",
         "year": "1678",
         "year_sort": 1678,
-        "year_display": "1678"
+        "year_label": "1678",
+        "year_display": "1678",
+        "site_url": "https://geometor.github.io/ceva/de_lineis_rectis/",
+        "github_url": "https://github.com/geometor/ceva",
+        "languages": [
+          "English",
+          "Latin"
+        ],
+        "kinds": [
+          "Authorial Reference"
+        ]
       },
       "bib": {
+        "publisher": "Ludovico Monza",
+        "place": "Milan",
         "citation_key": "ceva_1678"
       },
       "labels": [
         "cite-ceva-1678"
       ]
     },
-    "bibliography/euclid-data": {
-      "id": "bibliography/euclid-data",
-      "docname": "bibliography/euclid-data",
-      "type": "reference",
-      "title": "Euclid of Alexandria — Data",
-      "url": "https://geometor.github.io/euler/bibliography/euclid-data.html",
-      "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: euclid_data Publication / Locus: Euclidis Data, Greek text of ancient geometric analysis. Context: Praised by Karl Buzengeiger in the 1822 Vorrede (p. IV) as the classical model for analytical…",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euclid of Alexandria — Data",
-      "facets": {
-        "year": "-300",
-        "year_sort": -300,
-        "year_label": "ca. 300 BCE",
-        "year_display": "ca. 300 BCE",
-        "edition_year": "1822"
-      },
-      "bib": {
-        "citation_key": "euclid_data"
-      },
-      "labels": [
-        "cite-euclid-data"
-      ]
-    },
     "bibliography/euclid-elements": {
       "id": "bibliography/euclid-elements",
       "docname": "bibliography/euclid-elements",
       "type": "reference",
-      "title": "Euclid of Alexandria — Elements (Stoicheia)",
+      "title": "Euclid of Alexandria (ca. 300 BCE) — Elements (Stoicheia)",
       "url": "https://geometor.github.io/euler/bibliography/euclid-elements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary",
       "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: euclid_elements Publication / Locus: Books I–IV & VI, ed. T. L. Heath, Cambridge University Press, 1908. Context: Axiomatic foundation for the circumcircle (IV.5), incircle (IV.4), and every…",
+      "description": "Euclid of Alexandria (ca. 300 BCE) — Elements (Stoicheia). Foundational classical apparatus underlying Euler’s coordinate reductions: perpendicular altitude constructions (I.12), inscribed and circumscribed circles (IV.4–5)…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euclid of Alexandria — Elements (Stoicheia)",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
       "facets": {
+        "author": "Euclid of Alexandria",
         "year": "-300",
         "year_sort": -300,
         "year_label": "ca. 300 BCE",
         "year_display": "ca. 300 BCE",
-        "edition_year": "1908"
+        "edition_year": "1908",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid",
+        "kinds": [
+          "Authorial Reference"
+        ]
       },
       "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
         "citation_key": "euclid_elements"
       },
       "labels": [
@@ -100,47 +99,30 @@
       "id": "bibliography/euler-1765",
       "docname": "bibliography/euler-1765",
       "type": "reference",
-      "title": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "title": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum",
       "url": "https://geometor.github.io/euler/bibliography/euler-1765.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. …",
+      "description": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum. Primary memoir presented in this codex: determines the coordinates and six mutual squared distances of the orthocenter E, centroid F…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "image_alt": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum",
       "facets": {
+        "author": "Leonhard Euler",
         "year": "1765",
         "year_sort": 1765,
-        "year_display": "1765",
-        "edition_year": "1767"
+        "year_label": "1765/1767",
+        "year_display": "1765/1767",
+        "kinds": [
+          "Authorial Reference"
+        ]
       },
       "bib": {
+        "publisher": "Typis Academiae Scientiarum Imperialis Petropolitanae",
+        "place": "Petropoli",
         "citation_key": "euler_1765"
       },
       "labels": [
         "cite-euler-1765"
-      ]
-    },
-    "bibliography/fagnano-1775": {
-      "id": "bibliography/fagnano-1775",
-      "docname": "bibliography/fagnano-1775",
-      "type": "reference",
-      "title": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
-      "url": "https://geometor.github.io/euler/bibliography/fagnano-1775.html",
-      "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: fagnano_1775 Publication / Locus: Nova Acta Eruditorum, Leipzig, 1775. Context: Cited by Feuerbach in § 19 (p. 15) for the minimal-perimeter property of the orthic triangle △MNP.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
-      "facets": {
-        "year": "1775",
-        "year_sort": 1775,
-        "year_display": "1775"
-      },
-      "bib": {
-        "citation_key": "fagnano_1775"
-      },
-      "labels": [
-        "cite-fagnano-1775"
       ]
     },
     "bibliography/index": {
@@ -150,54 +132,81 @@
       "title": "Bibliography",
       "url": "https://geometor.github.io/euler/bibliography/",
       "kicker": "GEOMETOR • euler",
-      "description": "Works cited and referenced inside the original treatises (through 1783).",
-      "description_source": "meta",
+      "description": "Works directly cited or invoked by the author himself in this treatise. For contemporary or subsequent commentaries engaging with this work, see Concordance.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
         "bibliography"
       ]
     },
-    "bibliography/kimberling-etc": {
-      "id": "bibliography/kimberling-etc",
-      "docname": "bibliography/kimberling-etc",
-      "type": "reference",
-      "title": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
-      "url": "https://geometor.github.io/euler/bibliography/kimberling-etc.html",
-      "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: kimberling_etc Publication / Locus: Online & Book Codex in sister repository geometor/etc. Context: Canonical indexing of X(1)–X(5) and the Feuerbach point X(11).",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
-      "bib": {
-        "citation_key": "kimberling_etc"
-      },
-      "labels": [
-        "cite-kimberling-etc"
-      ]
-    },
     "bibliography/menelaus-sphaerica": {
       "id": "bibliography/menelaus-sphaerica",
       "docname": "bibliography/menelaus-sphaerica",
       "type": "reference",
-      "title": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "title": "Menelaus of Alexandria (ca. 100 CE) — Sphaerica",
       "url": "https://geometor.github.io/euler/bibliography/menelaus-sphaerica.html",
+      "subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
       "kicker": "GEOMETOR • euler",
-      "description": "Citation Key: menelaus_sphaerica Publication / Locus: Sphaerica, Book III, Lemma 1. Context: Dual transversal collinearity theorem governing projective collinearity and harmonic cross-ratios along the Euler…",
+      "description": "Menelaus of Alexandria (ca. 100 CE) — Sphaerica. Classical collinearity theorem dual to cevian concurrency, cited in the constructive apparatus accompanying §§ 1–9.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-menelaus-3d.svg",
+      "image_alt": "Spherics",
       "facets": {
+        "author": "Menelaus of Alexandria",
         "year": "100",
         "year_sort": 100,
         "year_label": "ca. 100 CE",
-        "year_display": "ca. 100 CE"
+        "year_display": "ca. 100 CE",
+        "edition_year": "1758",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
+        "site_url": "https://geometor.github.io/menelaus/sphaerica/",
+        "github_url": "https://github.com/geometor/menelaus",
+        "languages": [
+          "English",
+          "Latin"
+        ],
+        "kinds": [
+          "Authorial Reference"
+        ]
       },
       "bib": {
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
         "citation_key": "menelaus_sphaerica"
       },
       "labels": [
         "cite-menelaus-sphaerica"
+      ]
+    },
+    "bibliography/stewart-1746": {
+      "id": "bibliography/stewart-1746",
+      "docname": "bibliography/stewart-1746",
+      "type": "reference",
+      "title": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics",
+      "url": "https://geometor.github.io/euler/bibliography/stewart-1746.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics. Pre-1765 cevian squared-distance identity underlying Euler’s distance reduction along the Euler line in § 18.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics",
+      "facets": {
+        "author": "Matthew Stewart",
+        "year": "1746",
+        "year_sort": 1746,
+        "year_label": "1746",
+        "year_display": "1746",
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "place": "Edinburgh",
+        "citation_key": "stewart_1746"
+      },
+      "labels": [
+        "cite-stewart-1746"
       ]
     },
     "changelog": {
@@ -207,62 +216,209 @@
       "title": "changelog",
       "url": "https://geometor.github.io/euler/changelog.html",
       "kicker": "GEOMETOR • euler",
-      "description": "fixed: Scrubbed residual reading-track folio leaks in resources/solutio_facilis_1765/ (structure_map.json, en/tabula_ii.rst), removed redundant inline rubric/heading leads, and verified zero-diff publish assemble --check and clean HTML +…",
+      "description": "Apparatus & Concordance v2 Separation: Upgraded resources/concordance.json to geometor.concordance.v2 with untruncated cross-corpus dialogue entries, separated authorial bibliography (<= 1765) cleanly from contemporary/subsequent…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance/brianchon-poncelet-1821": {
-      "id": "concordance/brianchon-poncelet-1821",
-      "docname": "concordance/brianchon-poncelet-1821",
+    "concordance/altshiller-court-1952": {
+      "id": "concordance/altshiller-court-1952",
+      "docname": "concordance/altshiller-court-1952",
       "type": "reference",
-      "title": "Brianchon Poncelet 1821",
-      "url": "https://geometor.github.io/euler/concordance/brianchon-poncelet-1821.html",
+      "title": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle",
+      "url": "https://geometor.github.io/euler/concordance/altshiller-court-1952.html",
+      "subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
       "kicker": "GEOMETOR • euler",
-      "description": "Charles Julien Brianchon & Jean-Victor Poncelet — Recherches sur la détermination d’une hyperbole équilatère (1821) (1820) Citation Key: brianchon_poncelet_1821 Publication / Locus: Annales de mathématiques…",
+      "description": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle. Proves Euler’s collinearity via homothety H(G, −2), establishes the four concurring Euler lines of an orthocentric…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Brianchon Poncelet 1821",
+      "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
+      "image_alt": "College Geometry",
       "facets": {
-        "year": "1820",
-        "year_sort": 1820,
-        "year_display": "1820",
-        "edition_year": "1821",
+        "author": "Nathan Altshiller-Court",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_label": "1952",
+        "year_display": "1952",
+        "series": "Second Edition, Revised and Enlarged",
+        "site_url": "https://geometor.github.io/altshiller-court/college_geometry/",
+        "github_url": "https://github.com/geometor/altshiller-court",
         "kinds": [
           "Subsequent Lineage"
         ]
       },
       "bib": {
+        "publisher": "Barnes & Noble",
+        "series": "Second Edition, Revised and Enlarged",
+        "place": "New York",
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "concordance/brianchon-poncelet-1821": {
+      "id": "concordance/brianchon-poncelet-1821",
+      "docname": "concordance/brianchon-poncelet-1821",
+      "type": "reference",
+      "title": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données",
+      "url": "https://geometor.github.io/euler/concordance/brianchon-poncelet-1821.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données. Provides an independent projective proof that the three side midpoints, three…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données",
+      "facets": {
+        "author": "Charles Julien Brianchon & Jean-Victor Poncelet",
+        "year": "1821",
+        "year_sort": 1821,
+        "year_label": "1821",
+        "year_display": "1821",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+        "place": "Paris",
         "citation_key": "brianchon_poncelet_1821"
       },
       "labels": [
         "cite-brianchon-poncelet-1821"
       ]
     },
-    "concordance/feuerbach-1822": {
-      "id": "concordance/feuerbach-1822",
-      "docname": "concordance/feuerbach-1822",
+    "concordance/casey-1888": {
+      "id": "concordance/casey-1888",
+      "docname": "concordance/casey-1888",
       "type": "reference",
-      "title": "Feuerbach 1822",
-      "url": "https://geometor.github.io/euler/concordance/feuerbach-1822.html",
+      "title": "John Casey (1888) — A Sequel to the First Six Books of the Elements of Euclid",
+      "url": "https://geometor.github.io/euler/concordance/casey-1888.html",
+      "subtitle": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples",
       "kicker": "GEOMETOR • euler",
-      "description": "Karl Wilhelm Feuerbach — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks (1822) (1822) Citation Key: feuerbach_1822 Publication / Locus: Mit einer Vorrede von Karl Buzengeiger. Nürnberg…",
+      "description": "John Casey (1888) — A Sequel to the First Six Books of the Elements of Euclid. Systematizes Euler’s Euler-line ratio HG = 2·GO and OI² = R² − 2Rr distance law within pure Euclidean school geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Feuerbach 1822",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
       "facets": {
-        "year": "1822",
-        "year_sort": 1822,
-        "year_display": "1822",
+        "author": "John Casey",
+        "year": "1888",
+        "year_sort": 1888,
+        "year_label": "1888",
+        "year_display": "1888",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "site_url": "https://geometor.github.io/casey/sequel_to_euclid/",
+        "github_url": "https://github.com/geometor/casey",
         "kinds": [
           "Subsequent Lineage"
         ]
       },
       "bib": {
+        "publisher": "Hodges, Figgis & Co. / Longmans, Green",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "place": "Dublin / London",
+        "citation_key": "casey_1888"
+      },
+      "labels": [
+        "cite-casey-1888"
+      ]
+    },
+    "concordance/fagnano-1775": {
+      "id": "concordance/fagnano-1775",
+      "docname": "concordance/fagnano-1775",
+      "type": "reference",
+      "title": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia",
+      "url": "https://geometor.github.io/euler/concordance/fagnano-1775.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia. Proves contemporaneously with Euler’s late period that the orthic triangle of an acute triangle minimizes inscribed…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia",
+      "facets": {
+        "author": "Giovanni Francesco Fagnano",
+        "year": "1775",
+        "year_sort": 1775,
+        "year_label": "1775",
+        "year_display": "1775",
+        "kinds": [
+          "Contemporary Dialogue"
+        ]
+      },
+      "bib": {
+        "publisher": "Nova Acta Eruditorum",
+        "place": "Leipzig",
+        "citation_key": "fagnano_1775"
+      },
+      "labels": [
+        "cite-fagnano-1775"
+      ]
+    },
+    "concordance/feuerbach-1822": {
+      "id": "concordance/feuerbach-1822",
+      "docname": "concordance/feuerbach-1822",
+      "type": "reference",
+      "title": "Karl Wilhelm Feuerbach (1822) — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren",
+      "url": "https://geometor.github.io/euler/concordance/feuerbach-1822.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
+      "kicker": "GEOMETOR • euler",
+      "description": "Karl Wilhelm Feuerbach (1822) — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren. Feuerbach explicitly cites Euler’s E325 (§ 18, VI) in § 49 for the squared distance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
+      "facets": {
+        "author": "Karl Wilhelm Feuerbach",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_label": "1822",
+        "year_display": "1822",
+        "site_url": "https://geometor.github.io/feuerbach/feuerbach_1822/",
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ],
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Riegel und Wießner",
+        "place": "Nuremberg",
         "citation_key": "feuerbach_1822"
       },
       "labels": [
         "cite-feuerbach-1822"
+      ]
+    },
+    "concordance/fuss-1797": {
+      "id": "concordance/fuss-1797",
+      "docname": "concordance/fuss-1797",
+      "type": "reference",
+      "title": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet",
+      "url": "https://geometor.github.io/euler/concordance/fuss-1797.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet. Direct St. Petersburg continuation of Euler’s triangle distance formula OI² = R² − 2Rr (E325 § 18) to bicentric quadrilaterals and higher…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet",
+      "facets": {
+        "author": "Nicolaus Fuß",
+        "year": "1797",
+        "year_sort": 1797,
+        "year_label": "1797",
+        "year_display": "1797",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Imperial Academy of Sciences",
+        "place": "St. Petersburg",
+        "citation_key": "fuss_1797"
+      },
+      "labels": [
+        "cite-fuss-1797"
       ]
     },
     "concordance/index": {
@@ -272,60 +428,132 @@
       "title": "Concordance",
       "url": "https://geometor.github.io/euler/concordance/",
       "kicker": "GEOMETOR • euler",
-      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following euler.",
-      "description_source": "meta",
+      "description": "Contemporary treatises and subsequent commentaries, proofs, and extensions engaging with this work across the GEOMETOR Library—explaining who wrote about this book, where the text resides, and why.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "euler-concordance"
+        "concordance"
+      ]
+    },
+    "concordance/kimberling-etc": {
+      "id": "concordance/kimberling-etc",
+      "docname": "concordance/kimberling-etc",
+      "type": "reference",
+      "title": "Clark Kimberling (1998) — Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/euler/concordance/kimberling-etc.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Clark Kimberling (1998) — Encyclopedia of Triangle Centers (ETC). Modern canonical taxonomy placing Euler’s four 1765 triangle centers at the foundation of central triangle geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/etc/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers Medallion",
+      "facets": {
+        "author": "Clark Kimberling",
+        "year": "1998",
+        "year_sort": 1998,
+        "year_label": "1998",
+        "year_display": "1998",
+        "site_url": "https://geometor.github.io/etc/",
+        "github_url": "https://github.com/geometor/etc",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
       ]
     },
     "concordance/lhuilier-1810": {
       "id": "concordance/lhuilier-1810",
       "docname": "concordance/lhuilier-1810",
       "type": "reference",
-      "title": "Lhuilier 1810",
+      "title": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits",
       "url": "https://geometor.github.io/euler/concordance/lhuilier-1810.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Simon Antoine Jean L’Huilier — Analogies entre les triangles plans et sphériques (1810) (1810) Citation Key: lhuilier_1810 Publication / Locus: Annales de mathématiques pures et appliquées (ed. J. D. Gergonne)…",
+      "description": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits. Derives symmetric algebraic identities uniting the circumradius R, inradius r, and three…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Lhuilier 1810",
+      "image_alt": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits",
       "facets": {
+        "author": "Simon Antoine Jean L’Huilier",
         "year": "1810",
         "year_sort": 1810,
+        "year_label": "1810",
         "year_display": "1810",
         "kinds": [
           "Subsequent Lineage"
         ]
       },
       "bib": {
+        "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+        "place": "Nîmes / Paris",
         "citation_key": "lhuilier_1810"
       },
       "labels": [
         "cite-lhuilier-1810"
       ]
     },
+    "concordance/posamentier-2020": {
+      "id": "concordance/posamentier-2020",
+      "docname": "concordance/posamentier-2020",
+      "type": "reference",
+      "title": "Alfred S. Posamentier & Ingmar Lehmann (2020) — The Secrets of Triangles",
+      "url": "https://geometor.github.io/euler/concordance/posamentier-2020.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Alfred S. Posamentier & Ingmar Lehmann (2020) — The Secrets of Triangles. Illustrates Euler’s four centers and OI² = R(R − 2r) formula on the integer (13, 14, 15) Heronian triangle reconstructed in § 24 of E325.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Alfred S. Posamentier & Ingmar Lehmann Medallion",
+      "facets": {
+        "author": "Alfred S. Posamentier & Ingmar Lehmann",
+        "year": "2020",
+        "year_sort": 2020,
+        "year_label": "2020",
+        "year_display": "2020",
+        "site_url": "https://geometor.github.io/posamentier/",
+        "github_url": "https://github.com/geometor/posamentier",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Prometheus Books",
+        "place": "Amherst, NY",
+        "citation_key": "posamentier_2020"
+      },
+      "labels": [
+        "cite-posamentier-2020"
+      ]
+    },
     "concordance/terquem-1842": {
       "id": "concordance/terquem-1842",
       "docname": "concordance/terquem-1842",
       "type": "reference",
-      "title": "Terquem 1842",
+      "title": "Olry Terquem (1842) — Considérations sur le triangle rectiligne",
       "url": "https://geometor.github.io/euler/concordance/terquem-1842.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Olry Terquem — Considérations sur le triangle rectiligne (1842) (1842) Citation Key: terquem_1842 Publication / Locus: Nouvelles annales de mathématiques, Tom. I (1842), pp. 79–84, 196–200. Context: Introduced…",
+      "description": "Olry Terquem (1842) — Considérations sur le triangle rectiligne. Coined the canonical name ‘cercle des neuf points’ (nine-point circle), linking Euler’s six midpoints and altitude feet analytically with Feuerbach’s tangency theorem.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Terquem 1842",
+      "image_alt": "Olry Terquem (1842) — Considérations sur le triangle rectiligne",
       "facets": {
+        "author": "Olry Terquem",
         "year": "1842",
         "year_sort": 1842,
+        "year_label": "1842",
         "year_display": "1842",
         "kinds": [
           "Subsequent Lineage"
         ]
       },
       "bib": {
+        "publisher": "Nouvelles annales de mathématiques",
+        "place": "Paris",
         "citation_key": "terquem_1842"
       },
       "labels": [
@@ -336,22 +564,29 @@
       "id": "concordance/wildberger-2005",
       "docname": "concordance/wildberger-2005",
       "type": "reference",
-      "title": "Wildberger 2005",
+      "title": "Norman J. Wildberger (2005) — Divine Proportions: Rational Trigonometry to Universal Geometry",
       "url": "https://geometor.github.io/euler/concordance/wildberger-2005.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005) (2005) Citation Key: wildberger_2005 Publication / Locus: Sydney: Wild Egg Books, 2005. Sister repository…",
+      "description": "Norman J. Wildberger (2005) — Divine Proportions: Rational Trigonometry to Universal Geometry. Translates Euler’s algebraic distance geometry from square-root-laden radii into purely rational quadrance and spread invariants valid over…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Wildberger 2005",
+      "image": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger Medallion",
       "facets": {
+        "author": "Norman J. Wildberger",
         "year": "2005",
         "year_sort": 2005,
+        "year_label": "2005",
         "year_display": "2005",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger",
         "kinds": [
           "Subsequent Lineage"
         ]
       },
       "bib": {
+        "publisher": "Wild Egg Books",
+        "place": "Sydney",
         "citation_key": "wildberger_2005"
       },
       "labels": [
@@ -604,44 +839,32 @@
       "type": "person",
       "title": "Nathan Altshiller-Court",
       "url": "https://geometor.github.io/euler/people/altshiller-court.html",
+      "subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
       "kicker": "GEOMETOR • euler",
-      "description": "Polish-American Geometer",
+      "description": "Author of College Geometry (1925; 2nd ed. 1952), proving the Euler line by homothety H(G, −2) and citing E325 on orthic/medial circumcircles.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Nathan Altshiller-Court",
+      "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
+      "image_alt": "College Geometry",
       "facets": {
+        "author": "Nathan Altshiller-Court",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
         "death_year": "1968",
         "death_year_sort": 1968,
         "death_label": "1968",
-        "lifespan": "1881 – 1968",
+        "lifespan": "1881–1968",
+        "series": "Second Edition, Revised and Enlarged",
         "site_url": "https://geometor.github.io/altshiller-court/",
         "github_url": "https://github.com/geometor/altshiller-court"
       },
-      "labels": [
-        "person-altshiller-court"
-      ]
-    },
-    "people/apollonius": {
-      "id": "people/apollonius",
-      "docname": "people/apollonius",
-      "type": "person",
-      "title": "Apollonius of Perga",
-      "url": "https://geometor.github.io/euler/people/apollonius.html",
-      "kicker": "GEOMETOR • euler",
-      "description": "Greek Geometer",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Apollonius of Perga",
-      "facets": {
-        "death_year": "-190",
-        "death_year_sort": -190,
-        "death_label": "190 BC",
-        "lifespan": "c. 240 – c. 190 BCE",
-        "site_url": "https://geometor.github.io/apollonius/",
-        "github_url": "https://github.com/geometor/apollonius"
+      "bib": {
+        "publisher": "Barnes & Noble, Inc., New York (1952) • Dover Publications, Inc., Mineola, New York (2007)",
+        "series": "Second Edition, Revised and Enlarged"
       },
       "labels": [
-        "person-apollonius"
+        "person-altshiller-court"
       ]
     },
     "people/brianchon": {
@@ -651,7 +874,7 @@
       "title": "Charles Julien Brianchon",
       "url": "https://geometor.github.io/euler/people/brianchon.html",
       "kicker": "GEOMETOR • euler",
-      "description": "French Projective Geometer",
+      "description": "French projective geometer; co-published with Poncelet (1820–1821) an independent nine-point circle proof via equilateral hyperbolas.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Charles Julien Brianchon",
@@ -659,31 +882,44 @@
         "death_year": "1864",
         "death_year_sort": 1864,
         "death_label": "1864",
-        "lifespan": "1783 – 1864"
+        "lifespan": "1783–1864"
       },
       "labels": [
         "person-brianchon"
       ]
     },
-    "people/buzengeiger": {
-      "id": "people/buzengeiger",
-      "docname": "people/buzengeiger",
+    "people/casey": {
+      "id": "people/casey",
+      "docname": "people/casey",
       "type": "person",
-      "title": "Karl Heribert Ignaz Buzengeiger",
-      "url": "https://geometor.github.io/euler/people/buzengeiger.html",
+      "title": "John Casey",
+      "url": "https://geometor.github.io/euler/people/casey.html",
+      "subtitle": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples",
       "kicker": "GEOMETOR • euler",
-      "description": "Professor of Mathematics at the University of Freiburg",
+      "description": "Irish geometer; author of A Sequel to the First Six Books of the Elements of Euclid deriving Euler’s OI² = R² − 2Rr and the Euler line via inversion.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Karl Heribert Ignaz Buzengeiger",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
       "facets": {
-        "death_year": "1835",
-        "death_year_sort": 1835,
-        "death_label": "1835",
-        "lifespan": "1771 – 1835"
+        "author": "John Casey, LL.D., F.R.S.",
+        "year": "1888",
+        "year_sort": 1888,
+        "year_display": "1888",
+        "death_year": "1891",
+        "death_year_sort": 1891,
+        "death_label": "1891",
+        "lifespan": "1820–1891",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "site_url": "https://geometor.github.io/casey/",
+        "github_url": "https://github.com/geometor/casey"
+      },
+      "bib": {
+        "publisher": "Hodges, Figgis, & Co., Dublin · Longmans, Green, & Co., London",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)"
       },
       "labels": [
-        "person-buzengeiger"
+        "person-casey"
       ]
     },
     "people/ceva": {
@@ -692,18 +928,28 @@
       "type": "person",
       "title": "Giovanni Ceva",
       "url": "https://geometor.github.io/euler/people/ceva.html",
+      "subtitle": "De lineis rectis se invicem secantibus statica constructio",
       "kicker": "GEOMETOR • euler",
-      "description": "Italian Geometer",
+      "description": "Italian geometer; author of De lineis rectis se invicem secantibus statica constructio (1678) proving cevian concurrency.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Giovanni Ceva",
+      "image": "https://geometor.github.io/ceva/de_lineis_rectis/liber_primus/prop_02/0103.g5.svg",
+      "image_alt": "On Straight Lines Mutually Intersecting",
       "facets": {
+        "author": "Giovanni Ceva",
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678",
         "death_year": "1734",
         "death_year_sort": 1734,
         "death_label": "1734",
-        "lifespan": "1647 – 1734",
+        "lifespan": "1647–1734",
         "site_url": "https://geometor.github.io/ceva/",
-        "github_url": "https://github.com/geometor/ceva"
+        "github_url": "https://github.com/geometor/ceva",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "person-ceva"
@@ -715,18 +961,29 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/euler/people/euclid.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary",
       "kicker": "GEOMETOR • euler",
-      "description": "Greek Geometer",
+      "description": "Author of the Elements and the Data; synthetic and metric foundations underlying Euler’s proofs of triangle centers and circumcircles.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Euclid of Alexandria",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
       "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
         "death_year": "-300",
         "death_year_sort": -300,
-        "death_label": "300 BC",
+        "death_label": "fl. c. 300 BCE",
         "lifespan": "fl. c. 300 BCE",
+        "edition_year": "1926",
         "site_url": "https://geometor.github.io/euclid/",
         "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications"
       },
       "labels": [
         "person-euclid"
@@ -739,7 +996,7 @@
       "title": "Leonhard Euler",
       "url": "https://geometor.github.io/euler/people/euler.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Swiss Mathematician & Natural Philosopher",
+      "description": "Swiss mathematician and natural philosopher; author of Solutio facilis (E325, 1765/1767) establishing the Euler line and the six center distances.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Leonhard Euler",
@@ -747,7 +1004,7 @@
         "death_year": "1783",
         "death_year_sort": 1783,
         "death_label": "1783",
-        "lifespan": "1707 – 1783",
+        "lifespan": "1707–1783",
         "site_url": "https://geometor.github.io/euler/",
         "github_url": "https://github.com/geometor/euler"
       },
@@ -762,7 +1019,7 @@
       "title": "Giovanni Francesco Fagnano dei Toschi",
       "url": "https://geometor.github.io/euler/people/fagnano.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Italian Mathematician",
+      "description": "Italian mathematician; proved in 1775 that the orthic triangle minimizes inscribed perimeter inside an acute triangle.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Giovanni Francesco Fagnano dei Toschi",
@@ -770,7 +1027,7 @@
         "death_year": "1797",
         "death_year_sort": 1797,
         "death_label": "1797",
-        "lifespan": "1715 – 1797"
+        "lifespan": "1715–1797"
       },
       "labels": [
         "person-fagnano"
@@ -782,18 +1039,31 @@
       "type": "person",
       "title": "Karl Wilhelm Feuerbach",
       "url": "https://geometor.github.io/euler/people/feuerbach.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
       "kicker": "GEOMETOR • euler",
-      "description": "German Geometer",
+      "description": "German geometer; built directly upon Euler’s E325 distance equations in 1822, adding the orthic inradius ρ to prove fourfold nine-point tangency.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Karl Wilhelm Feuerbach",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
       "facets": {
+        "author": "Karl Wilhelm Feuerbach",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822",
         "death_year": "1834",
         "death_year_sort": 1834,
         "death_label": "1834",
-        "lifespan": "1800 – 1834",
+        "lifespan": "1800–1834",
         "site_url": "https://geometor.github.io/feuerbach/",
-        "github_url": "https://github.com/geometor/feuerbach"
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "bib": {
+        "publisher": "Bei Riegel und Wießner"
       },
       "labels": [
         "person-feuerbach"
@@ -806,7 +1076,7 @@
       "title": "Nicolaus Fuß",
       "url": "https://geometor.github.io/euler/people/fuss.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Swiss-Russian Mathematician",
+      "description": "Swiss-Russian mathematician and Euler’s assistant in St. Petersburg; extended center-distance formulas to bicentric quadrilaterals (1797).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Nicolaus Fuß",
@@ -814,7 +1084,7 @@
         "death_year": "1826",
         "death_year_sort": 1826,
         "death_label": "1826",
-        "lifespan": "1755 – 1826"
+        "lifespan": "1755–1826"
       },
       "labels": [
         "person-fuss"
@@ -827,7 +1097,8 @@
       "title": "People",
       "url": "https://geometor.github.io/euler/people/",
       "kicker": "GEOMETOR • euler",
-      "description_source": "empty",
+      "description": "Persons named or referenced across this volume. Every record links directly from the reading text and lists occurrences in this book alongside its place in the GEOMETOR Library.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "People",
       "labels": [
@@ -841,15 +1112,18 @@
       "title": "Clark Kimberling",
       "url": "https://geometor.github.io/euler/people/kimberling.html",
       "kicker": "GEOMETOR • euler",
-      "description": "American Mathematician",
+      "description": "Creator of the Encyclopedia of Triangle Centers (ETC), classifying Euler’s four classical centers X(1)–X(4) and nine-point center X(5).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Clark Kimberling",
+      "image": "https://geometor.github.io/etc/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers Medallion",
       "facets": {
         "death_year": "1942",
         "death_year_sort": 1942,
-        "death_label": "1942",
-        "lifespan": "b. 1942"
+        "death_label": "b. 1942",
+        "lifespan": "b. 1942",
+        "site_url": "https://geometor.github.io/etc/",
+        "github_url": "https://github.com/geometor/etc"
       },
       "labels": [
         "person-kimberling"
@@ -862,7 +1136,7 @@
       "title": "Simon Antoine Jean L’Huilier",
       "url": "https://geometor.github.io/euler/people/lhuilier.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Swiss Mathematician",
+      "description": "Swiss mathematician; developed symmetric tritangent radius identities in Gergonne’s Annales (1810).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Simon Antoine Jean L’Huilier",
@@ -870,7 +1144,7 @@
         "death_year": "1840",
         "death_year_sort": 1840,
         "death_label": "1840",
-        "lifespan": "1750 – 1840"
+        "lifespan": "1750–1840"
       },
       "labels": [
         "person-lhuilier"
@@ -882,44 +1156,38 @@
       "type": "person",
       "title": "Menelaus of Alexandria",
       "url": "https://geometor.github.io/euler/people/menelaus.html",
+      "subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
       "kicker": "GEOMETOR • euler",
-      "description": "Greco-Roman Mathematician & Astronomer",
+      "description": "Author of the Sphaerica; discoverer of the transversal collinearity criterion dual to Ceva’s theorem.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Menelaus of Alexandria",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-menelaus-3d.svg",
+      "image_alt": "Spherics",
       "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
         "death_year": "140",
         "death_year_sort": 140,
-        "death_label": "140",
-        "lifespan": "c. 70 – 140 CE",
+        "death_label": "140 CE",
+        "lifespan": "c. 70–140 CE",
+        "edition_year": "1758",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
         "site_url": "https://geometor.github.io/menelaus/",
-        "github_url": "https://github.com/geometor/menelaus"
+        "github_url": "https://github.com/geometor/menelaus",
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "bib": {
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex"
       },
       "labels": [
         "person-menelaus"
-      ]
-    },
-    "people/pappus": {
-      "id": "people/pappus",
-      "docname": "people/pappus",
-      "type": "person",
-      "title": "Pappus of Alexandria",
-      "url": "https://geometor.github.io/euler/people/pappus.html",
-      "kicker": "GEOMETOR • euler",
-      "description": "Greek Geometer",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Pappus of Alexandria",
-      "facets": {
-        "death_year": "350",
-        "death_year_sort": 350,
-        "death_label": "350",
-        "lifespan": "c. 290 – c. 350 CE",
-        "site_url": "https://geometor.github.io/pappus/",
-        "github_url": "https://github.com/geometor/pappus"
-      },
-      "labels": [
-        "person-pappus"
       ]
     },
     "people/poncelet": {
@@ -929,7 +1197,7 @@
       "title": "Jean-Victor Poncelet",
       "url": "https://geometor.github.io/euler/people/poncelet.html",
       "kicker": "GEOMETOR • euler",
-      "description": "French Geometer & Engineer",
+      "description": "French geometer; co-author with Brianchon (1821) of the nine-point circle hyperbola construction.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Jean-Victor Poncelet",
@@ -937,7 +1205,7 @@
         "death_year": "1867",
         "death_year_sort": 1867,
         "death_label": "1867",
-        "lifespan": "1788 – 1867"
+        "lifespan": "1788–1867"
       },
       "labels": [
         "person-poncelet"
@@ -950,7 +1218,7 @@
       "title": "Matthew Stewart",
       "url": "https://geometor.github.io/euler/people/stewart.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Scottish Geometer",
+      "description": "Scottish mathematician; published Stewart’s cevian quadrance identity (1746) and geometric loci extended by Euler in § 18.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Matthew Stewart",
@@ -958,7 +1226,7 @@
         "death_year": "1785",
         "death_year_sort": 1785,
         "death_label": "1785",
-        "lifespan": "1717 – 1785"
+        "lifespan": "1717–1785"
       },
       "labels": [
         "person-stewart"
@@ -971,7 +1239,7 @@
       "title": "Olry Terquem",
       "url": "https://geometor.github.io/euler/people/terquem.html",
       "kicker": "GEOMETOR • euler",
-      "description": "French Mathematician & Historian of Mathematics",
+      "description": "French mathematician; coined ‘cercle des neuf points’ (nine-point circle) in 1842 and highlighted Euler’s orthic circumcircle property.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
       "image_alt": "Olry Terquem",
@@ -979,7 +1247,7 @@
         "death_year": "1862",
         "death_year_sort": 1862,
         "death_label": "1862",
-        "lifespan": "1782 – 1862"
+        "lifespan": "1782–1862"
       },
       "labels": [
         "person-terquem"
@@ -992,14 +1260,15 @@
       "title": "Norman J. Wildberger",
       "url": "https://geometor.github.io/euler/people/wildberger.html",
       "kicker": "GEOMETOR • euler",
-      "description": "Canadian-Australian Mathematician",
+      "description": "Developer of Rational Trigonometry (Divine Proportions, 2005), formulating the Euler line and nine-point circle over arbitrary fields without square roots.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Norman J. Wildberger",
+      "image": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger Medallion",
       "facets": {
         "death_year": "1956",
         "death_year_sort": 1956,
-        "death_label": "1956",
+        "death_label": "b. 1956",
         "lifespan": "b. 1956",
         "site_url": "https://geometor.github.io/wildberger/",
         "github_url": "https://github.com/geometor/wildberger"
@@ -1424,6 +1693,564 @@
         "euler-04-summary"
       ]
     },
+    "solutio_facilis_1765/bibliography/ceva-1678": {
+      "id": "solutio_facilis_1765/bibliography/ceva-1678",
+      "docname": "solutio_facilis_1765/bibliography/ceva-1678",
+      "type": "reference",
+      "title": "Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/ceva-1678.html",
+      "subtitle": "De lineis rectis se invicem secantibus statica constructio",
+      "kicker": "GEOMETOR • euler",
+      "description": "Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio. Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler’s coordinate treatment of E, F, and G in §§…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/ceva/de_lineis_rectis/liber_primus/prop_02/0103.g5.svg",
+      "image_alt": "On Straight Lines Mutually Intersecting",
+      "facets": {
+        "author": "Giovanni Ceva",
+        "year": "1678",
+        "year_sort": 1678,
+        "year_label": "1678",
+        "year_display": "1678",
+        "site_url": "https://geometor.github.io/ceva/de_lineis_rectis/",
+        "github_url": "https://github.com/geometor/ceva",
+        "languages": [
+          "English",
+          "Latin"
+        ],
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "publisher": "Ludovico Monza",
+        "place": "Milan",
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-ceva-1678"
+      ]
+    },
+    "solutio_facilis_1765/bibliography/euclid-elements": {
+      "id": "solutio_facilis_1765/bibliography/euclid-elements",
+      "docname": "solutio_facilis_1765/bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Euclid of Alexandria (ca. 300 BCE) — Elements (Stoicheia)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/euclid-elements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary",
+      "kicker": "GEOMETOR • euler",
+      "description": "Euclid of Alexandria (ca. 300 BCE) — Elements (Stoicheia). Foundational classical apparatus underlying Euler’s coordinate reductions: perpendicular altitude constructions (I.12), inscribed and circumscribed circles (IV.4–5)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid",
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-euclid-elements"
+      ]
+    },
+    "solutio_facilis_1765/bibliography/euler-1765": {
+      "id": "solutio_facilis_1765/bibliography/euler-1765",
+      "docname": "solutio_facilis_1765/bibliography/euler-1765",
+      "type": "reference",
+      "title": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/euler-1765.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum. Primary memoir presented in this codex: determines the coordinates and six mutual squared distances of the orthocenter E, centroid F…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum",
+      "facets": {
+        "author": "Leonhard Euler",
+        "year": "1765",
+        "year_sort": 1765,
+        "year_label": "1765/1767",
+        "year_display": "1765/1767",
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "publisher": "Typis Academiae Scientiarum Imperialis Petropolitanae",
+        "place": "Petropoli",
+        "citation_key": "euler_1765"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-euler-1765"
+      ]
+    },
+    "solutio_facilis_1765/bibliography/index": {
+      "id": "solutio_facilis_1765/bibliography/index",
+      "docname": "solutio_facilis_1765/bibliography/index",
+      "type": "apparatus",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Works directly cited or invoked by the author himself in this treatise. For contemporary or subsequent commentaries engaging with this work, see Concordance.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "solutio_facilis_1765-bibliography"
+      ]
+    },
+    "solutio_facilis_1765/bibliography/menelaus-sphaerica": {
+      "id": "solutio_facilis_1765/bibliography/menelaus-sphaerica",
+      "docname": "solutio_facilis_1765/bibliography/menelaus-sphaerica",
+      "type": "reference",
+      "title": "Menelaus of Alexandria (ca. 100 CE) — Sphaerica",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/menelaus-sphaerica.html",
+      "subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
+      "kicker": "GEOMETOR • euler",
+      "description": "Menelaus of Alexandria (ca. 100 CE) — Sphaerica. Classical collinearity theorem dual to cevian concurrency, cited in the constructive apparatus accompanying §§ 1–9.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-menelaus-3d.svg",
+      "image_alt": "Spherics",
+      "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "edition_year": "1758",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
+        "site_url": "https://geometor.github.io/menelaus/sphaerica/",
+        "github_url": "https://github.com/geometor/menelaus",
+        "languages": [
+          "English",
+          "Latin"
+        ],
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
+        "citation_key": "menelaus_sphaerica"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-menelaus-sphaerica"
+      ]
+    },
+    "solutio_facilis_1765/bibliography/stewart-1746": {
+      "id": "solutio_facilis_1765/bibliography/stewart-1746",
+      "docname": "solutio_facilis_1765/bibliography/stewart-1746",
+      "type": "reference",
+      "title": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/bibliography/stewart-1746.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics. Pre-1765 cevian squared-distance identity underlying Euler’s distance reduction along the Euler line in § 18.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Matthew Stewart (1746) — Some General Theorems of Considerable Use in the Higher Parts of Mathematics",
+      "facets": {
+        "author": "Matthew Stewart",
+        "year": "1746",
+        "year_sort": 1746,
+        "year_label": "1746",
+        "year_display": "1746",
+        "kinds": [
+          "Authorial Reference"
+        ]
+      },
+      "bib": {
+        "place": "Edinburgh",
+        "citation_key": "stewart_1746"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-stewart-1746"
+      ]
+    },
+    "solutio_facilis_1765/concordance/altshiller-court-1952": {
+      "id": "solutio_facilis_1765/concordance/altshiller-court-1952",
+      "docname": "solutio_facilis_1765/concordance/altshiller-court-1952",
+      "type": "reference",
+      "title": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/altshiller-court-1952.html",
+      "subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
+      "kicker": "GEOMETOR • euler",
+      "description": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle. Proves Euler’s collinearity via homothety H(G, −2), establishes the four concurring Euler lines of an orthocentric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
+      "image_alt": "College Geometry",
+      "facets": {
+        "author": "Nathan Altshiller-Court",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_label": "1952",
+        "year_display": "1952",
+        "series": "Second Edition, Revised and Enlarged",
+        "site_url": "https://geometor.github.io/altshiller-court/college_geometry/",
+        "github_url": "https://github.com/geometor/altshiller-court",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Barnes & Noble",
+        "series": "Second Edition, Revised and Enlarged",
+        "place": "New York",
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-altshiller-court-1952"
+      ]
+    },
+    "solutio_facilis_1765/concordance/brianchon-poncelet-1821": {
+      "id": "solutio_facilis_1765/concordance/brianchon-poncelet-1821",
+      "docname": "solutio_facilis_1765/concordance/brianchon-poncelet-1821",
+      "type": "reference",
+      "title": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/brianchon-poncelet-1821.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données. Provides an independent projective proof that the three side midpoints, three…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon & Jean-Victor Poncelet (1821) — Recherches sur la détermination d’une hyperbole équilatère, au moyen de quatre conditions données",
+      "facets": {
+        "author": "Charles Julien Brianchon & Jean-Victor Poncelet",
+        "year": "1821",
+        "year_sort": 1821,
+        "year_label": "1821",
+        "year_display": "1821",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+        "place": "Paris",
+        "citation_key": "brianchon_poncelet_1821"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-brianchon-poncelet-1821"
+      ]
+    },
+    "solutio_facilis_1765/concordance/casey-1888": {
+      "id": "solutio_facilis_1765/concordance/casey-1888",
+      "docname": "solutio_facilis_1765/concordance/casey-1888",
+      "type": "reference",
+      "title": "John Casey (1888) — A Sequel to the First Six Books of the Elements of Euclid",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/casey-1888.html",
+      "subtitle": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples",
+      "kicker": "GEOMETOR • euler",
+      "description": "John Casey (1888) — A Sequel to the First Six Books of the Elements of Euclid. Systematizes Euler’s Euler-line ratio HG = 2·GO and OI² = R² − 2Rr distance law within pure Euclidean school geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
+      "facets": {
+        "author": "John Casey",
+        "year": "1888",
+        "year_sort": 1888,
+        "year_label": "1888",
+        "year_display": "1888",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "site_url": "https://geometor.github.io/casey/sequel_to_euclid/",
+        "github_url": "https://github.com/geometor/casey",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Hodges, Figgis & Co. / Longmans, Green",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "place": "Dublin / London",
+        "citation_key": "casey_1888"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-casey-1888"
+      ]
+    },
+    "solutio_facilis_1765/concordance/fagnano-1775": {
+      "id": "solutio_facilis_1765/concordance/fagnano-1775",
+      "docname": "solutio_facilis_1765/concordance/fagnano-1775",
+      "type": "reference",
+      "title": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/fagnano-1775.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia. Proves contemporaneously with Euler’s late period that the orthic triangle of an acute triangle minimizes inscribed…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano (1775) — Problemata quaedam ad methodum maximorum et minimorum spectantia",
+      "facets": {
+        "author": "Giovanni Francesco Fagnano",
+        "year": "1775",
+        "year_sort": 1775,
+        "year_label": "1775",
+        "year_display": "1775",
+        "kinds": [
+          "Contemporary Dialogue"
+        ]
+      },
+      "bib": {
+        "publisher": "Nova Acta Eruditorum",
+        "place": "Leipzig",
+        "citation_key": "fagnano_1775"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-fagnano-1775"
+      ]
+    },
+    "solutio_facilis_1765/concordance/feuerbach-1822": {
+      "id": "solutio_facilis_1765/concordance/feuerbach-1822",
+      "docname": "solutio_facilis_1765/concordance/feuerbach-1822",
+      "type": "reference",
+      "title": "Karl Wilhelm Feuerbach (1822) — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/feuerbach-1822.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
+      "kicker": "GEOMETOR • euler",
+      "description": "Karl Wilhelm Feuerbach (1822) — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren. Feuerbach explicitly cites Euler’s E325 (§ 18, VI) in § 49 for the squared distance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
+      "facets": {
+        "author": "Karl Wilhelm Feuerbach",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_label": "1822",
+        "year_display": "1822",
+        "site_url": "https://geometor.github.io/feuerbach/feuerbach_1822/",
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ],
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Riegel und Wießner",
+        "place": "Nuremberg",
+        "citation_key": "feuerbach_1822"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-feuerbach-1822"
+      ]
+    },
+    "solutio_facilis_1765/concordance/fuss-1797": {
+      "id": "solutio_facilis_1765/concordance/fuss-1797",
+      "docname": "solutio_facilis_1765/concordance/fuss-1797",
+      "type": "reference",
+      "title": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/fuss-1797.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet. Direct St. Petersburg continuation of Euler’s triangle distance formula OI² = R² − 2Rr (E325 § 18) to bicentric quadrilaterals and higher…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß (1797) — De quadrilateris quibus circulum tam inscribere quam circumscribere licet",
+      "facets": {
+        "author": "Nicolaus Fuß",
+        "year": "1797",
+        "year_sort": 1797,
+        "year_label": "1797",
+        "year_display": "1797",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Imperial Academy of Sciences",
+        "place": "St. Petersburg",
+        "citation_key": "fuss_1797"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-fuss-1797"
+      ]
+    },
+    "solutio_facilis_1765/concordance/index": {
+      "id": "solutio_facilis_1765/concordance/index",
+      "docname": "solutio_facilis_1765/concordance/index",
+      "type": "apparatus",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Contemporary treatises and subsequent commentaries, proofs, and extensions engaging with this work across the GEOMETOR Library—explaining who wrote about this book, where the text resides, and why.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "solutio_facilis_1765-concordance"
+      ]
+    },
+    "solutio_facilis_1765/concordance/kimberling-etc": {
+      "id": "solutio_facilis_1765/concordance/kimberling-etc",
+      "docname": "solutio_facilis_1765/concordance/kimberling-etc",
+      "type": "reference",
+      "title": "Clark Kimberling (1998) — Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/kimberling-etc.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Clark Kimberling (1998) — Encyclopedia of Triangle Centers (ETC). Modern canonical taxonomy placing Euler’s four 1765 triangle centers at the foundation of central triangle geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/etc/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers Medallion",
+      "facets": {
+        "author": "Clark Kimberling",
+        "year": "1998",
+        "year_sort": 1998,
+        "year_label": "1998",
+        "year_display": "1998",
+        "site_url": "https://geometor.github.io/etc/",
+        "github_url": "https://github.com/geometor/etc",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-kimberling-etc"
+      ]
+    },
+    "solutio_facilis_1765/concordance/lhuilier-1810": {
+      "id": "solutio_facilis_1765/concordance/lhuilier-1810",
+      "docname": "solutio_facilis_1765/concordance/lhuilier-1810",
+      "type": "reference",
+      "title": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/lhuilier-1810.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits. Derives symmetric algebraic identities uniting the circumradius R, inradius r, and three…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Simon Antoine Jean L’Huilier (1810) — Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits",
+      "facets": {
+        "author": "Simon Antoine Jean L’Huilier",
+        "year": "1810",
+        "year_sort": 1810,
+        "year_label": "1810",
+        "year_display": "1810",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+        "place": "Nîmes / Paris",
+        "citation_key": "lhuilier_1810"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-lhuilier-1810"
+      ]
+    },
+    "solutio_facilis_1765/concordance/posamentier-2020": {
+      "id": "solutio_facilis_1765/concordance/posamentier-2020",
+      "docname": "solutio_facilis_1765/concordance/posamentier-2020",
+      "type": "reference",
+      "title": "Alfred S. Posamentier & Ingmar Lehmann (2020) — The Secrets of Triangles",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/posamentier-2020.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Alfred S. Posamentier & Ingmar Lehmann (2020) — The Secrets of Triangles. Illustrates Euler’s four centers and OI² = R(R − 2r) formula on the integer (13, 14, 15) Heronian triangle reconstructed in § 24 of E325.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Alfred S. Posamentier & Ingmar Lehmann Medallion",
+      "facets": {
+        "author": "Alfred S. Posamentier & Ingmar Lehmann",
+        "year": "2020",
+        "year_sort": 2020,
+        "year_label": "2020",
+        "year_display": "2020",
+        "site_url": "https://geometor.github.io/posamentier/",
+        "github_url": "https://github.com/geometor/posamentier",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Prometheus Books",
+        "place": "Amherst, NY",
+        "citation_key": "posamentier_2020"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-posamentier-2020"
+      ]
+    },
+    "solutio_facilis_1765/concordance/terquem-1842": {
+      "id": "solutio_facilis_1765/concordance/terquem-1842",
+      "docname": "solutio_facilis_1765/concordance/terquem-1842",
+      "type": "reference",
+      "title": "Olry Terquem (1842) — Considérations sur le triangle rectiligne",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/terquem-1842.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Olry Terquem (1842) — Considérations sur le triangle rectiligne. Coined the canonical name ‘cercle des neuf points’ (nine-point circle), linking Euler’s six midpoints and altitude feet analytically with Feuerbach’s tangency theorem.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Olry Terquem (1842) — Considérations sur le triangle rectiligne",
+      "facets": {
+        "author": "Olry Terquem",
+        "year": "1842",
+        "year_sort": 1842,
+        "year_label": "1842",
+        "year_display": "1842",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Nouvelles annales de mathématiques",
+        "place": "Paris",
+        "citation_key": "terquem_1842"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-terquem-1842"
+      ]
+    },
+    "solutio_facilis_1765/concordance/wildberger-2005": {
+      "id": "solutio_facilis_1765/concordance/wildberger-2005",
+      "docname": "solutio_facilis_1765/concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Norman J. Wildberger (2005) — Divine Proportions: Rational Trigonometry to Universal Geometry",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Norman J. Wildberger (2005) — Divine Proportions: Rational Trigonometry to Universal Geometry. Translates Euler’s algebraic distance geometry from square-root-laden radii into purely rational quadrance and spread invariants valid over…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger Medallion",
+      "facets": {
+        "author": "Norman J. Wildberger",
+        "year": "2005",
+        "year_sort": 2005,
+        "year_label": "2005",
+        "year_display": "2005",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "publisher": "Wild Egg Books",
+        "place": "Sydney",
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
+        "solutio_facilis_1765-cite-wildberger-2005"
+      ]
+    },
     "solutio_facilis_1765/index": {
       "id": "solutio_facilis_1765/index",
       "docname": "solutio_facilis_1765/index",
@@ -1455,6 +2282,450 @@
       "labels": [
         "solutio_facilis_1765-index",
         "euler-1765-index"
+      ]
+    },
+    "solutio_facilis_1765/people/altshiller-court": {
+      "id": "solutio_facilis_1765/people/altshiller-court",
+      "docname": "solutio_facilis_1765/people/altshiller-court",
+      "type": "person",
+      "title": "Nathan Altshiller-Court",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/altshiller-court.html",
+      "subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
+      "kicker": "GEOMETOR • euler",
+      "description": "Author of College Geometry (1925; 2nd ed. 1952), proving the Euler line by homothety H(G, −2) and citing E325 on orthic/medial circumcircles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
+      "image_alt": "College Geometry",
+      "facets": {
+        "author": "Nathan Altshiller-Court",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "death_year": "1968",
+        "death_year_sort": 1968,
+        "death_label": "1968",
+        "lifespan": "1881–1968",
+        "series": "Second Edition, Revised and Enlarged",
+        "site_url": "https://geometor.github.io/altshiller-court/",
+        "github_url": "https://github.com/geometor/altshiller-court"
+      },
+      "bib": {
+        "publisher": "Barnes & Noble, Inc., New York (1952) • Dover Publications, Inc., Mineola, New York (2007)",
+        "series": "Second Edition, Revised and Enlarged"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-altshiller-court"
+      ]
+    },
+    "solutio_facilis_1765/people/brianchon": {
+      "id": "solutio_facilis_1765/people/brianchon",
+      "docname": "solutio_facilis_1765/people/brianchon",
+      "type": "person",
+      "title": "Charles Julien Brianchon",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/brianchon.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "French projective geometer; co-published with Poncelet (1820–1821) an independent nine-point circle proof via equilateral hyperbolas.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon",
+      "facets": {
+        "death_year": "1864",
+        "death_year_sort": 1864,
+        "death_label": "1864",
+        "lifespan": "1783–1864"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-brianchon"
+      ]
+    },
+    "solutio_facilis_1765/people/casey": {
+      "id": "solutio_facilis_1765/people/casey",
+      "docname": "solutio_facilis_1765/people/casey",
+      "type": "person",
+      "title": "John Casey",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/casey.html",
+      "subtitle": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples",
+      "kicker": "GEOMETOR • euler",
+      "description": "Irish geometer; author of A Sequel to the First Six Books of the Elements of Euclid deriving Euler’s OI² = R² − 2Rr and the Euler line via inversion.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
+      "facets": {
+        "author": "John Casey, LL.D., F.R.S.",
+        "year": "1888",
+        "year_sort": 1888,
+        "year_display": "1888",
+        "death_year": "1891",
+        "death_year_sort": 1891,
+        "death_label": "1891",
+        "lifespan": "1820–1891",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "site_url": "https://geometor.github.io/casey/",
+        "github_url": "https://github.com/geometor/casey"
+      },
+      "bib": {
+        "publisher": "Hodges, Figgis, & Co., Dublin · Longmans, Green, & Co., London",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-casey"
+      ]
+    },
+    "solutio_facilis_1765/people/ceva": {
+      "id": "solutio_facilis_1765/people/ceva",
+      "docname": "solutio_facilis_1765/people/ceva",
+      "type": "person",
+      "title": "Giovanni Ceva",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/ceva.html",
+      "subtitle": "De lineis rectis se invicem secantibus statica constructio",
+      "kicker": "GEOMETOR • euler",
+      "description": "Italian geometer; author of De lineis rectis se invicem secantibus statica constructio (1678) proving cevian concurrency.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/ceva/de_lineis_rectis/liber_primus/prop_02/0103.g5.svg",
+      "image_alt": "On Straight Lines Mutually Intersecting",
+      "facets": {
+        "author": "Giovanni Ceva",
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678",
+        "death_year": "1734",
+        "death_year_sort": 1734,
+        "death_label": "1734",
+        "lifespan": "1647–1734",
+        "site_url": "https://geometor.github.io/ceva/",
+        "github_url": "https://github.com/geometor/ceva",
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "solutio_facilis_1765-person-ceva"
+      ]
+    },
+    "solutio_facilis_1765/people/euclid": {
+      "id": "solutio_facilis_1765/people/euclid",
+      "docname": "solutio_facilis_1765/people/euclid",
+      "type": "person",
+      "title": "Euclid of Alexandria",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/euclid.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary",
+      "kicker": "GEOMETOR • euler",
+      "description": "Author of the Elements and the Data; synthetic and metric foundations underlying Euler’s proofs of triangle centers and circumcircles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "fl. c. 300 BCE",
+        "lifespan": "fl. c. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-euclid"
+      ]
+    },
+    "solutio_facilis_1765/people/euler": {
+      "id": "solutio_facilis_1765/people/euler",
+      "docname": "solutio_facilis_1765/people/euler",
+      "type": "person",
+      "title": "Leonhard Euler",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/euler.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Swiss mathematician and natural philosopher; author of Solutio facilis (E325, 1765/1767) establishing the Euler line and the six center distances.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Leonhard Euler",
+      "facets": {
+        "death_year": "1783",
+        "death_year_sort": 1783,
+        "death_label": "1783",
+        "lifespan": "1707–1783",
+        "site_url": "https://geometor.github.io/euler/",
+        "github_url": "https://github.com/geometor/euler"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-euler"
+      ]
+    },
+    "solutio_facilis_1765/people/fagnano": {
+      "id": "solutio_facilis_1765/people/fagnano",
+      "docname": "solutio_facilis_1765/people/fagnano",
+      "type": "person",
+      "title": "Giovanni Francesco Fagnano dei Toschi",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/fagnano.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Italian mathematician; proved in 1775 that the orthic triangle minimizes inscribed perimeter inside an acute triangle.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano dei Toschi",
+      "facets": {
+        "death_year": "1797",
+        "death_year_sort": 1797,
+        "death_label": "1797",
+        "lifespan": "1715–1797"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-fagnano"
+      ]
+    },
+    "solutio_facilis_1765/people/feuerbach": {
+      "id": "solutio_facilis_1765/people/feuerbach",
+      "docname": "solutio_facilis_1765/people/feuerbach",
+      "type": "person",
+      "title": "Karl Wilhelm Feuerbach",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/feuerbach.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
+      "kicker": "GEOMETOR • euler",
+      "description": "German geometer; built directly upon Euler’s E325 distance equations in 1822, adding the orthic inradius ρ to prove fourfold nine-point tangency.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
+      "facets": {
+        "author": "Karl Wilhelm Feuerbach",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822",
+        "death_year": "1834",
+        "death_year_sort": 1834,
+        "death_label": "1834",
+        "lifespan": "1800–1834",
+        "site_url": "https://geometor.github.io/feuerbach/",
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "bib": {
+        "publisher": "Bei Riegel und Wießner"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-feuerbach"
+      ]
+    },
+    "solutio_facilis_1765/people/fuss": {
+      "id": "solutio_facilis_1765/people/fuss",
+      "docname": "solutio_facilis_1765/people/fuss",
+      "type": "person",
+      "title": "Nicolaus Fuß",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/fuss.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Swiss-Russian mathematician and Euler’s assistant in St. Petersburg; extended center-distance formulas to bicentric quadrilaterals (1797).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß",
+      "facets": {
+        "death_year": "1826",
+        "death_year_sort": 1826,
+        "death_label": "1826",
+        "lifespan": "1755–1826"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-fuss"
+      ]
+    },
+    "solutio_facilis_1765/people/index": {
+      "id": "solutio_facilis_1765/people/index",
+      "docname": "solutio_facilis_1765/people/index",
+      "type": "apparatus",
+      "title": "Biographical Register",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/",
+      "kicker": "GEOMETOR • euler",
+      "description": "Persons named or referenced across this volume. Every record links directly from the reading text and lists occurrences in this book alongside its place in the GEOMETOR Library.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Biographical Register",
+      "labels": [
+        "solutio_facilis_1765-persons"
+      ]
+    },
+    "solutio_facilis_1765/people/kimberling": {
+      "id": "solutio_facilis_1765/people/kimberling",
+      "docname": "solutio_facilis_1765/people/kimberling",
+      "type": "person",
+      "title": "Clark Kimberling",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/kimberling.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Creator of the Encyclopedia of Triangle Centers (ETC), classifying Euler’s four classical centers X(1)–X(4) and nine-point center X(5).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/etc/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers Medallion",
+      "facets": {
+        "death_year": "1942",
+        "death_year_sort": 1942,
+        "death_label": "b. 1942",
+        "lifespan": "b. 1942",
+        "site_url": "https://geometor.github.io/etc/",
+        "github_url": "https://github.com/geometor/etc"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-kimberling"
+      ]
+    },
+    "solutio_facilis_1765/people/lhuilier": {
+      "id": "solutio_facilis_1765/people/lhuilier",
+      "docname": "solutio_facilis_1765/people/lhuilier",
+      "type": "person",
+      "title": "Simon Antoine Jean L’Huilier",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/lhuilier.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Swiss mathematician; developed symmetric tritangent radius identities in Gergonne’s Annales (1810).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Simon Antoine Jean L’Huilier",
+      "facets": {
+        "death_year": "1840",
+        "death_year_sort": 1840,
+        "death_label": "1840",
+        "lifespan": "1750–1840"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-lhuilier"
+      ]
+    },
+    "solutio_facilis_1765/people/menelaus": {
+      "id": "solutio_facilis_1765/people/menelaus",
+      "docname": "solutio_facilis_1765/people/menelaus",
+      "type": "person",
+      "title": "Menelaus of Alexandria",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/menelaus.html",
+      "subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
+      "kicker": "GEOMETOR • euler",
+      "description": "Author of the Sphaerica; discoverer of the transversal collinearity criterion dual to Ceva’s theorem.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-menelaus-3d.svg",
+      "image_alt": "Spherics",
+      "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "death_year": "140",
+        "death_year_sort": 140,
+        "death_label": "140 CE",
+        "lifespan": "c. 70–140 CE",
+        "edition_year": "1758",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
+        "site_url": "https://geometor.github.io/menelaus/",
+        "github_url": "https://github.com/geometor/menelaus",
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "bib": {
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-menelaus"
+      ]
+    },
+    "solutio_facilis_1765/people/poncelet": {
+      "id": "solutio_facilis_1765/people/poncelet",
+      "docname": "solutio_facilis_1765/people/poncelet",
+      "type": "person",
+      "title": "Jean-Victor Poncelet",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/poncelet.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "French geometer; co-author with Brianchon (1821) of the nine-point circle hyperbola construction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Jean-Victor Poncelet",
+      "facets": {
+        "death_year": "1867",
+        "death_year_sort": 1867,
+        "death_label": "1867",
+        "lifespan": "1788–1867"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-poncelet"
+      ]
+    },
+    "solutio_facilis_1765/people/stewart": {
+      "id": "solutio_facilis_1765/people/stewart",
+      "docname": "solutio_facilis_1765/people/stewart",
+      "type": "person",
+      "title": "Matthew Stewart",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/stewart.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Scottish mathematician; published Stewart’s cevian quadrance identity (1746) and geometric loci extended by Euler in § 18.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Matthew Stewart",
+      "facets": {
+        "death_year": "1785",
+        "death_year_sort": 1785,
+        "death_label": "1785",
+        "lifespan": "1717–1785"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-stewart"
+      ]
+    },
+    "solutio_facilis_1765/people/terquem": {
+      "id": "solutio_facilis_1765/people/terquem",
+      "docname": "solutio_facilis_1765/people/terquem",
+      "type": "person",
+      "title": "Olry Terquem",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/terquem.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "French mathematician; coined ‘cercle des neuf points’ (nine-point circle) in 1842 and highlighted Euler’s orthic circumcircle property.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image_alt": "Olry Terquem",
+      "facets": {
+        "death_year": "1862",
+        "death_year_sort": 1862,
+        "death_label": "1862",
+        "lifespan": "1782–1862"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-terquem"
+      ]
+    },
+    "solutio_facilis_1765/people/wildberger": {
+      "id": "solutio_facilis_1765/people/wildberger",
+      "docname": "solutio_facilis_1765/people/wildberger",
+      "type": "person",
+      "title": "Norman J. Wildberger",
+      "url": "https://geometor.github.io/euler/solutio_facilis_1765/people/wildberger.html",
+      "kicker": "GEOMETOR • euler",
+      "description": "Developer of Rational Trigonometry (Divine Proportions, 2005), formulating the Euler line and nine-point circle over arbitrary fields without square roots.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger Medallion",
+      "facets": {
+        "death_year": "1956",
+        "death_year_sort": 1956,
+        "death_label": "b. 1956",
+        "lifespan": "b. 1956",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger"
+      },
+      "labels": [
+        "solutio_facilis_1765-person-wildberger"
       ]
     },
     "solutio_facilis_1765/summary": {
@@ -1636,21 +2907,31 @@
       "type": "source_record",
       "title": "Nathan Altshiller-Court — College Geometry (1952)",
       "url": "https://geometor.github.io/euler/sources/altshiller-court-1952.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
       "kicker": "GEOMETOR • euler",
       "description": "Citation Key: altshiller_court_1952 Publication / Locus: 2nd ed., New York: Barnes & Noble, 1952, Chapters IV–V. Context: Modern synthetic exposition of the Euler line, nine-point circle, orthic triangle, and…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Nathan Altshiller-Court — College Geometry (1952)",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
       "facets": {
+        "author": "Karl Wilhelm Feuerbach",
         "year": "1952",
         "year_sort": 1952,
-        "year_display": "1952"
+        "year_display": "1952",
+        "site_url": "https://geometor.github.io/feuerbach/feuerbach_1822/",
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "bib": {
+        "publisher": "Bei Riegel und Wießner",
         "citation_key": "altshiller_court_1952"
       },
       "labels": [
-        "cite-altshiller-court-1952"
+        "source-altshiller-court-1952"
       ]
     },
     "sources/fuss-1797": {
@@ -1659,21 +2940,31 @@
       "type": "source_record",
       "title": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
       "url": "https://geometor.github.io/euler/sources/fuss-1797.html",
+      "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
       "kicker": "GEOMETOR • euler",
       "description": "Citation Key: fuss_1797 Publication / Locus: Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125. Context: Cited alongside Euler’s E325 by Feuerbach in § 49 (p. 34) on…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/euler/_static/medallion.svg",
-      "image_alt": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
+      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image_alt": "Properties of Remarkable Points of the Rectilinear Triangle",
       "facets": {
+        "author": "Karl Wilhelm Feuerbach",
         "year": "1797",
         "year_sort": 1797,
-        "year_display": "1797"
+        "year_display": "1797",
+        "site_url": "https://geometor.github.io/feuerbach/feuerbach_1822/",
+        "github_url": "https://github.com/geometor/feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "bib": {
+        "publisher": "Bei Riegel und Wießner",
         "citation_key": "fuss_1797"
       },
       "labels": [
-        "cite-fuss-1797"
+        "source-fuss-1797"
       ]
     },
     "sources/index": {
@@ -1720,17 +3011,21 @@
   },
   "labels": {
     "cite-ceva-1678": "bibliography/ceva-1678",
-    "cite-euclid-data": "bibliography/euclid-data",
     "cite-euclid-elements": "bibliography/euclid-elements",
     "cite-euler-1765": "bibliography/euler-1765",
-    "cite-fagnano-1775": "bibliography/fagnano-1775",
     "bibliography": "bibliography/index",
-    "cite-kimberling-etc": "bibliography/kimberling-etc",
     "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
+    "cite-stewart-1746": "bibliography/stewart-1746",
+    "cite-altshiller-court-1952": "concordance/altshiller-court-1952",
     "cite-brianchon-poncelet-1821": "concordance/brianchon-poncelet-1821",
+    "cite-casey-1888": "concordance/casey-1888",
+    "cite-fagnano-1775": "concordance/fagnano-1775",
     "cite-feuerbach-1822": "concordance/feuerbach-1822",
-    "euler-concordance": "concordance/index",
+    "cite-fuss-1797": "concordance/fuss-1797",
+    "concordance": "concordance/index",
+    "cite-kimberling-etc": "concordance/kimberling-etc",
     "cite-lhuilier-1810": "concordance/lhuilier-1810",
+    "cite-posamentier-2020": "concordance/posamentier-2020",
     "cite-terquem-1842": "concordance/terquem-1842",
     "cite-wildberger-2005": "concordance/wildberger-2005",
     "connect": "connect",
@@ -1746,9 +3041,8 @@
     "term-casus-irreducibilis": "glossary",
     "term-symmetric-polynomials": "glossary",
     "person-altshiller-court": "people/altshiller-court",
-    "person-apollonius": "people/apollonius",
     "person-brianchon": "people/brianchon",
-    "person-buzengeiger": "people/buzengeiger",
+    "person-casey": "people/casey",
     "person-ceva": "people/ceva",
     "person-euclid": "people/euclid",
     "person-euler": "people/euler",
@@ -1759,7 +3053,6 @@
     "person-kimberling": "people/kimberling",
     "person-lhuilier": "people/lhuilier",
     "person-menelaus": "people/menelaus",
-    "person-pappus": "people/pappus",
     "person-poncelet": "people/poncelet",
     "person-stewart": "people/stewart",
     "person-terquem": "people/terquem",
@@ -1814,16 +3107,51 @@
     "euler-04-la": "solutio_facilis_1765/04-collinear-isosceles-casus/la",
     "euler-04-notes": "solutio_facilis_1765/04-collinear-isosceles-casus/notes",
     "euler-04-summary": "solutio_facilis_1765/04-collinear-isosceles-casus/summary",
+    "solutio_facilis_1765-cite-ceva-1678": "solutio_facilis_1765/bibliography/ceva-1678",
+    "solutio_facilis_1765-cite-euclid-elements": "solutio_facilis_1765/bibliography/euclid-elements",
+    "solutio_facilis_1765-cite-euler-1765": "solutio_facilis_1765/bibliography/euler-1765",
+    "solutio_facilis_1765-bibliography": "solutio_facilis_1765/bibliography/index",
+    "solutio_facilis_1765-cite-menelaus-sphaerica": "solutio_facilis_1765/bibliography/menelaus-sphaerica",
+    "solutio_facilis_1765-cite-stewart-1746": "solutio_facilis_1765/bibliography/stewart-1746",
+    "solutio_facilis_1765-cite-altshiller-court-1952": "solutio_facilis_1765/concordance/altshiller-court-1952",
+    "solutio_facilis_1765-cite-brianchon-poncelet-1821": "solutio_facilis_1765/concordance/brianchon-poncelet-1821",
+    "solutio_facilis_1765-cite-casey-1888": "solutio_facilis_1765/concordance/casey-1888",
+    "solutio_facilis_1765-cite-fagnano-1775": "solutio_facilis_1765/concordance/fagnano-1775",
+    "solutio_facilis_1765-cite-feuerbach-1822": "solutio_facilis_1765/concordance/feuerbach-1822",
+    "solutio_facilis_1765-cite-fuss-1797": "solutio_facilis_1765/concordance/fuss-1797",
+    "solutio_facilis_1765-concordance": "solutio_facilis_1765/concordance/index",
+    "solutio_facilis_1765-cite-kimberling-etc": "solutio_facilis_1765/concordance/kimberling-etc",
+    "solutio_facilis_1765-cite-lhuilier-1810": "solutio_facilis_1765/concordance/lhuilier-1810",
+    "solutio_facilis_1765-cite-posamentier-2020": "solutio_facilis_1765/concordance/posamentier-2020",
+    "solutio_facilis_1765-cite-terquem-1842": "solutio_facilis_1765/concordance/terquem-1842",
+    "solutio_facilis_1765-cite-wildberger-2005": "solutio_facilis_1765/concordance/wildberger-2005",
     "solutio_facilis_1765-index": "solutio_facilis_1765/index",
     "euler-1765-index": "solutio_facilis_1765/index",
+    "solutio_facilis_1765-person-altshiller-court": "solutio_facilis_1765/people/altshiller-court",
+    "solutio_facilis_1765-person-brianchon": "solutio_facilis_1765/people/brianchon",
+    "solutio_facilis_1765-person-casey": "solutio_facilis_1765/people/casey",
+    "solutio_facilis_1765-person-ceva": "solutio_facilis_1765/people/ceva",
+    "solutio_facilis_1765-person-euclid": "solutio_facilis_1765/people/euclid",
+    "solutio_facilis_1765-person-euler": "solutio_facilis_1765/people/euler",
+    "solutio_facilis_1765-person-fagnano": "solutio_facilis_1765/people/fagnano",
+    "solutio_facilis_1765-person-feuerbach": "solutio_facilis_1765/people/feuerbach",
+    "solutio_facilis_1765-person-fuss": "solutio_facilis_1765/people/fuss",
+    "solutio_facilis_1765-persons": "solutio_facilis_1765/people/index",
+    "solutio_facilis_1765-person-kimberling": "solutio_facilis_1765/people/kimberling",
+    "solutio_facilis_1765-person-lhuilier": "solutio_facilis_1765/people/lhuilier",
+    "solutio_facilis_1765-person-menelaus": "solutio_facilis_1765/people/menelaus",
+    "solutio_facilis_1765-person-poncelet": "solutio_facilis_1765/people/poncelet",
+    "solutio_facilis_1765-person-stewart": "solutio_facilis_1765/people/stewart",
+    "solutio_facilis_1765-person-terquem": "solutio_facilis_1765/people/terquem",
+    "solutio_facilis_1765-person-wildberger": "solutio_facilis_1765/people/wildberger",
     "solutio_facilis_1765-summary": "solutio_facilis_1765/summary",
     "euler-tabula-ii-en": "solutio_facilis_1765/tabula_ii/index",
     "euler-tabula-ii-la": "solutio_facilis_1765/tabula_ii/la",
     "euler-tabula-ii-notes": "solutio_facilis_1765/tabula_ii/notes",
     "euler-tabula-ii-summary": "solutio_facilis_1765/tabula_ii/summary",
     "solutio_facilis_1765-title-la": "solutio_facilis_1765/title-la",
-    "cite-altshiller-court-1952": "sources/altshiller-court-1952",
-    "cite-fuss-1797": "sources/fuss-1797",
+    "source-altshiller-court-1952": "sources/altshiller-court-1952",
+    "source-fuss-1797": "sources/fuss-1797",
     "sources": "sources/index",
     "usage": "usage/index"
   }

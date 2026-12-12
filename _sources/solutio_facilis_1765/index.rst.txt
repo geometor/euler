@@ -62,3 +62,12 @@ Sections & Plate II
 
    title-la
    summary
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+   :caption: Back Matter
+
+   people/index
+   bibliography/index
+   concordance/index
