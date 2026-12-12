@@ -1,19 +1,21 @@
 :type: person
+:assembled: true
 :death_year: -300
-:death_label: 300 BC
+:death_label: fl. c. 300 BCE
 :lifespan: fl. c. 300 BCE
+:card_ref: euclid:heath/index
 :site_url: https://geometor.github.io/euclid/
-:github_url: https://github.com/geometor/euclid
-:excerpt: Greek Geometer
+:excerpt: Author of the Elements and the Data; synthetic and metric foundations underlying Euler's proofs of triangle centers and circumcircles.
 
 .. _person-euclid:
 
 Euclid of Alexandria
 ====================
 
-*Greek Geometer*
+*Author of the Elements and the Data; synthetic and metric foundations underlying Euler's proofs of triangle centers and circumcircles.*
 
-Author of the :ref:`Elements <euclid:heath-edition>` and the :ref:`Data <euclid:euclid-data-codex>`, furnishing both the axiomatic constructions of the incircle (:ref:`IV.4 <euclid:iv.4>`) and circumcircle (:ref:`IV.5 <euclid:iv.5>`) and the :ref:`Book I <euclid:book-i>`, :ref:`III <euclid:book-iii>`, and :ref:`VI <euclid:book-vi>` propositions cited throughout triangle geometry.
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/people/euclid>`
 
 * **GEOMETOR Website**: `Euclid of Alexandria <https://geometor.github.io/euclid/>`_
-* **GitHub Repository**: `https://github.com/geometor/euclid <https://github.com/geometor/euclid>`_
+
+.. backlinks::

@@ -161,6 +161,9 @@ def test_unit_tracks_authentic_paragraph_span_title_parity() -> None:
 def test_no_anachronisms_invented_parts_or_short_underlines() -> None:
     """Zero invented Pars/Caput headers, anachronisms, :math: in H1, or short RST underlines."""
     for rst_path in sorted(DOC_BOOK.rglob("*.rst")):
+        rel_parts = rst_path.relative_to(DOC_BOOK).parts
+        if rel_parts[0] in {"people", "bibliography", "concordance", "sources"}:
+            continue
         text = rst_path.read_text(encoding="utf-8")
         meta = _parse_frontmatter(text)
         headings = _extract_headings(text)

@@ -1,14 +1,17 @@
 :type: person
+:assembled: true
 :death_year: 1864
 :death_label: 1864
-:lifespan: 1783 – 1864
-:excerpt: French Projective Geometer
+:lifespan: 1783–1864
+:excerpt: French projective geometer; co-published with Poncelet (1820–1821) an independent nine-point circle proof via equilateral hyperbolas.
 
 .. _person-brianchon:
 
 Charles Julien Brianchon
 ========================
 
-*French Projective Geometer*
+*French projective geometer; co-published with Poncelet (1820–1821) an independent nine-point circle proof via equilateral hyperbolas.*
 
-Co-published with Jean-Victor Poncelet in Gergonne's *Annales* (1820–1821) the theorem uniting the nine canonical points on a single circle of radius :math:`R/2`.
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/people/brianchon>`
+
+.. backlinks::

@@ -1,0 +1,231 @@
+{
+  "schema_version": "geometor.concordance.v2",
+  "repo": "euler",
+  "works": [
+    {
+      "slug": "fagnano-1775",
+      "citation_key": "fagnano_1775",
+      "author": "Giovanni Francesco Fagnano",
+      "title": "Problemata quaedam ad methodum maximorum et minimorum spectantia",
+      "year": 1775,
+      "relation_era": "contemporary",
+      "place": "Leipzig",
+      "publisher": "Nova Acta Eruditorum",
+      "locus": "Nova Acta Eruditorum, Leipzig, 1775",
+      "books": ["solutio_facilis_1765"],
+      "why": "Proves contemporaneously with Euler's late period that the orthic triangle of an acute triangle minimizes inscribed perimeter—highlighting the same orthic geometry whose circumcircle Euler identified in E325."
+    },
+    {
+      "slug": "fuss-1797",
+      "citation_key": "fuss_1797",
+      "author": "Nicolaus Fuß",
+      "title": "De quadrilateris quibus circulum tam inscribere quam circumscribere licet",
+      "year": 1797,
+      "relation_era": "subsequent",
+      "place": "St. Petersburg",
+      "publisher": "Imperial Academy of Sciences",
+      "locus": "Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125",
+      "books": ["solutio_facilis_1765"],
+      "why": "Direct St. Petersburg continuation of Euler's triangle distance formula OI² = R² − 2Rr (E325 § 18) to bicentric quadrilaterals and higher polygons."
+    },
+    {
+      "slug": "lhuilier-1810",
+      "citation_key": "lhuilier_1810",
+      "author": "Simon Antoine Jean L'Huilier",
+      "title": "Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits",
+      "year": 1810,
+      "relation_era": "subsequent",
+      "place": "Nîmes / Paris",
+      "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+      "locus": "Annales de mathématiques pures et appliquées, Tom. I, Nov. 1810, pp. 149–159",
+      "books": ["solutio_facilis_1765"],
+      "why": "Derives symmetric algebraic identities uniting the circumradius R, inradius r, and three exradii—extending Euler's § 10–18 symmetric-polynomial approach toward Feuerbach's excircle relations."
+    },
+    {
+      "slug": "brianchon-poncelet-1821",
+      "citation_key": "brianchon_poncelet_1821",
+      "author": "Charles Julien Brianchon & Jean-Victor Poncelet",
+      "title": "Recherches sur la détermination d'une hyperbole équilatère, au moyen de quatre conditions données",
+      "year": 1821,
+      "relation_era": "subsequent",
+      "place": "Paris",
+      "publisher": "Annales de mathématiques pures et appliquées (Gergonne)",
+      "locus": "Annales de mathématiques pures et appliquées, Tom. XI (1820–1821), pp. 205–220",
+      "books": ["solutio_facilis_1765"],
+      "why": "Provides an independent projective proof that the three side midpoints, three altitude feet, and three Euler midpoints lie on a single circle—explicitly completing the nine-point circle implicitly initiated in Euler's 1765 memoir."
+    },
+    {
+      "slug": "feuerbach-1822",
+      "citation_key": "feuerbach_1822",
+      "author": "Karl Wilhelm Feuerbach",
+      "title": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren",
+      "year": 1822,
+      "relation_era": "subsequent",
+      "place": "Nuremberg",
+      "publisher": "Riegel und Wießner",
+      "locus": "Nürnberg: Riegel und Wießner, 1822, § 49 & Anhang (§ 9, pp. 1–62, Tab. I–II)",
+      "card_ref": "feuerbach:feuerbach_1822/index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "feuerbach",
+          "doc": "feuerbach_1822/abschnitt_4/sec_49/index",
+          "label": "Feuerbach § 49 (Citing Euler E325 § 18, VI)",
+          "note": "Explicitly cites Euler's E325 formula KS² = R² − 2rR and notes Euler omitted the orthic inradius ρ needed for fourfold tangency."
+        },
+        {
+          "repo": "feuerbach",
+          "doc": "feuerbach_1822/anhang/anhang_09/index",
+          "label": "Feuerbach Anhang Proposition IX",
+          "note": "Constructs the nine-point circle touching the incircle and all three excircles."
+        }
+      ],
+      "why": "Feuerbach explicitly cites Euler's E325 (§ 18, VI) in § 49 for the squared distance R² − 2rR between incenter and circumcenter and the six center distances, explaining why Euler stopped short of nine-point tangency by omitting the orthic inradius ρ."
+    },
+    {
+      "slug": "terquem-1842",
+      "citation_key": "terquem_1842",
+      "author": "Olry Terquem",
+      "title": "Considérations sur le triangle rectiligne",
+      "year": 1842,
+      "relation_era": "subsequent",
+      "place": "Paris",
+      "publisher": "Nouvelles annales de mathématiques",
+      "locus": "Nouvelles annales de mathématiques, Tom. I (1842), pp. 79–84, 196–200",
+      "books": ["solutio_facilis_1765"],
+      "why": "Coined the canonical name 'cercle des neuf points' (nine-point circle), linking Euler's six midpoints and altitude feet analytically with Feuerbach's tangency theorem."
+    },
+    {
+      "slug": "casey-1888",
+      "citation_key": "casey_1888",
+      "author": "John Casey",
+      "title": "A Sequel to the First Six Books of the Elements of Euclid",
+      "year": 1888,
+      "relation_era": "subsequent",
+      "place": "Dublin / London",
+      "publisher": "Hodges, Figgis & Co. / Longmans, Green",
+      "locus": "Book IV § 1 (Nine-Points Circle & Euler Line) and Book VI § 1 (Transversals & Euler OI² = R² − 2Rr)",
+      "card_ref": "casey:sequel_to_euclid/index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "casey",
+          "doc": "sequel_to_euclid/book_04/section_01/index",
+          "label": "Casey Book IV § 1",
+          "note": "Derives the Nine-Points Circle and collinearity HG = 2·GO of Euler's centers."
+        },
+        {
+          "repo": "casey",
+          "doc": "sequel_to_euclid/book_06/section_01/index",
+          "label": "Casey Book VI § 1",
+          "note": "Proves Euler's distance theorem OI² = R² − 2Rr synthetically via inversion and transversals."
+        }
+      ],
+      "why": "Systematizes Euler's Euler-line ratio HG = 2·GO and OI² = R² − 2Rr distance law within pure Euclidean school geometry."
+    },
+    {
+      "slug": "altshiller-court-1952",
+      "citation_key": "altshiller_court_1952",
+      "author": "Nathan Altshiller-Court",
+      "title": "College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle",
+      "year": 1952,
+      "relation_era": "subsequent",
+      "place": "New York",
+      "publisher": "Barnes & Noble",
+      "locus": "2nd ed., Ch. III §§ 201–205 (The Euler Line) & §§ 227–239 (Orthocentric Quadrilateral); Historical Notes §§ 201, 207–208",
+      "card_ref": "altshiller-court:college_geometry/index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "altshiller-court",
+          "doc": "college_geometry/ch03-properties-of-the-triangle/e-c-altitudes-c-the-euler-line/index",
+          "label": "College Geometry Ch. III E (The Euler Line)",
+          "note": "Proves Euler line collinearity by homothety H(G, −2) and derives OH² = 9R² − (a² + b² + c²)."
+        },
+        {
+          "repo": "altshiller-court",
+          "doc": "college_geometry/historical-and-bibliographical-notes/notes-historical-and-bibliographical-notes/index",
+          "label": "Historical Note §§ 201, 207–208",
+          "note": "Credits Euler's 1765 memoir (E325) for proving that the orthic circumcircle coincides with the medial circumcircle."
+        }
+      ],
+      "why": "Proves Euler's collinearity via homothety H(G, −2), establishes the four concurring Euler lines of an orthocentric group, and explicitly credits E325 in historical notes."
+    },
+    {
+      "slug": "kimberling-etc",
+      "citation_key": "kimberling_etc",
+      "author": "Clark Kimberling",
+      "title": "Encyclopedia of Triangle Centers (ETC)",
+      "year": 1998,
+      "relation_era": "subsequent",
+      "locus": "Centers X(1)–X(5), X(20), and X(30)",
+      "card_ref": "etc:index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "etc",
+          "doc": "preambles",
+          "label": "ETC Preambles & Euler-Line Families",
+          "note": "Indexes Euler's classical centers G=X(2), O=X(3), H=X(4), and nine-point center N=X(5)."
+        },
+        {
+          "repo": "etc",
+          "doc": "centers/c-00001-00019/index",
+          "label": "ETC Centers X(1)–X(19)",
+          "note": "Trilinear and barycentric coordinates of Euler's four points."
+        }
+      ],
+      "why": "Modern canonical taxonomy placing Euler's four 1765 triangle centers at the foundation of central triangle geometry."
+    },
+    {
+      "slug": "wildberger-2005",
+      "citation_key": "wildberger_2005",
+      "author": "Norman J. Wildberger",
+      "title": "Divine Proportions: Rational Trigonometry to Universal Geometry",
+      "year": 2005,
+      "relation_era": "subsequent",
+      "place": "Sydney",
+      "publisher": "Wild Egg Books",
+      "locus": "Topics W-16 (Euler Line) & W-18 (Nine-Point Circle)",
+      "card_ref": "wildberger:index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "wildberger",
+          "doc": "topics/w-16/index",
+          "label": "Rational Trigonometry Topic W-16",
+          "note": "Re-proves Euler line collinearity algebraically without transcendental lengths or angles."
+        },
+        {
+          "repo": "wildberger",
+          "doc": "topics/w-18/index",
+          "label": "Rational Trigonometry Topic W-18",
+          "note": "Derives the exact nine-point quadrance ratios Q(C,G) : Q(C,N) : Q(C,O) = 4 : 9 : 36 over arbitrary fields (char F ≠ 2, 3)."
+        }
+      ],
+      "why": "Translates Euler's algebraic distance geometry from square-root-laden radii into purely rational quadrance and spread invariants valid over arbitrary fields."
+    },
+    {
+      "slug": "posamentier-2020",
+      "citation_key": "posamentier_2020",
+      "author": "Alfred S. Posamentier & Ingmar Lehmann",
+      "title": "The Secrets of Triangles",
+      "year": 2020,
+      "relation_era": "subsequent",
+      "place": "Amherst, NY",
+      "publisher": "Prometheus Books",
+      "locus": "Triangle Centers & Lines; Classic Distance Formulas",
+      "card_ref": "posamentier:index",
+      "books": ["solutio_facilis_1765"],
+      "target_loci": [
+        {
+          "repo": "posamentier",
+          "doc": "catalog/03-triangle-and-circle-gems/triangle-centers-and-lines",
+          "label": "Posamentier Triangle Centers & Euler Line",
+          "note": "Exact (13, 14, 15) Heronian witness demonstrating the Euler line and OI² = R(R − 2r)."
+        }
+      ],
+      "why": "Illustrates Euler's four centers and OI² = R(R − 2r) formula on the integer (13, 14, 15) Heronian triangle reconstructed in § 24 of E325."
+    }
+  ]
+}

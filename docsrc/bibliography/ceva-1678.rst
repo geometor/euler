@@ -1,18 +1,27 @@
 :type: reference
+:assembled: true
 :year: 1678
+:year_label: 1678
+:author: Giovanni Ceva
+:place: Milan
+:publisher: Ludovico Monza
 :card_ref: ceva:de_lineis_rectis/index
+:kinds: Authorial Reference
 :citation_key: ceva_1678
-:description: Citation Key: ceva_1678 Publication / Locus: Mediolani: Ex Typographia Ludovici Montiae, 1678. Context: Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the…
+:description: Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio. Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler's coordinate treatment of E, F, and G in §§ 4–9.
 
 .. _cite-ceva-1678:
 
-Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)
+Giovanni Ceva (1678) — De lineis rectis se invicem secantibus statica constructio
 =================================================================================
 
-**Citation Key:** ``ceva_1678``
-**Publication / Locus:** Mediolani: Ex Typographia Ludovici Montiae, 1678.
+**Author:** Giovanni Ceva  
+**Citation Key:** ``ceva_1678``  
+**Publication / Locus:** Mediolani: Ex Typographia Ludovici Montiae, 1678 (Props. IX–XXII on concurrency of medians, altitudes, and angle bisectors)
 
-* **Context:** Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the existence of the centroid, incenter, excenters, and orthocenter. Edited in sister repository ``geometor/ceva``.
+Established the static-barycentric concurrency of medians, altitudes, and angle bisectors prerequisite to Euler's coordinate treatment of E, F, and G in §§ 4–9.
+
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/bibliography/ceva-1678>`
 
 .. citation-formats::
 

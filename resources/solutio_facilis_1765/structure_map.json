@@ -202,7 +202,8 @@
         "sort": "order"
       },
       "extra_blocks": [
-        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary"
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Back Matter\n\n   people/index\n   bibliography/index\n   concordance/index"
       ],
       "intro": ".. picture:: 0001.g1.png\n   :class: archival-plate\n   :alt: Copperplate title vignette bearing the motto EN ADDIT FRUCTUS AETATE RECENTES from Novi Commentarii Tom. XI (1767).\n   :caption: **Imperial Academy Copperplate Vignette (1767 Title Page).** Engraved emblem (*EN · ADDIT · FRUCTUS · ÆTATE · RECENTES :*) inverted white-on-black for the Nocturnal Codex."
     }

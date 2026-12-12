@@ -41,9 +41,16 @@ for _key in list(intersphinx_mapping.keys()):  # noqa: F405
 for _sister in (
     "euclid",
     "elements",
+    "ceva",
+    "menelaus",
+    "feuerbach",
+    "casey",
+    "altshiller-court",
+    "etc",
+    "wildberger",
+    "posamentier",
     "divine",
     "knott",
-    "etc",
     "pacioli",
     "polyhedra",
     "model",
@@ -52,11 +59,10 @@ for _sister in (
     if _sister == repo:
         continue
     _inv = _WORKSPACE_ROOT / _sister / "docs" / "objects.inv"
-    if _inv.is_file():
-        intersphinx_mapping[_sister] = (  # noqa: F405
-            f"https://geometor.github.io/{_sister}",
-            (os.fspath(_inv), None),
-        )
+    intersphinx_mapping[_sister] = (  # noqa: F405
+        f"https://geometor.github.io/{_sister}",
+        (os.fspath(_inv), None) if _inv.is_file() else None,
+    )
 
 html_theme = "foundation"
 site_title = "Leonhard Euler"

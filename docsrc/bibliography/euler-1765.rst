@@ -1,18 +1,27 @@
 :type: reference
+:assembled: true
 :year: 1765
-:edition_year: 1767
+:year_label: 1765/1767
+:author: Leonhard Euler
+:place: Petropoli
+:publisher: Typis Academiae Scientiarum Imperialis Petropolitanae
+:card_ref: euler:solutio_facilis_1765/index
+:kinds: Authorial Reference
 :citation_key: euler_1765
-:description: Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. …
+:description: Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum. Primary memoir presented in this codex: determines the coordinates and six mutual squared distances of the orthocenter E, centroid F, incenter G, and circumcenter H, proves the Euler line, and reduces reconstruction from any three centers to a cubic equation.
 
 .. _cite-euler-1765:
 
-Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)
+Leonhard Euler (1765/1767) — Solutio facilis problematum quorumdam geometricorum difficillimorum
 ================================================================================================
 
-**Citation Key:** ``euler_1765`` (Eneström **E325**)
-**Publication / Locus:** *Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae*, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9.
+**Author:** Leonhard Euler  
+**Citation Key:** ``euler_1765``  
+**Publication / Locus:** Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI (pro Anno 1765, publ. 1767), pp. 103–123, Tab. II Fig. 1–9 (Eneström E325)
 
-* **Context:** Presented to the St. Petersburg Academy on 22 November 1765; establishes the six squared mutual distances among the four classical centers, proves the collinearity of the Euler line, and solves the inverse four-center reconstruction cubic. Public domain.
+Primary memoir presented in this codex: determines the coordinates and six mutual squared distances of the orthocenter E, centroid F, incenter G, and circumcenter H, proves the Euler line, and reduces reconstruction from any three centers to a cubic equation.
+
+* **In This Edition**: :doc:`An Easy Solution of Certain Very Difficult Geometric Problems </solutio_facilis_1765/bibliography/euler-1765>`
 
 .. citation-formats::
 

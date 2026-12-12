@@ -30,7 +30,7 @@ from geometor.euler.primitives import (
 
 from .app import main, run
 
-__version__ = "0.2.2"
+__version__ = "0.3.0"
 
 __all__ = [
     "EulerCentersResult",

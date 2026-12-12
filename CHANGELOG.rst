@@ -3,6 +3,12 @@ changelog
 =========
 
 
+0.3.0 (2026-12-12)
+------------------
+
+- **Apparatus & Concordance v2 Separation**: Upgraded ``resources/concordance.json`` to ``geometor.concordance.v2`` with untruncated cross-corpus dialogue entries, separated authorial bibliography (<= 1765) cleanly from contemporary/subsequent concordance, assembled book-scoped Back Matter (``solutio_facilis_1765/{people,bibliography,concordance}/``), and stamped commit-verified provenance across HTML, EPUB 3, and Print PDF releases.
+
+
 0.2.2 (2026-12-08)
 ------------------
 
