@@ -1,0 +1,716 @@
+{
+  "schema_version": "geometor.facts.v1",
+  "repo": "euler",
+  "author": "Leonhard Euler",
+  "works": [
+    {
+      "slug": "solutio_facilis_1765",
+      "title": "Solutio facilis problematum quorumdam geometricorum difficillimorum (E325)",
+      "year": "1765/1767"
+    }
+  ],
+  "facts": [
+    {
+      "id": "EUL-SF-01",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 1 (pp. 103–104)",
+      "kind": "definition",
+      "title": "The Four Classical Triangle Centers (E, F, G, H)",
+      "enunciation": "In every triangle ABC there are four principal centers: E = X(4), intersection of the three vertex altitudes (orthocenter); F = X(2), intersection of the three medians and center of gravity (centroid); G = X(1), intersection of the three internal angle bisectors and center of the inscribed circle (incenter); and H = X(3), intersection of the three perpendicular bisectors and center of the circumscribed circle (circumcenter).",
+      "field_or_domain": "Euclidean plane / Q",
+      "invariants": [
+        "X(1) = G (incenter)",
+        "X(2) = F (centroid)",
+        "X(3) = H (circumcenter)",
+        "X(4) = E (orthocenter)"
+      ],
+      "uses": [
+        "euclid:IV.4",
+        "euclid:IV.5"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index",
+        "etc:preambles",
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_49/index"
+      ],
+      "verifier": "geometor.euler.euler:construct_euler_1765_centers",
+      "tags": [
+        "four-centers",
+        "taxonomy",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "id": "EUL-SF-02",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 2 (p. 104)",
+      "kind": "observation",
+      "title": "Three-Center Triangle Determination and Equilateral Degeneracy",
+      "enunciation": "Given any three of the four classical centers (E, F, G, H) in general position (excluding the collinear triad {E, F, H} analyzed later), the triangle ABC is determined up to congruence—save in the equilateral case where all four centers coalesce into a single point.",
+      "field_or_domain": "Euclidean plane / R^2",
+      "invariants": [
+        "E = F = G = H iff a = b = c",
+        "4 inverse reconstruction problems by omitting one center"
+      ],
+      "uses": [
+        "EUL-SF-01"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": null,
+      "tags": [
+        "inverse-problem",
+        "equilateral-degeneracy",
+        "uniqueness"
+      ]
+    },
+    {
+      "id": "EUL-SF-03",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 4 (pp. 104–105, Tab. II Fig. 1–4)",
+      "kind": "construction",
+      "title": "Compass-and-Straightedge Construction of E, F, G, H",
+      "enunciation": "Construct E = X(4) by intersecting altitudes AM, BN, CP; F = X(2) by intersecting medians Aa, Bb, Cc; G = X(1) by intersecting internal angle bisectors Aα, Bβ, Cγ; and H = X(3) by intersecting perpendicular bisectors SH, TH, VH erected at the side midpoints S, T, V.",
+      "field_or_domain": "Q (constructible / Euclidean straightedge-and-compass)",
+      "invariants": [
+        "alt_A, alt_B, alt_C concurrent at E",
+        "med_A, med_B, med_C concurrent at F",
+        "bis_A, bis_B, bis_C concurrent at G",
+        "pbis_a, pbis_b, pbis_c concurrent at H"
+      ],
+      "uses": [
+        "EUL-SF-01",
+        "euclid:I.10",
+        "euclid:I.12",
+        "euclid:IV.4",
+        "euclid:IV.5"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:construct_euler_1765_centers",
+      "tags": [
+        "construction",
+        "compass-straightedge",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "EUL-SF-04",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 5–9 (pp. 105–107)",
+      "kind": "identity",
+      "title": "Orthogonal Base Coordinates of the Four Centers",
+      "enunciation": "With vertex A at the origin, base AB = c along the abscissa, opposite sides BC = a, AC = b, and area A, the orthogonal projections and ordinates of E, F, G, H are rational functions of (a, b, c, A): AP = (c^2 + b^2 - a^2)/(2c), PE = (c^2 + b^2 - a^2)(a^2 + c^2 - b^2)/(8cA); AQ = (3c^2 + b^2 - a^2)/(6c), QF = 2A/(3c); AR = (c + b - a)/2, RG = 2A/(a + b + c); AS = c/2, SH = c(a^2 + b^2 - c^2)/(8A).",
+      "field_or_domain": "Q(a, b, c, A)",
+      "invariants": [
+        "AP = (c^2 + b^2 - a^2)/(2c)",
+        "AQ = (3c^2 + b^2 - a^2)/(6c)",
+        "AR = (c + b - a)/2",
+        "AS = c/2"
+      ],
+      "uses": [
+        "EUL-SF-03",
+        "euclid:II.12",
+        "euclid:II.13",
+        "euclid:VI.4"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index",
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "coordinates",
+        "rational-functions",
+        "base-projection"
+      ]
+    },
+    {
+      "id": "EUL-SF-05",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 5, 11 (pp. 105, 108)",
+      "kind": "identity",
+      "title": "Heron Area in Elementary Symmetric Polynomials (p, q, r)",
+      "enunciation": "Introducing Euler's side-symmetric invariants p = a + b + c, q = ab + ac + bc, and r = abc, the squared area A^2 is expressed symmetrically without radicals as 16 A^2 = 2a^2b^2 + 2a^2c^2 + 2b^2c^2 - a^4 - b^4 - c^4 = -p^4 + 4p^2q - 8pr.",
+      "field_or_domain": "Q[a, b, c]^{S_3} = Q[p, q, r]",
+      "invariants": [
+        "p = a + b + c",
+        "q = ab + ac + bc",
+        "r = abc",
+        "16*A^2 = -p^4 + 4*p^2*q - 8*p*r"
+      ],
+      "uses": [
+        "EUL-SF-04"
+      ],
+      "concordant_with": [
+        "wildberger:topics/w-16/index",
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_49/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "symmetric-polynomials",
+        "heron",
+        "quadrea",
+        "elimination"
+      ]
+    },
+    {
+      "id": "EUL-SF-06",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 10 (p. 107)",
+      "kind": "invariant",
+      "title": "Permutation-Invariant Quadrance Reduction",
+      "enunciation": "By the Pythagorean theorem, all six mutual squared distances EF^2, EG^2, EH^2, FG^2, FH^2, GH^2 among the four centers depend solely on the coordinate differences and must be symmetric rational functions of (a, b, c), hence rational functions of (p, q, r).",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "Q(P1, P2) = (x1 - x2)^2 + (y1 - y2)^2",
+        "S_3 invariance in (a, b, c)"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "euclid:I.47"
+      ],
+      "concordant_with": [
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "symmetry",
+        "invariant-theory"
+      ]
+    },
+    {
+      "id": "EUL-SF-07",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 12, 18 Formula I (pp. 108–109, 114)",
+      "kind": "identity",
+      "title": "Orthocenter–Centroid Quadrance EF^2 = Q(X4, X2)",
+      "enunciation": "The squared distance between orthocenter E = X(4) and centroid F = X(2) equals EF^2 = r^2/(4A^2) - (4/9)(p^2 - 2q) = 4R^2 - (4/9)(a^2 + b^2 + c^2).",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "EF^2 = r^2/(4A^2) - (4/9)(p^2 - 2q)",
+        "EF^2 = 4*R^2 - (4/9)*(a^2 + b^2 + c^2)"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-06"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index",
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_49/index",
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "orthocenter",
+        "centroid",
+        "formula-i"
+      ]
+    },
+    {
+      "id": "EUL-SF-08",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 13, 18 Formula II (pp. 109–110, 114)",
+      "kind": "identity",
+      "title": "Orthocenter–Incenter Quadrance EG^2 = Q(X4, X1)",
+      "enunciation": "The squared distance between orthocenter E = X(4) and incenter G = X(1) equals EG^2 = r^2/(4A^2) - p^2 + 3q - 4r/p (and in Feuerbach's notation equals 2r_inc^2 - 2R*rho).",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "EG^2 = r^2/(4A^2) - p^2 + 3q - 4r/p",
+        "EG^2 = 2*r_inc^2 - 2*R*rho"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-06"
+      ],
+      "concordant_with": [
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_51/index",
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "orthocenter",
+        "incenter",
+        "formula-ii"
+      ]
+    },
+    {
+      "id": "EUL-SF-09",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 14, 18 Formula III (pp. 110–111, 114)",
+      "kind": "identity",
+      "title": "Orthocenter–Circumcenter Quadrance EH^2 (OH^2 = Q(X4, X3))",
+      "enunciation": "The squared distance between orthocenter E = X(4) and circumcenter H = X(3) equals EH^2 = 9r^2/(16A^2) - p^2 + 2q = 9R^2 - (a^2 + b^2 + c^2) (equivalently R^2 - 4R*rho in Feuerbach § 53).",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "OH^2 = EH^2 = 9r^2/(16A^2) - p^2 + 2q",
+        "OH^2 = 9*R^2 - (a^2 + b^2 + c^2)",
+        "OH^2 = R^2 - 4*R*rho"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-06"
+      ],
+      "concordant_with": [
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_52/index",
+        "altshiller-court:college_geometry/ch03-properties-of-the-triangle/e-c-altitudes-c-the-euler-line/index",
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "orthocenter",
+        "circumcenter",
+        "oh-squared",
+        "formula-iii"
+      ]
+    },
+    {
+      "id": "EUL-SF-10",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 15, 18 Formula IV (pp. 111–112, 114)",
+      "kind": "identity",
+      "title": "Centroid–Incenter Quadrance FG^2 = Q(X2, X1)",
+      "enunciation": "The squared distance between centroid F = X(2) and incenter G = X(1) cancels A^2 completely and reduces to a purely rational symmetric polynomial expression in (p, q, r): FG^2 = -(1/9)p^2 + (5/9)q - 2r/p.",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "FG^2 = (-p^3 + 5*p*q - 18*r)/(9*p)",
+        "free of A^2 denominator"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-06"
+      ],
+      "concordant_with": [
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_58/index",
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "centroid",
+        "incenter",
+        "formula-iv"
+      ]
+    },
+    {
+      "id": "EUL-SF-11",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 16, 18 Formula V (pp. 112–114)",
+      "kind": "identity",
+      "title": "Centroid–Circumcenter Quadrance FH^2 = Q(X2, X3)",
+      "enunciation": "The squared distance between centroid F = X(2) and circumcenter H = X(3) equals FH^2 = r^2/(16A^2) - (1/9)(p^2 - 2q) = R^2 - (1/9)(a^2 + b^2 + c^2) = (1/4) EF^2.",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "FH^2 = r^2/(16A^2) - (1/9)(p^2 - 2q)",
+        "FH^2 = (1/4)*EF^2"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-07"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index",
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "quadrance",
+        "centroid",
+        "circumcenter",
+        "formula-v"
+      ]
+    },
+    {
+      "id": "EUL-SF-12",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 17, 18 Formula VI (pp. 113–114)",
+      "kind": "theorem",
+      "title": "Euler's Incenter–Circumcenter Distance Theorem (OI^2 = GH^2 = R^2 - 2Rr)",
+      "enunciation": "The squared distance between incenter G = X(1) and circumcenter H = X(3) reduces symmetrically to GH^2 = r^2/(16A^2) - r/p, which in terms of circumradius R = r/(4A) and inradius r_inc = 2A/p yields Euler's theorem OI^2 = R^2 - 2R*r_inc = R(R - 2r_inc).",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "GH^2 = OI^2 = r^2/(16A^2) - r/p",
+        "OI^2 = R^2 - 2*R*r_inc >= 0 (Euler's inequality R >= 2r_inc)"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-05",
+        "EUL-SF-06"
+      ],
+      "concordant_with": [
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_49/index",
+        "casey:sequel_to_euclid/book_06/section_01/index",
+        "etc:centers/c-00001-00019/index",
+        "posamentier:catalog/03-triangle-and-circle-gems/triangle-centers-and-lines"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "euler-theorem",
+        "oi-squared",
+        "incenter",
+        "circumcenter",
+        "formula-vi",
+        "euler-inequality"
+      ]
+    },
+    {
+      "id": "EUL-SF-13",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 16, 18 (pp. 112–114, Tab. II Fig. 5)",
+      "kind": "theorem",
+      "title": "The Euler Line Theorem (E–F–H Collinearity and 1:2 Ratio)",
+      "enunciation": "In every non-equilateral triangle, the coordinate differences satisfy AQ - AS = (1/2)(AP - AQ) and QF - SH = (1/2)(PE - QF); therefore the orthocenter E = X(4), centroid F = X(2), and circumcenter H = X(3) lie on one straight line (the Euler line) with F strictly between E and H such that EF = 2*FH, EH = (3/2)*EF, or in modern O-G-H notation OG : GH = 1 : 2.",
+      "field_or_domain": "Euclidean plane / Q(p, q, r)",
+      "invariants": [
+        "F = (E + 2*H)/3",
+        "EF : FH = 2 : 1 (HG : GO = 2 : 1)",
+        "4*EH^2 = 9*EF^2 and EF^2 = 4*FH^2"
+      ],
+      "uses": [
+        "EUL-SF-04",
+        "EUL-SF-07",
+        "EUL-SF-09",
+        "EUL-SF-11"
+      ],
+      "concordant_with": [
+        "etc:preambles",
+        "etc:centers/c-00001-00019/index",
+        "casey:sequel_to_euclid/book_04/section_01/index",
+        "altshiller-court:college_geometry/ch03-properties-of-the-triangle/e-c-altitudes-c-the-euler-line/index",
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:construct_euler_1765_centers",
+      "tags": [
+        "euler-line",
+        "collinearity",
+        "trisection-ratio",
+        "1-2-ratio"
+      ]
+    },
+    {
+      "id": "EUL-SF-14",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 18 (p. 114)",
+      "kind": "law",
+      "title": "Euler–Stewart Four-Center Quadrance Compatibility Law",
+      "enunciation": "Because F divides segment EH with EF = 2*FH, Stewart's relation with any fourth point G (incenter) enforces 4*GH^2 + 2*EG^2 = 3*EF^2 + 6*FG^2 identically across all triangles.",
+      "field_or_domain": "Q(p, q, r)",
+      "invariants": [
+        "4*GH^2 + 2*EG^2 = 3*EF^2 + 6*FG^2"
+      ],
+      "uses": [
+        "EUL-SF-07",
+        "EUL-SF-08",
+        "EUL-SF-10",
+        "EUL-SF-12",
+        "EUL-SF-13"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "stewart-theorem",
+        "quadrance-relation",
+        "compatibility"
+      ]
+    },
+    {
+      "id": "EUL-SF-15",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 19 (pp. 114–115)",
+      "kind": "invariant",
+      "title": "Dimension-2 Invariant Variables (P, Q, R)",
+      "enunciation": "Setting 4*A^2 = ps with 4q = p^2 + 8r/p + 4s/p and introducing three homogeneity-degree-2 invariants P = p^2, Q = r/p, and R = r^2/(ps) = 4*R_circ^2 compresses all six inter-center quadrances into rational expressions in (P, Q, R) with q = (1/4)P + 2Q + Q^2/R.",
+      "field_or_domain": "Q(P, Q, R)",
+      "invariants": [
+        "P = p^2",
+        "Q = r/p",
+        "R = r^2/(4*A^2) = 4*R_circ^2",
+        "4*A^2 = P*Q^2/R"
+      ],
+      "uses": [
+        "EUL-SF-05",
+        "EUL-SF-07",
+        "EUL-SF-08",
+        "EUL-SF-09",
+        "EUL-SF-10",
+        "EUL-SF-11",
+        "EUL-SF-12"
+      ],
+      "concordant_with": [
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:solve_euler_reconstruction_cubic",
+      "tags": [
+        "homogeneity",
+        "dimension-2",
+        "invariants",
+        "algebraic-reduction"
+      ]
+    },
+    {
+      "id": "EUL-SF-16",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 20–22 (pp. 115–116, Tab. II Fig. 5)",
+      "kind": "theorem",
+      "title": "Rational Elimination and Viète Side-Length Reconstruction Cubic",
+      "enunciation": "Given f = GH, g = FH, h = FG from the non-collinear configuration of (E, F, G, H), eliminating P and q from the quadratic distance system cancels Q^2 linearly and yields unique rational invariants R = 4f^4 / (3g^2 + 6h^2 - 2f^2), Q = 3f^2(f^2 - g^2 - 2h^2) / (3g^2 + 6h^2 - 2f^2), and P = 27f^4/(3g^2 + 6h^2 - 2f^2) - 12f^2 - 15g^2 + 6h^2, recovering the three triangle sides (a, b, c) as the roots of z^3 - pz^2 + qz - r = 0.",
+      "field_or_domain": "Q(f^2, g^2, h^2) -> R[z]",
+      "invariants": [
+        "z^3 - p*z^2 + q*z - r = 0",
+        "p = sqrt(P), q = (1/4)P + 2Q + Q^2/R, r = Q*sqrt(P)",
+        "rational cancellation of Q^2"
+      ],
+      "uses": [
+        "EUL-SF-02",
+        "EUL-SF-14",
+        "EUL-SF-15"
+      ],
+      "concordant_with": [
+        "wildberger:topics/w-16/index"
+      ],
+      "verifier": "geometor.euler.euler:solve_euler_reconstruction_cubic",
+      "tags": [
+        "reconstruction",
+        "cubic-equation",
+        "elimination",
+        "inverse-problem"
+      ]
+    },
+    {
+      "id": "EUL-SF-17",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 23–24 (pp. 116–117, Tab. II Fig. 6)",
+      "kind": "construction",
+      "title": "Worked Integer Reconstruction Witness on Triangle (5, 6, 7)",
+      "enunciation": "For the scalene triangle (a, b, c) = (5, 6, 7) with A = 6*sqrt(6) and center quadrances (f^2, g^2, h^2) = (35/32, 155/288, 1/9), Euler's elimination recovers R = 1225/24, Q = 35/3, P = 324, hence (p, q, r) = (18, 107, 210) and z^3 - 18z^2 + 107z - 210 = (z - 5)(z - 6)(z - 7) = 0.",
+      "field_or_domain": "Q",
+      "invariants": [
+        "(f^2, g^2, h^2) = (35/32, 155/288, 1/9)",
+        "(p, q, r) = (18, 107, 210)",
+        "roots = (5, 6, 7)"
+      ],
+      "uses": [
+        "EUL-SF-16"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:solve_euler_reconstruction_cubic",
+      "tags": [
+        "benchmark",
+        "worked-example",
+        "5-6-7",
+        "rational-cubic"
+      ]
+    },
+    {
+      "id": "EUL-SF-18",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 25–27 (pp. 117–119, Tab. II Fig. 7)",
+      "kind": "theorem",
+      "title": "Four-Center Collinearity Implies an Isosceles Triangle",
+      "enunciation": "When the incenter G = X(1) also falls on the Euler line E–F–H so that g = f - h, the denominator 3g^2 + 6h^2 - 2f^2 simplifies to (f - 3h)^2 and the rescaled side cubic y^3 - (4f - 3h)y^2 + f(5f - 6h)y - f^2(2f - 3h) = 0 factors cleanly with double root y = f, forcing a = b (an isosceles triangle symmetric about the line of centers).",
+      "field_or_domain": "Q(sqrt(3h(4f - 3h)))",
+      "invariants": [
+        "3*(f - h)^2 + 6*h^2 - 2*f^2 = (f - 3*h)^2",
+        "roots y in {f, f, 2f - 3h} => a = b"
+      ],
+      "uses": [
+        "EUL-SF-16"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "isosceles",
+        "four-center-collinear",
+        "factorization",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "EUL-SF-19",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 28–29 (pp. 119–120, Tab. II Fig. 8–9)",
+      "kind": "taxonomy",
+      "title": "Isosceles Collinear Ordering Regimes (a > c vs. a < c)",
+      "enunciation": "In non-equilateral isosceles triangles (a = b != c), the four centers appear on the symmetry axis through base midpoint O either as O ... E – G – F – H when a > c (EG < (1/2)EH, Tab. II Fig. 8), or reversed as O ... H – F – G – E when a < c ((1/2)EH < EG < (2/3)EH, Tab. II Fig. 9), with O even entering segment HE when 2a^2 < c^2 (obtuse apex).",
+      "field_or_domain": "Real Euclidean plane / quadratic surds",
+      "invariants": [
+        "a > c <=> EG < (1/2)*EH (order E-G-F-H)",
+        "a < c <=> (1/2)*EH < EG < (2/3)*EH (order H-F-G-E)",
+        "2a^2 < c^2 <=> O between H and E"
+      ],
+      "uses": [
+        "EUL-SF-18"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": null,
+      "tags": [
+        "taxonomy",
+        "isosceles",
+        "ordering",
+        "inequalities"
+      ]
+    },
+    {
+      "id": "EUL-SF-20",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 30–31 (pp. 120–121, Tab. II Fig. 5)",
+      "kind": "invariant",
+      "title": "Symmetric (e, f, k) = (EG, GH, EH) Parameterization and Feasibility Bounds",
+      "enunciation": "Omitting centroid F and choosing e = EG, f = GH, k = EH yields rational invariants R = 4f^4/(2f^2 + 2e^2 - k^2), Q = f^2(k^2 - f^2 - 2e^2)/(2e^2 + 2f^2 - k^2), and a normalized rational cubic in (e^2, f^2, k^2); positivity of P, Q, R enforces 2e^2 + f^2 < k^2 < 2e^2 + 2f^2 and 3k^2 > 4e^2 + f^2 + 2*sqrt(e^4 + 11e^2f^2 - 8f^4).",
+      "field_or_domain": "Q(e^2, f^2, k^2)",
+      "invariants": [
+        "e = EG, f = GH, k = EH",
+        "2e^2 + f^2 < k^2 < 2e^2 + 2f^2",
+        "P, Q, R > 0"
+      ],
+      "uses": [
+        "EUL-SF-14",
+        "EUL-SF-16"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": null,
+      "tags": [
+        "parameterization",
+        "feasibility-bounds",
+        "cubic-equation"
+      ]
+    },
+    {
+      "id": "EUL-SF-21",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 32–33 (pp. 121–122)",
+      "kind": "identity",
+      "title": "Solvable 60°-Angle Family When EG = GH (e = f)",
+      "enunciation": "Whenever the incenter G is equidistant from the orthocenter E and circumcenter H (e = f), the reconstruction cubic admits the rational root y = 3f^2, reducing the remaining two sides to a quadratic equation with radical solutions a, b = ((k^2 - 2f^2)*sqrt(3))/(2*sqrt(4f^2 - k^2)) +/- k/2 and c = f^2*sqrt(3)/sqrt(4f^2 - k^2), which satisfy the 60-degree law of cosines a^2 + b^2 - ab = c^2.",
+      "field_or_domain": "Q(sqrt(3), sqrt(4f^2 - k^2))",
+      "invariants": [
+        "EG = GH => a^2 + b^2 - a*b = c^2 (angle C = 60 deg)",
+        "compass-and-straightedge solvable radical family"
+      ],
+      "uses": [
+        "EUL-SF-20"
+      ],
+      "concordant_with": [
+        "etc:centers/c-00001-00019/index"
+      ],
+      "verifier": "geometor.euler.euler:prove_euler_1765_identities",
+      "tags": [
+        "60-degree-family",
+        "equidistant-incenter",
+        "solvable-cubic"
+      ]
+    },
+    {
+      "id": "EUL-SF-22",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 34 (pp. 122–123)",
+      "kind": "observation",
+      "title": "Casus Irreducibilis and Angle-Trisection Resolution",
+      "enunciation": "For general triples (e, f, k) such as (e^2, f^2, k^2) = (3, 2, 9)—yielding z^3 - z^2*sqrt(71) + 22z - 2*sqrt(71) = 0—the side-length cubic has three distinct real positive roots without rational or quadratic factors (casus irreducibilis), proving that triangle reconstruction from (E, G, H) generally requires angle trisection beyond compass and straightedge.",
+      "field_or_domain": "Real algebraic extension (cubic / trigonometric)",
+      "invariants": [
+        "three real roots via cos(alpha/3) and cos(60 deg +/- alpha/3)",
+        "generic transcendence beyond Euclidean constructibility"
+      ],
+      "uses": [
+        "EUL-SF-20"
+      ],
+      "concordant_with": [],
+      "verifier": null,
+      "tags": [
+        "casus-irreducibilis",
+        "angle-trisection",
+        "galois-degree-3"
+      ]
+    },
+    {
+      "id": "EUL-SF-23",
+      "work": "solutio_facilis_1765",
+      "locus": "§§ 16–18 (Constructive Companion)",
+      "kind": "theorem",
+      "title": "Harmonic Euler Line and Nine-Point Circle Concyclicity",
+      "enunciation": "Bisecting the orthocenter–circumcenter segment EH defines the nine-point center N = X(5), completing the projective harmonic range (X(4), X(2); X(5), X(3)) = -1 along the Euler line and centering the circle (X(5), R/2) passing through all nine points: three side midpoints (Ma, Mb, Mc), three altitude feet (Ha, Hb, Hc), and three Euler midpoints (Ea, Eb, Ec), which touches the incircle internally at X(11).",
+      "field_or_domain": "Q (verified on A=(0,0), B=(14,0), C=(5,12))",
+      "invariants": [
+        "cross_ratio(X4, X2; X5, X3) = -1",
+        "4*R_9^2 = R^2",
+        "Q(X5, X1) = (R/2 - r_inc)^2"
+      ],
+      "uses": [
+        "EUL-SF-03",
+        "EUL-SF-13"
+      ],
+      "concordant_with": [
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_54/index",
+        "feuerbach:feuerbach_1822/anhang/anhang_09/index",
+        "etc:centers/c-00001-00019/index",
+        "wildberger:topics/w-18/index"
+      ],
+      "verifier": "geometor.euler.euler:construct_euler_1765_centers",
+      "tags": [
+        "nine-point-circle",
+        "harmonic-range",
+        "feuerbach",
+        "x5"
+      ]
+    },
+    {
+      "id": "EUL-SF-24",
+      "work": "solutio_facilis_1765",
+      "locus": "§ 18 (Constructive Companion on (15, 13, 14))",
+      "kind": "invariant",
+      "title": "Rational Trigonometry Spreads and Exact Heronian Witness (15, 13, 14)",
+      "enunciation": "On the acute Heronian triangle A=(0,0), B=(14,0), C=(5,12) with sides (15, 13, 14), perpendicularity holds at exact spread s(alt_C, AB) = s(pbis_c, AB) = 1, all five centers are purely rational (X1=(6,4), X2=(19/3,4), X3=(7,33/8), X4=(5,15/4), X5=(6,63/16)), and the Euler quadrances satisfy (EF^2, EG^2, EH^2, FG^2, FH^2, GH^2) = (265/144, 17/16, 265/64, 1/9, 265/576, 65/64) with Feuerbach tangency Q(X5, X1) = 1/256.",
+      "field_or_domain": "Q (Rational Trigonometry over Q)",
+      "invariants": [
+        "s(alt_C, AB) = 1",
+        "s(pbis_c, AB) = 1",
+        "Q(X3, X1) = 65/64 = (65/8)*(65/8 - 8)",
+        "Q(X5, X1) = 1/256 = (65/16 - 4)^2"
+      ],
+      "uses": [
+        "EUL-SF-12",
+        "EUL-SF-13",
+        "EUL-SF-14",
+        "EUL-SF-23"
+      ],
+      "concordant_with": [
+        "wildberger:topics/w-18/index",
+        "feuerbach:feuerbach_1822/abschnitt_4/sec_54/index",
+        "posamentier:catalog/03-triangle-and-circle-gems/triangle-centers-and-lines"
+      ],
+      "verifier": "geometor.euler.euler:construct_euler_1765_centers",
+      "tags": [
+        "rational-trigonometry",
+        "spread",
+        "quadrance",
+        "heronian-15-13-14"
+      ]
+    }
+  ]
+}
